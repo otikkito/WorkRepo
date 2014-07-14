@@ -1,0 +1,39 @@
+drwxr-xr-x. 15 kjoseph kjoseph 4.0K Apr  2 11:32 .
+drwxr-xr-x. 41 kjoseph kjoseph 4.0K Jul 14 03:09 ..
+drwxr-xr-x.  3 kjoseph kjoseph 4.0K Jun 20  2012 boot
+lrwxrwxrwx.  1 kjoseph kjoseph   37 Apr 17 08:36 chkconfig -> sos_commands/startup/chkconfig_--list
+lrwxrwxrwx.  1 kjoseph kjoseph   25 Apr 17 08:36 date -> sos_commands/general/date
+lrwxrwxrwx.  1 kjoseph kjoseph   27 Apr 17 08:36 df -> sos_commands/filesys/df_-al
+lrwxrwxrwx.  1 kjoseph kjoseph   31 Apr 17 08:36 dmidecode -> sos_commands/hardware/dmidecode
+drwxr-xr-x. 38 kjoseph kjoseph 4.0K Apr  2 11:32 etc
+lrwxrwxrwx.  1 kjoseph kjoseph   24 Apr 17 08:36 free -> sos_commands/memory/free
+lrwxrwxrwx.  1 kjoseph kjoseph   29 Apr 17 08:36 hostname -> sos_commands/general/hostname
+lrwxrwxrwx.  1 kjoseph kjoseph   35 Apr 17 08:36 ifconfig -> sos_commands/networking/ifconfig_-a
+lrwxrwxrwx.  1 kjoseph kjoseph   81 Apr 17 08:36 installed-rpms -> sos_commands/rpm/rpm_-qa_--qf_NAME_-_VERSION_-_RELEASE_._ARCH_INSTALLTIME_date_.b
+lrwxrwxrwx.  1 kjoseph kjoseph   48 Apr 17 08:36 java -> sos_commands/general/alternatives_--display_java
+drwxr-xr-x.  3 kjoseph kjoseph 4.0K Jun 21  2012 lib
+lrwxrwxrwx.  1 kjoseph kjoseph   35 Apr 17 08:36 lsb-release -> sos_commands/lsbrelease/lsb_release
+lrwxrwxrwx.  1 kjoseph kjoseph   25 Apr 17 08:36 lsmod -> sos_commands/kernel/lsmod
+lrwxrwxrwx.  1 kjoseph kjoseph   36 Apr 17 08:36 lsof -> sos_commands/filesys/lsof_-b_M_-n_-l
+lrwxrwxrwx.  1 kjoseph kjoseph   27 Apr 17 08:36 lspci -> sos_commands/hardware/lspci
+lrwxrwxrwx.  1 kjoseph kjoseph   29 Apr 17 08:36 mount -> sos_commands/filesys/mount_-l
+lrwxrwxrwx.  1 kjoseph kjoseph   38 Apr 17 08:36 netstat -> sos_commands/networking/netstat_-neopa
+drwxr-xr-x.  3 kjoseph kjoseph 4.0K Apr 27  2012 opt
+dr-xr-xr-x.  9 kjoseph kjoseph 4.0K Mar 30 04:41 proc
+lrwxrwxrwx.  1 kjoseph kjoseph   30 Apr 17 08:36 ps -> sos_commands/process/ps_auxwww
+lrwxrwxrwx.  1 kjoseph kjoseph   27 Apr 17 08:36 pstree -> sos_commands/process/pstree
+drwxr-x---.  2 kjoseph kjoseph 4.0K Apr  2 11:28 root
+lrwxrwxrwx.  1 kjoseph kjoseph   32 Apr 17 08:36 route -> sos_commands/networking/route_-n
+lrwxrwxrwx.  1 kjoseph kjoseph   24 Apr 17 08:36 rpm-Va -> sos_commands/rpm/rpm_-Va
+lrwxrwxrwx.  1 kjoseph kjoseph   22 Apr 17 08:36 sar02 -> sos_commands/sar/sar02
+drwxr-xr-x.  2 kjoseph kjoseph 4.0K Apr  2 11:29 sbin
+drwxr-xr-x. 31 kjoseph kjoseph 4.0K Apr  2 11:32 sos_commands
+drwxr-xr-x.  2 kjoseph kjoseph 4.0K Apr  2 11:28 sos_logs
+drwxr-xr-x.  2 kjoseph kjoseph 4.0K Apr  2 11:32 sos_reports
+drwxr-xr-x.  4 kjoseph kjoseph 4.0K Mar 30 04:41 sys
+lrwxrwxrwx.  1 kjoseph kjoseph   28 Apr 17 08:36 uname -> sos_commands/kernel/uname_-a
+lrwxrwxrwx.  1 kjoseph kjoseph   27 Apr 17 08:36 uptime -> sos_commands/general/uptime
+drwxr-xr-x.  4 kjoseph kjoseph 4.0K Feb 24  2012 usr
+drwxr-xr-x.  5 kjoseph kjoseph 4.0K Sep 11  2012 var
+lrwxrwxrwx.  1 kjoseph kjoseph   39 Apr 17 08:36 vgdisplay -> sos_commands/devicemapper/vgdisplay_-vv
+

@@ -23,6 +23,7 @@ import subprocess
 # grep -i -E  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" messages* 
 # grep -i -H -E -n  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" message* 
 # grep -i -H -E -n  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" * 
+# grep -i -H -E -n "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" message* | grep -v -E -n -i  "task_setrlimit"
 
 
 sospath = ""

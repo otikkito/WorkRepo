@@ -1,3 +1,5 @@
+@@Addition notes are in work workbook
+
 drwxr-xr-x. 15 kjoseph kjoseph 4.0K Apr  2 11:32 .
 drwxr-xr-x. 41 kjoseph kjoseph 4.0K Jul 14 03:09 ..
 drwxr-xr-x.  3 kjoseph kjoseph 4.0K Jun 20  2012 boot

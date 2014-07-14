@@ -20,7 +20,17 @@ import os
 import subprocess
 
 
+# grep -i -E  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" messages* 
+# grep -i -H -E -n  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" message* 
+# grep -i -H -E -n  "error|taint|blocked|segfault|bug|oom|call|killed|failure|shutdown|sigterm" * 
+
+
 sospath = ""
+
+#wrapper for subprocess popen 
+#returns tuple of stdout and return code
+def runCmd(cmd):
+	pass
 
 def printHeader():
 	print "------------Sosdisector------------"

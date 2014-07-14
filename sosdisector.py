@@ -1,6 +1,7 @@
 #!/usr/bin/python
 
 """sosdisector.py: This scripts generates a list of common troubleshoting points"""
+#Creation date is July 14,2014
 
 """This is a work in progress what I hope to achive witht this is to generate common information
 and identify redflags to help in the analysis of a sosreport """

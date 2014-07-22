@@ -1,0 +1,5 @@
+
+The Linux Kernel Module Programming Guide: http://tldp.org/LDP/lkmpg/2.6/html/
+Loadable Kernel module: http://en.wikipedia.org/wiki/Loadable_kernel_module
+
+

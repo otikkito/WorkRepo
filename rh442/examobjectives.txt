@@ -1,0 +1,44 @@
+ Enterprise Performance Tuning
+
+Candidates should be able to perform the tasks listed below:
+-------------------------------------------------------------------------------------------------------------------------------------
+    *use utilities such as vmstat,iostat,mpstat,sar, gnome-system-monitor, top, powertop and others to analyze and report system and application behavior:
+	vmstat - Reports virtual memory statistics. Reports infotrmation about processes, memory, pagging, block IO, traps, and cpu activity
+	iostat - Reports central processing unit (CPU) statistics and input/output statistics for devices, partitions and network filesystems (NFS). The commnad is used
+		for monitoring system input/output device loading by observing the time the devices are active in relation to their average transfer rates.
+	mpstat - Report processors related statistics. The command writes to standard output activities for each available processor, processor 0 being the first one.
+	sar - Collect, report, or save system activity information. The command writes to standard output the contents of selected cumulative activity counters in the operating system
+	gnome-system-monitor - Gnome gui based monitor. You are able to monitor current processes and monitor system state.
+	top - Display linux tasks. The program provides a dynamic real-time view of a running system. It can display system summary information as well as a list of tasks currently being 			managed by the linux kernel.
+	powertop - a power consumption and power management diagnosis tool
+
+
+    *configure systems to provide performance metrics using utilities such as RRDtool
+	-Installation of rrdtool : yum install rrdtool
+
+    *use the Pluggable Authentication Modules (PAM) mechanism to implement restrictions on critical system resources
+
+    *use /proc/sys, sysctl and /sys to examine and modify and set kernel run-time parameters
+
+    *use utilities such as dmesg, dmidecode, x86info, sosreport etc. to profile system hardware configurations
+
+    *analyze system and application behavior using tools such as ps, strace, top and Valgrind
+
+    *configure systems to run SystemTap scripts
+
+    *alter process priorities of both new and existing processes
+
+    *configure systems to support alternate page sizes for applications that use large amounts of memory
+
+    *given multiple versions of applications that perform the same or similar tasks, choose which version of the application to run on a system based on its observed performance 	characteristics
+
+    *configure disk subsystems for optimal performance using mechanisms such as swap partition placement, I/O scheduling algorithm selection, file system layout and others
+
+    *configure kernel behavior by altering module parameters
+
+    *calculate network buffer sizes based on known quantities such as bandwidth and round-trip time and set system buffer sizes based on those calculations
+
+    *select and configure tuned profiles.
+
+    *manage system resource usage using control groups
+

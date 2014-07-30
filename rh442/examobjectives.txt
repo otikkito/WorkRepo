@@ -14,15 +14,27 @@ Candidates should be able to perform the tasks listed below:
 
 
     *configure systems to provide performance metrics using utilities such as RRDtool
-	-Installation of rrdtool : yum install rrdtool
+	1) install rrdtool: yum install rrdtool
+	2) set up a Round Robin Database: rrdtool create ...
+	3) Store a new set of values into the RRD (Round robin database): rrdtool update ...
+	4) translate rrD to a human viewer: rrdtool graph
 
     *use the Pluggable Authentication Modules (PAM) mechanism to implement restrictions on critical system resources
 
     *use /proc/sys, sysctl and /sys to examine and modify and set kernel run-time parameters
 
     *use utilities such as dmesg, dmidecode, x86info, sosreport etc. to profile system hardware configurations
+	dmesg - print or control the kernel ring buffer. The program helps users to print out their bootup messages.
+	dmidecode - is a tool for dumping a computer's DMI (some say SMBIOS) table contents in a human-readable format. This table contains a description of the system's 
+		hardware components, as well as other userful peieces of information such as serial numbers and BIOS revision.
+	x86info - Display  x86 CPU diagnostics. A program which displays a range of information about the CPUs present in an x86 system.
+	sosreport - Generate debugging information for this system
 
     *analyze system and application behavior using tools such as ps, strace, top and Valgrind
+	ps - Report a snapshot of the current processes.
+	strace - Tool to trace system calls and signals
+	top - Display linux tasks. The program provides a dynamic real-time view of a running system. It can display system summary information as well as a list of tasks currently being 			managed by the linux kernel.
+	valgrind - A suite of tools for debugging and profiling programs
 
     *configure systems to run SystemTap scripts
 

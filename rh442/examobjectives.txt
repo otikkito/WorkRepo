@@ -39,10 +39,15 @@ Candidates should be able to perform the tasks listed below:
     *configure systems to run SystemTap scripts
 
     *alter process priorities of both new and existing processes
+	chrt- mnipulate real-time attributes of a process. Set or retrieves the real-time scheduling attributes of an existing PID or runs COMMND with the given attributes. Both
+		policey and priority can be set and retrieved.
+	nice- run a program with modified scheduling priority
+	renice- alter priority of running processes.qqqqqq
+
 
     *configure systems to support alternate page sizes for applications that use large amounts of memory
 
-    *given multiple versions of applications that perform the same or similar tasks, choose which version of the application to run on a system based on its observed performance 	characteristics
+    *given multiple versions of applications that perform the same or similar tasks, choose which version of the application to run on a system based on its observed performance characteristics
 
     *configure disk subsystems for optimal performance using mechanisms such as swap partition placement, I/O scheduling algorithm selection, file system layout and others
 
@@ -51,6 +56,7 @@ Candidates should be able to perform the tasks listed below:
     *calculate network buffer sizes based on known quantities such as bandwidth and round-trip time and set system buffer sizes based on those calculations
 
     *select and configure tuned profiles.
+	
 
     *manage system resource usage using control groups
 

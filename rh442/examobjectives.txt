@@ -1,5 +1,11 @@
  Enterprise Performance Tuning
 
+Documentation:
+1) yum install -y kernel-doc
+2) man units
+3) /usr/share/doc<package name-*>/*
+4) yum install rrdtool-doc; makewhatis
+
 Candidates should be able to perform the tasks listed below:
 -------------------------------------------------------------------------------------------------------------------------------------
     *use utilities such as vmstat,iostat,mpstat,sar, gnome-system-monitor, top, powertop and others to analyze and report system and application behavior:
@@ -14,10 +20,12 @@ Candidates should be able to perform the tasks listed below:
 
 
     *configure systems to provide performance metrics using utilities such as RRDtool
-	1) install rrdtool: yum install rrdtool
-	2) set up a Round Robin Database: rrdtool create ...
-	3) Store a new set of values into the RRD (Round robin database): rrdtool update ...
-	4) translate rrD to a human viewer: rrdtool graph
+        man rrdtutorial
+	1) install rrdtool: yum install rrdtool rrdtool-doc
+	2) makewhatis
+	3) set up a Round Robin Database: rrdtool create ...
+	4) Store a new set of values into the RRD (Round robin database): rrdtool update ...
+	5) translate rrD to a human viewer: rrdtool graph
 
     *use the Pluggable Authentication Modules (PAM) mechanism to implement restrictions on critical system resources
 

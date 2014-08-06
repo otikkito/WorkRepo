@@ -9,6 +9,7 @@ Documentation:
 Candidates should be able to perform the tasks listed below:
 -------------------------------------------------------------------------------------------------------------------------------------
     *use utilities such as vmstat,iostat,mpstat,sar, gnome-system-monitor, top, powertop and others to analyze and report system and application behavior:
+
 	vmstat - Reports virtual memory statistics. Reports infotrmation about processes, memory, pagging, block IO, traps, and cpu activity
 	iostat - Reports central processing unit (CPU) statistics and input/output statistics for devices, partitions and network filesystems (NFS). The commnad is used
 		for monitoring system input/output device loading by observing the time the devices are active in relation to their average transfer rates.
@@ -18,6 +19,7 @@ Candidates should be able to perform the tasks listed below:
 	top - Display linux tasks. The program provides a dynamic real-time view of a running system. It can display system summary information as well as a list of tasks currently being 			managed by the linux kernel.
 	powertop - a power consumption and power management diagnosis tool
 
+______________________________________________________________________________________________________________________________________________
 
     *configure systems to provide performance metrics using utilities such as RRDtool
         man rrdtutorial
@@ -27,9 +29,20 @@ Candidates should be able to perform the tasks listed below:
 	4) Store a new set of values into the RRD (Round robin database): rrdtool update ...
 	5) translate rrD to a human viewer: rrdtool graph
 
+______________________________________________________________________________________________________________________________________________
+
+
     *use the Pluggable Authentication Modules (PAM) mechanism to implement restrictions on critical system resources
+	man limits.conf
+	/etc/security/limits.conf
+
+______________________________________________________________________________________________________________________________________________
+
 
     *use /proc/sys, sysctl and /sys to examine and modify and set kernel run-time parameters
+
+______________________________________________________________________________________________________________________________________________
+
 
     *use utilities such as dmesg, dmidecode, x86info, sosreport etc. to profile system hardware configurations
 	dmesg - print or control the kernel ring buffer. The program helps users to print out their bootup messages.
@@ -37,6 +50,7 @@ Candidates should be able to perform the tasks listed below:
 		hardware components, as well as other userful peieces of information such as serial numbers and BIOS revision.
 	x86info - Display  x86 CPU diagnostics. A program which displays a range of information about the CPUs present in an x86 system.
 	sosreport - Generate debugging information for this system
+______________________________________________________________________________________________________________________________________________
 
     *analyze system and application behavior using tools such as ps, strace, top and Valgrind
 	ps - Report a snapshot of the current processes.
@@ -44,27 +58,52 @@ Candidates should be able to perform the tasks listed below:
 	top - Display linux tasks. The program provides a dynamic real-time view of a running system. It can display system summary information as well as a list of tasks currently being 			managed by the linux kernel.
 	valgrind - A suite of tools for debugging and profiling programs
 
+______________________________________________________________________________________________________________________________________________
+
+
     *configure systems to run SystemTap scripts
+	1) yum install sytemtap
+	2) debuginfo-install kernel	
+	*install any addition packages that stap tells you.
+______________________________________________________________________________________________________________________________________________
 
     *alter process priorities of both new and existing processes
-	chrt- mnipulate real-time attributes of a process. Set or retrieves the real-time scheduling attributes of an existing PID or runs COMMND with the given attributes. Both
-		policey and priority can be set and retrieved.
+	chrt- mnipulate real-time attributes of a process. Set or retrieves the real-time scheduling attributes of an existing PID or runs COMMND with the given attributes. Both policey and priority can be set and retrieved.
 	nice- run a program with modified scheduling priority
-	renice- alter priority of running processes.qqqqqq
+	renice- alter priority of running processes.
 
+______________________________________________________________________________________________________________________________________________
 
     *configure systems to support alternate page sizes for applications that use large amounts of memory
 
+______________________________________________________________________________________________________________________________________________
+
     *given multiple versions of applications that perform the same or similar tasks, choose which version of the application to run on a system based on its observed performance characteristics
+
+______________________________________________________________________________________________________________________________________________
 
     *configure disk subsystems for optimal performance using mechanisms such as swap partition placement, I/O scheduling algorithm selection, file system layout and others
 
+______________________________________________________________________________________________________________________________________________
+
     *configure kernel behavior by altering module parameters
+
+
+______________________________________________________________________________________________________________________________________________
+
 
     *calculate network buffer sizes based on known quantities such as bandwidth and round-trip time and set system buffer sizes based on those calculations
 
+
+______________________________________________________________________________________________________________________________________________
+
     *select and configure tuned profiles.
+
+
+______________________________________________________________________________________________________________________________________________
 	
 
     *manage system resource usage using control groups
+
+______________________________________________________________________________________________________________________________________________
 

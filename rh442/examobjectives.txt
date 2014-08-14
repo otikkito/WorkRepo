@@ -1,10 +1,11 @@
  Enterprise Performance Tuning
 
-Documentation:
+Documentation / Tips-Trics:
 1) yum install -y kernel-doc
 2) man units
 3) /usr/share/doc<package name-*>/*
-4) yum install rrdtool-doc; makewhatis
+4) makewhatis
+5) yum install units
 
 Candidates should be able to perform the tasks listed below:
 -------------------------------------------------------------------------------------------------------------------------------------
@@ -23,7 +24,7 @@ ________________________________________________________________________________
 
     *configure systems to provide performance metrics using utilities such as RRDtool
         man rrdtutorial
-	1) install rrdtool: yum install rrdtool rrdtool-doc
+	1) install rrdtool: yum install rrdtool
 	2) makewhatis
 	3) set up a Round Robin Database: rrdtool create ...
 	4) Store a new set of values into the RRD (Round robin database): rrdtool update ...
@@ -41,6 +42,10 @@ ________________________________________________________________________________
 
     *use /proc/sys, sysctl and /sys to examine and modify and set kernel run-time parameters
 
+	- /sys/module/<module name>/parameters  to view the paramters that were passed when module was loaded /etc/modproble.d/*.conf
+	- /etc/sysctl.conf system tunables . To view tuables "sysctl -a " . To make write settings from /etc/sysconfig "sysctl -p"
+	- modprobe , modprobe -r 
+
 ______________________________________________________________________________________________________________________________________________
 
 
@@ -56,7 +61,7 @@ ________________________________________________________________________________
 	ps - Report a snapshot of the current processes.
 	strace - Tool to trace system calls and signals
 	top - Display linux tasks. The program provides a dynamic real-time view of a running system. It can display system summary information as well as a list of tasks currently being 			managed by the linux kernel.
-	valgrind - A suite of tools for debugging and profiling programs
+	valgrind - A suite of tools for debugging and profiling programs (--tool=memcheck, --tool=cachegrind)
 
 ______________________________________________________________________________________________________________________________________________
 
@@ -83,27 +88,39 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________________________________________________
 
     *configure disk subsystems for optimal performance using mechanisms such as swap partition placement, I/O scheduling algorithm selection, file system layout and others
-
+	- "swapon -p" to set the priority or pri=value in fstab
+        - I/O scheduline that is used /sys/block/<device>/queue ,
+	    to change tuned profile i/o scheduler modify elevator paremter in /etc/tune-profiles/<profile-name>/ktune.sysconfig also ensure the device name is there 
+            (i.e. vd) in the ELEVATOR_TUN_DEVS
 ______________________________________________________________________________________________________________________________________________
 
     *configure kernel behavior by altering module parameters
-
+	-/etc/modprobe.d/*.conf
 
 ______________________________________________________________________________________________________________________________________________
 
 
     *calculate network buffer sizes based on known quantities such as bandwidth and round-trip time and set system buffer sizes based on those calculations
+	-BDP = (nic speed) * (rrt average) ----> this value is entered as the max buffer size for read/write net.core.wmem_max , net.core.rmem_max
+	- per socket tunables net.ipv4.tcp_wmem, net.ipv4.upd_wmem defines the min,initial, and max buffer size per socket
 
 
 ______________________________________________________________________________________________________________________________________________
 
     *select and configure tuned profiles.
-
+	 1. yum -y install tuned
+	 2. tuned-adm active  -> this will list the status of service and see if they are checked configed on if not do so and start service
+	 3. tuned-adm profile <selected-profile>
 
 ______________________________________________________________________________________________________________________________________________
 	
 
     *manage system resource usage using control groups
+	-chkconfig cgconfig on
+	-chkconfig cgred on
+	- create groups in /etc/cgconfig.conf 
+	- create rules /etc/cgrules.conf
+	- resource controllers: blkio, cpu, cpuset, memory, freezer 
 
 ______________________________________________________________________________________________________________________________________________
 

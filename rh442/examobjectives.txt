@@ -121,6 +121,7 @@ ________________________________________________________________________________
 	- create groups in /etc/cgconfig.conf 
 	- create rules /etc/cgrules.conf
 	- resource controllers: blkio, cpu, cpuset, memory, freezer 
+	-restart both services before the c groups are applied
 
 ______________________________________________________________________________________________________________________________________________
 

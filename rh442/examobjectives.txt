@@ -30,6 +30,7 @@ ________________________________________________________________________________
 	4) Store a new set of values into the RRD (Round robin database): rrdtool update ...
 	5) translate rrD to a human viewer: rrdtool graph
 
+	**man rrdgraph_examples
 ______________________________________________________________________________________________________________________________________________
 
 
@@ -67,9 +68,10 @@ ________________________________________________________________________________
 
 
     *configure systems to run SystemTap scripts
-	1) yum install sytemtap
-	2) debuginfo-install kernel
-	3) yum install kernel-devel
+	1) enable the debug repository 	
+	2) yum install sytemtap
+	3) debuginfo-install kernel
+	4) yum install kernel-devel
 	*install any addition packages that stap tells you.
 
 ______________________________________________________________________________________________________________________________________________

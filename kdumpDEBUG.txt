@@ -1,0 +1,21 @@
+Kdump notes
+--------------
+-check the crash kernel is loaded into memory #cat /proc/meminfo | grep -i crash
+-check the configuration file /etc/kdump.conf, /etc/rc.d/init.d/kdump, /etc/sysconfig/kdump,/etc/udev/rules.d/98-kexec.rules
+-touch /etc/kdump.conf  , service kdump restart -> should rebuild initrd (/boot/initrd-2.6.32-431.el6.x86_64kdump.img)
+-check the time stamp on initrd file
+-check to see that the service is start #service kdump status
+-if customer makes changes system needs to be rebooted
+-verify the system time (this will allow accurate timestamps)
+
+- lsinitrd initrd-2.6.32-431.el6.x86  (man lsinitrd)
+
+
+***https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/sec-Verifying_the_Initial_RAM_Disk_Image.html
+***https://access.redhat.com/solutions/405643   --> Why kdump did not generate vmcore in my HP ProLiant server in Red Hat Enterprise Linux?
+***https://access.redhat.com/solutions/6038   ---> How to troubleshoot kernel crashes, hangs, or reboots with kdump on Red Hat Enterprise Linux
+***https://access.redhat.com/labs/kdumphelper/  --> Kdump helper also reference problems with HP servers
+***https://access.redhat.com/solutions/233573   --> kdump fails to NFS target with permission denied error
+***https://access.redhat.com/solutions/889253   --> How to exclude a third party module from the kdump initrd image 
+***https://access.redhat.com/solutions/23515    --> How to set up kdump on MRG Realtime kernel
+***https://access.redhat.com/articles/425463    --> Factors that can affect vmcore generation using kdump.

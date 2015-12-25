@@ -1,0 +1,11 @@
+This is a refresher of networking, virtualization, and RHCE skills that we will be working on with in virtualbox and Virtualmanager.
+
+1. Create a network which consits of 4 nodes 2 nodes are workstation, one node is a server for hosting (DHCP,DNS,FTP,webserver,email, etc...), and 1 linux server that consists of a router that is the primary access to the internet.
+2. On the router machine block all ports that are not being used specifically and only forward all ports
+3. On the router setup NAT for each of the nodes so that they may have network access for updates.
+4. On the server create a website that explains the network in detail.
+5. On the two desktop insure that guest additions is installed.
+6. On one of the desktop nodes ensure that the system is setup for logical volumes
+7. On the server setup kerboros login and or ldap.
+
+DNS: http://www.unixmen.com/dns-server-installation-step-by-step-using-centos-6-3/

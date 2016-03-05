@@ -9,12 +9,11 @@ def ipgen():
 	c=random.randint(0,255)
 	d=random.randint(0,255)
 	
-	print "%d.%d.%d.%d" %(a,b,c,d)
+	return "%d.%d.%d.%d" %(a,b,c,d)
 
 def main():
 	print "Welcome to main"
-	for i in range(100):
-		ipgen()
+	print ipgen()
 
 if __name__ == "__main__":
 	main()

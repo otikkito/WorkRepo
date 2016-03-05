@@ -1,0 +1,11 @@
+In this file we will list a number of exercise problems that we will be 
+working on and problems that need to be address and the files that are 
+associated with them.
+
+-ip address generator
+-mac address generator
+-traffic generation
+-given an ip address convert to binary
+-determine the host network portion of an ip addresses
+
+3/5/2016

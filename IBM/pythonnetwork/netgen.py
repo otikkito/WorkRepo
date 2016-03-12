@@ -27,12 +27,12 @@ def macgen():
 	k=random.choice(macstringchoice)
 	l=random.choice(macstringchoice)
 
-	print "%s%s-%s%s-%s%s-%s%s-%s%s-%s%s" % (a,b,c,d,e,f,g,h,i,j,k,l)
+	return "%s%s-%s%s-%s%s-%s%s-%s%s-%s%s" % (a,b,c,d,e,f,g,h,i,j,k,l)
 
 def main():
 	print "Welcome to main"
 	print ipgen()
-	macgen()
+	print macgen()
 
 if __name__ == "__main__":
 	main()

@@ -27,7 +27,8 @@ def macgen():
 	k=random.choice(macstringchoice)
 	l=random.choice(macstringchoice)
 
-	print a,b,c,d,e,f,g,h,i,j,k,l
+	print "%s%s-%s%s-%s%s-%s%s-%s%s-%s%s" % (a,b,c,d,e,f,g,h,i,j,k,l)
+
 def main():
 	print "Welcome to main"
 	print ipgen()

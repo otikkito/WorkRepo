@@ -9,7 +9,9 @@ def p_mask():
 
 def main():
 	print "Hello, how are you doing"
-	
+	ip='192.168.1.1'
+	#print '.'.join([bin(int(x) +256)[3:] for x in ip.split('.')])
+	print '.'.join([bin(int(x) +256)[2:] for x in ip.split('.')])
 
 if __name__ == '__main__':
 	main()

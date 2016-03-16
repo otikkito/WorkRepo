@@ -7,5 +7,7 @@ associated with them.
 -traffic generation
 -given an ip address convert to binary (done)
 -determine the host network portion of an ip addresses
+-create a module that works with some of the modules in python 3 with ipaddress module
+    the url is https://docs.python.org/3/howto/ipaddress.html
 
 3/5/2016

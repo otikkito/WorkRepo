@@ -5,6 +5,8 @@
 #TODO
 #-Need to have leading zeros and fill in for zero place holders
 
+from netgen import ipgen
+
 def p_mask():
 	pass
 
@@ -35,6 +37,9 @@ def main():
 	print ipstringToBinarystring1(ip)
 	print ipstringToBinarystring2(ip)
 	print ipstringToHexstring(ip)
+	ipa=ipgen()
+	print ipa
+	print ipstringToBinarystring2(ipgen())
 	
 if __name__ == '__main__':
 	main()

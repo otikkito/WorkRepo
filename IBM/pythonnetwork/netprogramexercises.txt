@@ -2,10 +2,10 @@ In this file we will list a number of exercise problems that we will be
 working on and problems that need to be address and the files that are 
 associated with them.
 
--ip address generator
--mac address generator
+-ip address generator (done)
+-mac address generator (done)
 -traffic generation
--given an ip address convert to binary
+-given an ip address convert to binary (done)
 -determine the host network portion of an ip addresses
 
 3/5/2016

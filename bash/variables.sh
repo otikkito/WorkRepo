@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash -x
 
 STR="Hello, World!"
 echo $(date)

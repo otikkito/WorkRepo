@@ -1,4 +1,7 @@
 1)In c what are the primary types, how are data types created, how do you match the types and ensure the mactch exactly what is expected.
 2)What is the best way to practice writing code?
 3)What should I have memorized?
-4)Strings
+4)Strings.
+5)Why do you need to create a new datatype and are there any design consederations to take into account?
+6)UML design object oriented programming design
+7)How to test modules and functions/methods?

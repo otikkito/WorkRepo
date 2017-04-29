@@ -1,0 +1,14 @@
+RHE7 Exam Highlight
+-------------
+Okay.. Please prepare for the below areas 
+Selinux 
+Alias - configuring custom commands 
+ipv6 configuration 
+Network teaming 
+Mail server(or Null-client) configuration 
+NFS file sharing and mounting 
+Samba file sharing(Single user and multi user) and mounting 
+Web server(httpd) configuration 
+SSL or WSGI web server cofiguration
+ISCSI target and initiator configuration 
+Mariadb configuration and data base querying Shellscripts

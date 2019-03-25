@@ -1,0 +1,14 @@
+
+File an engsup ticket (via enghelp@netapp.com) asking for the LDAP administrators to update your default shell.
+
+
+or 
+
+
+script that’ll change your default shell at login without having to hassle Engineering support
+ 
+The path for the script is /u/mnicolas/.login
+ 
+Simply copy and paste it in your homedir
+ 
+If you want a colorful looking bash shell and cool aliases, copy and paste my .bashrc located in u/mnicolas/.bashrc (copy on your home dir)

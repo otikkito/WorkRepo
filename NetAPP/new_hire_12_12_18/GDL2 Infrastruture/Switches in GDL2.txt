@@ -1,0 +1,11 @@
+Model                                      Description
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Cisco Nexus 93180YC-EX Switch              48 x 1/10/25-Gbps fiber ports and 6 x 40/100-Gbps Quad Small Form-Factor Pluggable 28 (QSFP28) ports
+
+Cisco Nexus 93108TC-EX Switch              48 x 100M/1/10GBASE-T ports and 6 x 40/100-Gbps QSFP28 ports
+
+Cisco Nexus 93180LC-EX Switch              Up to 32 x 40/50-Gbps QSFP+ ports OR 18 x 100-Gbps QSFP28 ports
+
+
+
+Cisco Nexus 93120TX Switch has 96 10-Gbps BASE-T and 6 x 40 Gigabit Ethernet uplinks. Front-panel ports can operate at 100 Mbps, 1 Gbps, and 10 Gbps speeds.

@@ -1,0 +1,89 @@
+used to move conncetions from one node to another
+swapcons [node1] [node2]
+
+
+will take you to boot menu without having to wait:
+boot_ontap menu
+
+
+rconsole <host>
+Console access to host
+
+rconsole -fv <host>
+Gives information on host such as physical location, model of host, etc.
+
+
+Power cycling a host or pdu port:
+rpower <host> on
+Power cycles host
+
+
+rpower  pd41a12        2
+rpower <the pdu> <the outlet #>
+Power cycles a pdu
+
+You can log into the pdu directly by using the pdu full domain name in a browser window.
+Example:
+pd41a12.gdl.englab.netapp.com
+username admn
+password admn 
+
+
+
+will take you to boot menu without having to wait:
+boot_ontap menu
+
+
+Information lookup in cli:
+./hlookup.sh
+Will search with host_gdl and if it doesn't find anything it will then search elms for other dns entries
+
+
+host_gdl.sh <host>
+lists all dns entries for a parcticular host
+* host_rtp.sh and host_ctl.sh also work for their respective fqdn's
+
+host_rtp.sh <host>
+lists all dns entries for lab 1
+
+ip_info.sh <ip>
+Lists gateway, subnet, vlan
+
+elms ls <host>
+Shows all connections for a host (ethernet, fiber, power, console) 
+**only as accurate as ELMS
+
+
+
+7mode command to see ports and how they are configured
+
+ifconfig 
+
+how to online ports:
+fcadmin config -e -t initiator 0g
+
+how to view them:
+fcadmin config
+
+
+How to pull up maintance mood menu:
+22/7
+
+
+
+Examples:
+
+[06:20 sthornto@cyclrtp29 ~]: host_gdl.sh onion
+onion.gdl.englab.netapp.com has address 10.225.239.21
+onion-2.gdl.englab.netapp.com has address 10.225.39.115
+onion-3.gdl.englab.netapp.com has address 10.225.47.131
+onion-vm0.gdl.englab.netapp.com has address 10.225.239.61
+
+[06:36 sthornto@cyclrtp29 ~]: ip_info.sh 10.225.239.21
+vlan499(10.225.239.0/25) -mask=255.255.255.128 -gw=10.225.239.1 VIMQA-data:svijay
+
+[06:38 sthornto@cyclrtp29 ~]: elms ls onion
+-  Serial  Console  ../../../Rack:29/Terminal Server:ts41k29/Serial: 2008
+-  Eth     eth0     ../../../Rack:29/NetSw:AS41K29/Switch Port: 14
+-  Eth     eth1     ../../../Rack:11/NetSw:amagi/Switch Port: 16
+-  PS      ps1      ../../PDU:pd41k30/Outlet: Right 12 (4yz)

@@ -1,0 +1,27 @@
+Groups to know:
+
+All Project Ops:
+ng-gdlengsup-projectops
+
+
+GDL2
+ng-gdl2-team
+ng-gdl2-interns
+
+
+1st shift
+ng-gdlengsup-gdl-days
+
+
+3rd shift
+ng-team-Romero-Nate-DR
+ng-gdlengsup-3rd-projectops
+ng-gdlengsup-3rd-labspecialists
+
+
+Management
+ng-gdlengsup-projectops-mgmt
+
+
+Asset
+ng-gng-assetmanagement

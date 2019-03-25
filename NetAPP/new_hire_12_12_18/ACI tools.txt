@@ -1,0 +1,4 @@
+I don’t know if you have this webpage or not, but if you need to access the switches to find information, in terms of whether it is up/down, the VLANS, the switch description, etc., then use this webpage https://aci-tools.rtp.eng.netapp.com.  This webpage should be used in the VED, and remember that this will take some time to get the information, as there are a lot of ACI switches.  
+
+One more thing,
+When logging into the aci-tools webpage, use your SSO credentials.  Any APIC will usually work.  If your credentials do not work, then you may not have authorization to access aci-tools.  In this case, send an email to Michael Mangretta to get access to aci-tools.

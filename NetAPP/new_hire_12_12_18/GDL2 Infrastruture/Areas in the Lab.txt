@@ -1,0 +1,48 @@
+High priority projects:
+-----------------------
+Razor MCC-IP - (Ed Song)
+Rows: DD1-6
+
+MCC - ???
+Rows: Q21 Q27
+
+HAP - (Dan Schrado)
+Rows: P13 P14
+
+Bowie - (Blare Micky)
+Rows: P4 P5
+
+Saber - (Billie Godlewski)
+Rows: Q5 - Q10
+
+CTL Non-AFF to AFF conversions - (Paul Kostick)
+
+Sdot - (Brian Kenkade)
+Rows: N4 N5
+
+High Speed Lab - (Brad Burbick)
+Rows: Lowside G
+
+AFCP - (Ann Harold & Charles Case)
+Rows: DD7 DD8 switches
+
+CAG - (Jeremy Smith/Richard Teet)
+Rows: Lowside T 
+
+Apollo - 
+Rows: AA4 - AA14
+Rows: DD1 - DD8
+
+Solidfire - 
+Rows: CC11-15
+      EE1-21
+      FF1-22
+
+Sandbox GDL2
+Rows: F10-12
+
+STL - 
+Rows: S1-30
+
+Pennybacker
+Rows: T23-30

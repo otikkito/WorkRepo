@@ -1,0 +1,43 @@
+How to access a KVM spider:
+
+Attach a KVM with a console going to a term server and a eth cable going to a fex, record port details. Don't forget power to the KVM.
+
+then make sure the vlan is set on the eth port to:
+
+vlan by quad:       vlan
+quad 1              31
+quad 2              32
+quad 3              33
+quad 4              34
+lab 1               30
+
+#Walk out to where the KVM is plugged into equipment, trace KVM back to console port.
+#Record information of the Terminal Server Name and port connected to.
+
+Come back and telnet into terminal server with port number afterwards
+
+Ex: telnet ts41r44 2017 <-------
+               ^               ^
+           (term server)  (port number)
+
+sysadmin
+netapp
+
+Will give you the IP address of the KVM.
+Open up google chrome and input IP.
+Will bring you to spider console login.
+Try these logins, one will always work.
+
+   sysadmin/netapp1!
+   sysadmin/netapp
+   kvm_user/24hours
+
+Click on screen or KVM console button.
+At bottom of screen click "keep" 
+Wait a second and click again at bottom where you just hit keep.
+Accept the risk and click run.
+
+
+
+
+

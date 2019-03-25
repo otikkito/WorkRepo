@@ -1,0 +1,15 @@
+Please use queue in service now also use this for the asset assignment group.
+
+
+ESIS-RTP-Asset-Services 
+
+
+for my team going forward, this includes decom, shipment requests, staging requests, ELMS updates, and other asset related issues.  We are currently monitoring both queues, but will eventually be working out of only the one queue.  Please distribute this email to your people as appropriate.
+
+
+
+
+send emails to:
+
+ng-gng-assetmanagement
+

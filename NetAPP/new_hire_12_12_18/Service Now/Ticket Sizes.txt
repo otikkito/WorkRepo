@@ -1,0 +1,11 @@
+Please review these as you close your tickets. While you’re reviewing the size at close time, please also make sure you’re not breaching an internal ticket (like a R&S child).  Just change the date on internal tickets.
+ 
+Keep in mind, these sizes are to reflect HOURS WORKED on a ticket.  Disk init time doesn’t count (as one example).  Here’s what we’re using:
+
+    1 is for 0-2 hours effort
+    2 is for 3-6 hours effort
+    3 is for 7-10 hours effort
+    5 is for 11-20 hours
+    8 is for 21-32
+    13 is for 33-40 hours
+    anything bigger than that should be split up

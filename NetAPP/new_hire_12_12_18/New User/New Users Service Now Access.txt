@@ -1,0 +1,7 @@
+Users without ITIL access will have fewer options in ServiceNow, they can just raise tickets and requests.
+ 
+Users who work on tickets will be part of one or more assignment groups with ITIL access, in your case EngSup RTP assignment group.
+ 
+So when a new employee joins netapp we’ll have to add them to any of the assignment groups for them to start working on tickets. Next time you can send an email to enghelp@netapp.com with the user list and name of the assignment group to be added in.
+ 
+I’ve added the below users to “EngSup RTP-GDL” assignment group, let me know if that needs to be changed or if they should be added to more groups.

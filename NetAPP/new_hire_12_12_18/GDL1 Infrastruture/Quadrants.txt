@@ -1,0 +1,6 @@
+Quadrant   Vlans 	IP Address 	Distribution Switch
+
+1 	   400-699      10.225.x.x 	GDL-DS01
+2 	   700-999 	10.226.x.x 	GDL-DS03
+3 	  1000-1299 	10.227.x.x 	GDL-DS05
+4 	  1300-1599 	10.228.x.x 	GDL-DS07 

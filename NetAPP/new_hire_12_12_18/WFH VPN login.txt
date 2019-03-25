@@ -1,0 +1,5 @@
+
+
+Simply type the address below into your Cisco AnyConnect client and viola.
+ 
+homebase-dur.netapp.com/corp

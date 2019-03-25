@@ -1,0 +1,9 @@
+You can also access through web browser.
+https://rtpairlock.netapp.com
+
+
+Username : netapp\jeremy3
+Password: 
+
+The airlock address:
+\\airlock-rtp.eng.netapp.com

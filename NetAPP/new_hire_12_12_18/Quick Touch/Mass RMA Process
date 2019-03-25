@@ -1,0 +1,14 @@
+Mass RMA Process
+
+
+A mass RMA is defined as a RMA requiring = 3 devices to be replaced at once. NetApp’s US distribution network is stocked to support the field and typical inventory levels are usually in the 2-3 range; so an order for 3 or more devices at once could drain all inventory at a given depot location. In order to process a mass RMA, pre-approval from Logistics is required. 
+
+
+Send an email (Subject: RMA Request) to Jen Wilson (jennifer.wilson@netapp.com) and include the details of what is being requested; node name and serial number, replacement part number, ship-to info and sysconfig -a output. It will be evaluated against depot inventory levels within the US distribution network and processed accordingly.
+
+ 
+
+Mass RMA take more time so they are P5 tickets. A “normal” RMA of 3 or less disks is a P4.
+
+
+

@@ -1,0 +1,47 @@
+I would like to start the new QT KVM process this Sunday night.
+
+ 
+
+It is documented here: https://wikid.netapp.com/w/QuickTouch/Procedures
+
+ 
+
+Here is the part about KVM and highlighted is the part that has changed. Please let me know if your all OK with this and will send out to the team. Published a SN report of closed KVM tickets: https://netappeng.service-now.com/sys_report_display.do?sysparm_report_id=af8faafedb6123481ca29647db961953
+
+ 
+
+ 
+
+    24 hour KVM Spider service
+        Search elms to find location of hostname
+
+                                                               i.      rconsole -fv HOSTNAME
+
+                                                             ii.      Or http://elms.eng.netapp.com and search
+
+        Go to location of the hostname and plug the KVM device in
+
+                                                               i.      Plug VGA cable from KVM into the back of the server
+
+                                                             ii.      Plug the KVM’s into the nearest infrastructure switch (record information in ticket notes)
+
+        Find Operations member to change port to Engsup KVM vlan for that particular quadrant of the lab.
+
+                                                               i.      Lab 1: 10.224.230.0/24 VLAN 30
+
+                                                             ii.      Quad1: 10.224.231.0/24 VLAN 31
+
+                                                           iii.      Quad2: 10.224.232.0/24 VLAN 32
+
+                                                           iv.      Quad3: 10.224.233.0/24 VLAN 33
+
+                                                             v.      Quad4: 10.224.234.0/24 VLAN 34
+
+        Update ticket with path https://IPADDRESSofKVM and login credentials of: kvm_user and password: 24hours.
+
+                                                               i.      The IP address will be 10.224.###.<kvmname>
+
+                Example: KVM named “spdr-kvm-103” is connected to vlan 32 in quadrant 2, it will get the ip 10.224.232.103.
+        Add to Short Description in ticket the lab/row/rack/unit and date installed and close ticket.
+
+                                                               i.      Once a week a report will be created to locate all the KVMs and return them

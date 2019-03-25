@@ -1,0 +1,25 @@
+In case you didn’t know already, when searching for a part in Service Now Consumables you should use an asterisk before the string you search for in any one of the fields. The asterisk is a filter.
+
+ 
+
+So, for example:
+
+ 
+
+You need to find out the part number for the Cisco 10G sfp.
+
+ 
+
+Type in the short description field:
+
+ 
+
+*Cisco 10G
+
+ 
+
+It should display several lines of inventory.
+
+ 
+
+If you have a question let me know and I can show you.

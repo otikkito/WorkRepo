@@ -1,0 +1,69 @@
+*My netapp-> support -> netapp customer support -> Doc and knowledgebase
+*https://wikid.netapp.com/w/Engineering_Support-RTP   ->Data center instructions
+https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
+Think about joining spicework.
+
+Company intranet: https://my.netapp.com/
+
+Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
+use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
+
+Elms url: http://elms.eng.netapp.com/nodes/home/
+Self service home page to see open tickets: https://netappeng.service-now.com/nav_to.do?uri=%2Fhome.do
+Airlock: https://rtpairlock.netapp.com/webclient/WebClient.xhtml
+URL for airlock:  https://rtpairlock.netapp.com/
+
+approval for software i.e. cygwin
+
+Parts and hardware site
+http://rmasrv.hq.netapp.com/parts/index.php
+https://hwu.netapp.com/
+http://epic.netapp.com/ccg/ccgreport.aspx
+
+
+
+****Do not load any builds older than 3/14 on any Saber / Tahiti systems,
+ you can brick the shelves and they need sent overseas for repair.****
+ 
+Sysadmin:
+---------
+1. Be nice. Be likable. Be the best you that you can!
+2. Monitor Your Systems
+3. Perform Disaster Recovery Planning
+4. Keep Your Users Informed
+5. Back Up Everything
+6. Check Your Log Files
+7. Implement Strong Security
+8. Document Your Work
+9. Automate Routine & Complex Tasks
+10. Beware the Late Friday Afternoon Task
+
+http://www.brianlinkletter.com/how-to-use-virtualbox-to-emulate-a-network/
+
+RHEL documentation:https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/
+
+Path to ISO for windows server and other stuff use this inside the ved: \\10.60.251.104\swdist\   
+
+cycle server hadware validation:  rconsole -fv <hostname>
+
+---------------------------
+Prep for two DS224C disk shelves:
+ 
+Ensure proper rails used
+Ensure rails and equipment screwed in securely
+Install cable mgmt. when available.
+ 
+Complete install for DS224C disk shelves:
+ 
+Labeled hardware with correct host names
+--Front Faceplate 
+--Front Chassis 
+--Back Chassis
+Set shelf IDs and Power up all hardware
+Complete ELMs updates
+Baffle any openings in the rack
+ 
+--------------------------------
+Mulifactor:
+
+https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576

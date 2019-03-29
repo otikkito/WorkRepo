@@ -3,11 +3,17 @@
 https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
 Think about joining spicework.
 
+bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/
 
+NetApp training: https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home
+ontap8 cabling
 Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
+Automation and sciptinging recommendations:  Ansible, Python, Bash, Linux command line
+
+Left is powersupply in elms
 Elms url: http://elms.eng.netapp.com/nodes/home/
 Self service home page to see open tickets: https://netappeng.service-now.com/nav_to.do?uri=%2Fhome.do
 Airlock: https://rtpairlock.netapp.com/webclient/WebClient.xhtml
@@ -20,7 +26,7 @@ http://rmasrv.hq.netapp.com/parts/index.php
 https://hwu.netapp.com/
 http://epic.netapp.com/ccg/ccgreport.aspx
 
-
+Ontap simulator: https://community.netapp.com/t5/Developer-Network-Articles-and-Resources/Data-ONTAP-Simulator-Introduction-and-Download-Information/ta-p/85285
 
 ****Do not load any builds older than 3/14 on any Saber / Tahiti systems,
  you can brick the shelves and they need sent overseas for repair.****
@@ -37,6 +43,15 @@ Sysadmin:
 8. Document Your Work
 9. Automate Routine & Complex Tasks
 10. Beware the Late Friday Afternoon Task
+
+
+Knowdlege area while at NetApp
+**ontap command line
+**basic switching
+*configure brocade fiber channel
+*zone ports for storage (advance)
+*linux (ldap)
+*sandbox(lab switch,fiber,server)
 
 http://www.brianlinkletter.com/how-to-use-virtualbox-to-emulate-a-network/
 

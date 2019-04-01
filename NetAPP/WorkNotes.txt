@@ -11,6 +11,11 @@ ontap8 cabling
 @@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
+******WorkTodoNetapp*********
+* Organize bookmarks in chrome and worknotes.txt
+* create work website.
+* Get documentation from Correy. Correy said that he will send it out in broadcast.
+* 
 
 C:\Inetpub\wwwroot
 

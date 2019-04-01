@@ -5,11 +5,14 @@ Think about joining spicework.
 
 bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/
-
+IEEE#93471157
 NetApp training: https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home
 ontap8 cabling
 @@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
+
+
+C:\Inetpub\wwwroot
 
 Automation and sciptinging recommendations:  Ansible, Python, Bash, Linux command line
 
@@ -82,3 +85,5 @@ Baffle any openings in the rack
 Mulifactor:
 
 https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576
+
+Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-python-windows/

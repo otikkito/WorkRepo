@@ -8,7 +8,7 @@ Company intranet: https://my.netapp.com/
 
 NetApp training: https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home
 ontap8 cabling
-Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
+@@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
 Automation and sciptinging recommendations:  Ansible, Python, Bash, Linux command line

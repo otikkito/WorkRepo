@@ -3,6 +3,8 @@
 https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
 Think about joining spicework.
 
+https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
+
 bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/
 IEEE#93471157
@@ -15,7 +17,7 @@ use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 * Organize bookmarks in chrome and worknotes.txt
 * create work website.
 * Get documentation from Correy. Correy said that he will send it out in broadcast.
-* 
+* Ensure that Corey Crowther, Cory <Cory.Crowther@netapp.com> sent pdf of the instructor led class.
 
 C:\Inetpub\wwwroot
 

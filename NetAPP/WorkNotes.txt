@@ -12,7 +12,7 @@ NCDA:
 gym:http://wpr.netapp.com/rtp/fitness-center/
 cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readform&content=9GAV6W%7Ertp+caf%c3%a9%7EI%7Ecustom1%7EMobile%20Cafe%20and%20Menu%20Blast%7EMobile%20Cafe%20and%20Menu%20Blast%7E1&locID=9GAV6W&loc=rtp+caf%C3%A9
 
-kirsten laithong
+kirsten laithong after hours asset managment point of contact
 
 Work website todo:
 1) add links
@@ -42,6 +42,17 @@ Desc
 Qty
 Loc
 
+----------------------------------------
+Y cable [11:03 AM] Evans, Teresa
+    Power Cord C14 to (2x)C13 20A/250V 2ft
+​[11:03 AM] Evans, Teresa
+    Loc 122A24
+------------------------------------------
+reqular power cable[11:08 AM] Evans, Teresa
+    C14xC13x4
+​[11:09 AM] Evans, Teresa
+    Loc: 122B
+----------------------------------------------
 service now signature: 
 Kito
 US Eng Sup

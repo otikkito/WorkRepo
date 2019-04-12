@@ -2,9 +2,26 @@
 *https://wikid.netapp.com/w/Engineering_Support-RTP   ->Data center instructions
 https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
 Think about joining spicework.
+https://www.godaddy.com/garage/add-adsense-to-wordpress/
+
+RMA: https://wikid.netapp.com/w/Netapp_misc/RMA_Process
+sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
+
+NCDA: 
+
+gym:http://wpr.netapp.com/rtp/fitness-center/
+cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readform&content=9GAV6W%7Ertp+caf%c3%a9%7EI%7Ecustom1%7EMobile%20Cafe%20and%20Menu%20Blast%7EMobile%20Cafe%20and%20Menu%20Blast%7E1&locID=9GAV6W&loc=rtp+caf%C3%A9
+
+kirsten laithong
+
+Work website todo:
+1) add links
+2) install php
+
 
 https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
 
+vlan: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vlans.html
 bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/
 IEEE#93471157
@@ -13,6 +30,17 @@ ontap8 cabling
 @@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
+
+Work todo: 
+*Find all out of bandmangment card for each type of server brand.
+*create a pictorial sheet for the type of cabling and connections.
+*Create a tutorial on ssh, telnet, ftp and the installation of client and server in RedHat
+
+Asset stagging:
+Model#
+Desc
+Qty
+Loc
 
 service now signature: 
 Kito
@@ -101,3 +129,14 @@ Mulifactor:
 https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576
 
 Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-python-windows/
+
+Tickets that I worked:
+INC11391793
+INC11389721
+INC11387661
+INC11387659
+INC11386028
+INC11385570
+
+
+

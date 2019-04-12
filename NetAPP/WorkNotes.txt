@@ -14,6 +14,11 @@ cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readfo
 
 kirsten laithong after hours asset managment point of contact
 
+Work tools needed:
+-tape measure string for cabling and racking
+-box cutter
+
+
 Work website todo:
 1) add links
 2) install php

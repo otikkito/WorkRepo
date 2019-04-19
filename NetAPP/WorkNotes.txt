@@ -7,7 +7,20 @@ https://www.godaddy.com/garage/add-adsense-to-wordpress/
 RMA: https://wikid.netapp.com/w/Netapp_misc/RMA_Process
 sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
 
+ 
+ hsa/flex : https://employee.eflexgroup.com
+pierece law 919-584-5556
+allison 9192860411 ext177566
 NCDA: 
+
+Holidays:
+
+New Year’s Day
+Memorial Day
+July 4th
+Labor Day
+Thanksgiving Day
+Christmas Day
 
 gym:http://wpr.netapp.com/rtp/fitness-center/
 cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readform&content=9GAV6W%7Ertp+caf%c3%a9%7EI%7Ecustom1%7EMobile%20Cafe%20and%20Menu%20Blast%7EMobile%20Cafe%20and%20Menu%20Blast%7E1&locID=9GAV6W&loc=rtp+caf%C3%A9
@@ -22,6 +35,11 @@ Work tools needed:
 Work website todo:
 1) add links
 2) install php
+
+Model# 7365
+Desc: c13 x c14 x 1'
+QTY:10
+LOC: 275B
 
 
 https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
@@ -62,8 +80,10 @@ service now signature:
 Kito
 US Eng Sup
 --------------------
-
-
+	1529 part number for 4 feet c14xc13x4
+	4490 part number for 3 feet  c14xc13x3
+	7365 part number for 1 foot c13xc14x1
+	7420 part number for 6 feet c14xc13x6
 ******WorkTodoNetapp*********
 * Organize bookmarks in chrome and worknotes.txt
 * create work website.

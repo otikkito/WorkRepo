@@ -1,0 +1,68 @@
+ThNS0-160 
+NetApp Certified Data Administrator, ONTAP
+
+Candidates for NCDA (NetApp Certified Data Administrator) certification should have at least six to 12 months of 
+field experience implementing and administering NetApp® data storage solutions in multiprotocol environments. 
+In addition, candidates taking the NetApp Certified Data Administrator, ONTAP exam should know how to implement
+HA controller configurations, SyncMirror® software for rapid data recovery, or ONTAP® solutions with either 
+single- or multi-node configurations.e NCDA ONTAP (NS0-160) exam includes the following topics:
+
+
+NetApp Certified Data Administrator, ONTAP
+You have proven skills in performing in-depth support, administrative functions, and performance management for NetApp® data storage
+controllers running the ONTAP® operating system in NFS and Windows® (CIFS) multiprotocol environments. You understand how to implement 
+high-availability controller configurations, and have detailed knowledge of SnapMirror®, SnapRestore®, and SnapVault® technologies,
+used to manage and protect mission-critical data.
+
+NCDA logos and certificates will be granted to those individuals who successfully pass the NetApp Certified Data Administrator, ONTAP (NS0-160) exam.
+Architecture
+
+Describe the concepts or components of a NetApp storage architecture.
+Identify the configurations supported by ONTAP.
+Describe supported configurations for clusters or nodes. 
+
+Core ONTAP
+
+Describe ONTAP components or features.
+Describe the concepts or operation of Storage Virtual Machines.
+Describe how to use storage efficiency functions.
+Identify the use of management tools.
+
+High Availability
+
+Describe how to configure, monitor or troubleshoot high-availability features.
+Describe failover functions.
+
+Front-End Client Protocols
+
+Describe how to configure, monitor, or troubleshoot NAS protocols.
+Describe how to configure, monitor or troubleshoot SAN protocols.
+
+Networking
+
+Describe network concepts or components.
+Describe how to configure, monitor or troubleshoot networks.
+Describe how to configure, monitor or troubleshoot cluster interconnects. 
+
+Storage Provisioning
+
+Describe how to create, configure or expand aggregates.
+Describe how to create or configure volumes.
+Describe disks, disk shelves or RAID groups.
+
+Performance
+
+Describe how to use performance or analysis tools.
+Describe usage or rules for storage tiering.
+Describe QoS. 
+
+Security and Compliance
+
+Describe ONTAP security concepts, strategies or configurations.
+Describe encryption features.
+Describe compliance features. 
+
+Data Protection
+
+Describe NetApp storage protection concepts, operations or functions.
+Describe how to configure, administer, or troubleshoot data protection.

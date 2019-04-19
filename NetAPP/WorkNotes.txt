@@ -2,14 +2,101 @@
 *https://wikid.netapp.com/w/Engineering_Support-RTP   ->Data center instructions
 https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
 Think about joining spicework.
+https://www.godaddy.com/garage/add-adsense-to-wordpress/
 
+RMA: https://wikid.netapp.com/w/Netapp_misc/RMA_Process
+sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
+
+ 
+ hsa/flex : https://employee.eflexgroup.com
+pierece law 919-584-5556
+allison 9192860411 ext177566
+NCDA: 
+
+
+Cisco anyconnect # to call if can't access vpn: 408-822-6466
+
+​[3:53 PM] Joseph, Kito
+    thanks!
+
+Holidays:
+
+New Year’s Day
+Memorial Day
+July 4th
+Labor Day
+Thanksgiving Day
+Christmas Day
+
+gym:http://wpr.netapp.com/rtp/fitness-center/
+cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readform&content=9GAV6W%7Ertp+caf%c3%a9%7EI%7Ecustom1%7EMobile%20Cafe%20and%20Menu%20Blast%7EMobile%20Cafe%20and%20Menu%20Blast%7E1&locID=9GAV6W&loc=rtp+caf%C3%A9
+
+kirsten laithong after hours asset managment point of contact
+
+Work tools needed:
+-tape measure string for cabling and racking
+-box cutter
+
+
+Work website todo:
+1) add links
+2) install php
+
+Model# 7365
+Desc: c13 x c14 x 1'
+QTY:10
+LOC: 275B
+
+
+https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
+
+vlan: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vlans.html
 bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/
-
+IEEE#93471157
 NetApp training: https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home
 ontap8 cabling
-Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
+@@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
+
+
+Work todo: 
+*Find all out of bandmangment card for each type of server brand.
+*create a pictorial sheet for the type of cabling and connections.
+*Create a tutorial on ssh, telnet, ftp and the installation of client and server in RedHat
+
+Asset stagging:
+Model#
+Desc
+Qty
+Loc
+
+----------------------------------------
+Y cable [11:03 AM] Evans, Teresa
+    Power Cord C14 to (2x)C13 20A/250V 2ft
+​[11:03 AM] Evans, Teresa
+    Loc 122A24
+------------------------------------------
+reqular power cable[11:08 AM] Evans, Teresa
+    C14xC13x4
+​[11:09 AM] Evans, Teresa
+    Loc: 122B
+----------------------------------------------
+service now signature: 
+Kito
+US Eng Sup
+--------------------
+	1529 part number for 4 feet c14xc13x4
+	4490 part number for 3 feet  c14xc13x3
+	7365 part number for 1 foot c13xc14x1
+	7420 part number for 6 feet c14xc13x6
+******WorkTodoNetapp*********
+* Organize bookmarks in chrome and worknotes.txt
+* create work website.
+* Get documentation from Correy. Correy said that he will send it out in broadcast.
+* Ensure that Corey Crowther, Cory <Cory.Crowther@netapp.com> sent pdf of the instructor led class.
+
+C:\Inetpub\wwwroot
 
 Automation and sciptinging recommendations:  Ansible, Python, Bash, Linux command line
 
@@ -82,3 +169,16 @@ Baffle any openings in the rack
 Mulifactor:
 
 https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576
+
+Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-python-windows/
+
+Tickets that I worked:
+INC11391793
+INC11389721
+INC11387661
+INC11387659
+INC11386028
+INC11385570
+
+
+

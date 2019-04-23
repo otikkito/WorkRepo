@@ -13,6 +13,8 @@ pierece law 919-584-5556
 allison 9192860411 ext177566
 NCDA: 
 
+epic Parts supported/Documentation: http://epic.netapp.com/NetLogin.aspx?ReturnUrl=%2fCCG%2fCCGReport.aspx
+Product documentation: https://mysupport.netapp.com/documentation/productsatoz/index.html
 
 Cisco anyconnect # to call if can't access vpn: 408-822-6466
 

@@ -1,0 +1,272 @@
+-STEP 1 
+Boot filers up into Maint mode and assign the disk. Once disk have been assigned halt the filers.
+
+boot_diags
+disk show -v 
+disk remove_ownership all (only if needed)
+storage release disks (only if needed)
+disk show -a
+disk assign -n (qty)
+halt
+22/7 from boot_ontap menu for secret list
+
+From Loader prompt
+
+
+C-mode
+set-defaults
+setenv ONTAP_NG true
+setenv ntap.rlm.gdb 1
+setenv bootarg.rlm.gdb 1
+setenv ntap.init.usebootp false
+setenv bootarg.init.usebootp false
+setenv ntap.mgwd.autoconf.disable true
+setenv bootarg.mgwd.autoconf.disable true
+setenv ntap.bsdportname e0M
+setenv bootarg.bsdportname e0M
+setenv ntap.init.boot_clustered true
+setenv bootarg.init.boot_clustered true
+
+
+setenv bootarg.storageencryption.support true
+
+setenv bootarg.init.flash_optimized true
+setenv allow-flash-optimized? true
+
+setenv bootarg.init.battery_override true
+
+Add on for bimota/buell installs.
+
+
+unsetenv bootarg.nvram.no_update
+
+setenv bootarg.nvram.clear_error true
+
+setenv bootarg.init.nvram9_clear_error true 
+
+setenv bootarg.init.nvram9_stage_crc_recheck 0
+
+setenv bootarg.nvram.force_update true
+
+
+It may ask to net boot a second time, do the setenv again except for the set-defaults. 
+
+
+7-Mode
+
+set-defaults
+setenv ONTAP_NG true
+setenv ntap.rlm.gdb 1
+setenv bootarg.rlm.gdb 1
+setenv ntap.init.usebootp false
+setenv bootarg.init.usebootp false
+setenv ntap.mgwd.autoconf.disable true
+setenv bootarg.mgwd.autoconf.disable true
+setenv ntap.bsdportname e0M
+setenv bootarg.bsdportname e0M
+setenv ntap.init.boot_clustered false
+setenv bootarg.init.boot_clustered false
+
+-Step 2                                                                   (Dont change dns=...)
+ifconfig e0M -addr=10.60.157.229 -mask=255.255.255.0 -gw=10.60.157.1 -dns=10.224.223.130 -domain=gdl.englab.netapp.com
+
+ifconfig e0M -addr=10.226.7.25 -mask=255.255.255.128 -gw=10.226.7.1 -dns=10.224.223.130 -domain=gdl.englab.netapp.com
+
+or NWUZZJPJYBFDAA
+                              
+-Step 3 
+
+64 bit
+
+
+Boilermaker 8.0.x
+netboot http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [BR]
+netboot http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [BR]
+or
+netboot http://10.60.132.98/x/eng/rlse/DOT/RboilermakerN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+Rollingrock 8.1.x
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [RR]
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [RR]
+or
+netboot http://10.60.132.98/x/eng/rlse/DOT/RrollingrockN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+Sierra Nevada 8.2.x
+netboot http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [SN]
+netboot http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel [SN]
+or
+
+netboot http://10.60.132.98/x/eng/rlse/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+
+debug
+
+7netboot http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64.debug/netboot/netboot/kernel
+
+
+Fullsteam 8.3.x
+netboot http://10.60.132.117/DOT/RfullsteamN_140216_0700/final/bedrock/export/x86_64/netboot/netboot/kernel [FS]
+netboot http://10.60.132.117/DOT/RfullsteamN_140216_0700/final/bedrock/export/x86_64/netboot/netboot/kernel [FS]
+or
+
+netboot http://10.60.132.98/x/eng/rlse/DOT/RfullsteamN_140216_0700/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+
+
+
+netboot http://10.60.132.117/DOT/RfullsteamN_tested/final/bedrock/export/x86_64.debug/netboot/netboot/kernel
+
+LongBoard 8.4.x
+netboot http://10.60.132.117/DOT/mainN_tested/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+netboot http://10.60.132.117/DOT/devN_190107_0206/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+netboot http://10.60.132.117/DOT/R9.3xN_cq_nightly/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+netboot http://10.60.132.117/DOT/devN_171012_0500/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+netboot http://10.60.132.117/DOT/R9.6xN_cq_nightly/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+netboot 
+
+7 32 bit
+
+Boilermaker 8.0.x
+netboot http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86/netboot/netboot/kernel [BR]
+netboot http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86/netboot/netboot/kernel [BR]
+or
+netboot http://10.60.132.98/x/eng/rlse/DOT/RboilermakerN_tested/final/bedrock/export/x86/netboot/netboot/kernel
+
+Rollingrock 8.1.x
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86/netboot/netboot/kernel [RR]
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86/netboot/netboot/kernel [RR]
+or
+netboot http://10.60.132.98/x/eng/rlse/DOT/RrollingrockN_tested/final/bedrock/export/x86/netboot/netboot/kernel
+
+
+-Step 4y
+
+boot menu option 7 then install from url. below are the tested nightly builds. If a build is requested you can find it at ssh <user>@10.60.132.117
+the open dir cd /x/eng/rlse/DOT
+
+64 bit
+
+Boilermaker 8.0.x
+http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+
+
+Rollingrock 8.1.x
+http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+
+
+Sierra Nevada 8.2.x
+http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+
+SN debug
+http://10.60.132.117/DOT/RsierranevadaN_tested/final/bedrock/export/x86_64.debug/tarball/image.tgz
+
+Fullsteam 8.3.x
+
+
+http://10.60.132.117/DOT/RfullsteamN_140216_0700/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/8.3.2X21/final/bedrock/export/x86_64.debug/tarball/image.tgz
+
+http://10.60.132.117/DOT/R8.3.2xN/final/bedrock/export/x86_64/tarball/image.tgz
+
+LongBoard 8.4.x
+
+http://10.60.132.117/DOT/mainN_tested/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/R8.4xN_160323_0600/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/nightly/R8.4.1xN_160413_1007/final/bedrock/export/x86_64.debug/tarball/image.tgz
+
+http://10.60.132.117/DOT/R9.3xN_cq_nightly/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/R8.4xN_160718_0507/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/devN_190107_0206/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/devN_171012_0500/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/R9.2xN_cq_nightly/final/bedrock/export/x86_64/tarball/image.tgz
+
+http://10.60.132.117/DOT/R9.6xN_cq_nightly/final/bedrock/export/x86_64/tarball/image.tgz
+
+32 bit
+
+Boilermaker 8.0.x
+http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86/tarball/image.tgz
+http://10.60.132.117/DOT/RboilermakerN_tested/final/bedrock/export/x86/tarball/image.tgz
+
+
+Rollingrock 8.1.x
+http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86/tarball/image.tgz
+netboot http://10.60.132.117/DOT/RrollingrockN_tested/final/bedrock/export/x86/tarball/image.tgz
+
+
+cluster license key ETYYFLXUQUMADFAAAAAAAAAAAAAA
+
+-Step 5
+
+Enter Boot menu and type 4a to begin disk init.
+
+
+-Add license
+
+license add UYTCNCG GTLYRVH SLGLPWA KDQLGBN
+
+license add EBFARDBBVAAAAAAAAAAAAAAAAAAA
+license add QVCPRDBBVAAAAAAAAAAAAAAAAAAA
+license add YDVBQWDUSAFDAAAAAAAAAAAAAAAA
+license add SGHLQDBBVAAAAAAAAAAAAAAAAAAA 
+license add GMJWPDBBVAAAAAAAAAAAAAAAAAAA
+
+For 8.1.3
+
+
+license add -license-code UYTCNCG
+
+license add -license-code QVCPRDBBVAAAAAAAAAAAAAAAAAAA
+
+license add -license-code YDVBQWDUSAFDAAAAAAAAAAAAAAAA
+
+license add -license-code SGHLQDBBVAAAAAAAAAAAAAAAAAAA
+
+license add -license-code GMJWPDBBVAAAAAAAAAAAAAAAAAAA
+
+
+
+- Connection to a vserver/create a vserver for Cmode
+net rou route create -vserver f3240-dense-43 -routing-group c 30 30
+/24 -destination 0.0.0.0/0 -gateway 10.228.232.1 -metric 30
+
+ic	
+system node date modify -timezone US/Eastern
+
+date 201405150559.30
+
+options cf.mode ha
+failover modify -enabled true *
+  autosupport modify -support enable *
+  options autosupport.support.enable on     (7mode)
+  
+  Boot Arg for Buels To update the SP from the SP CLI use sp update http://eng-web.spin.netapp.com/engineering/x/eng/rlse/sp/3.0X13/Build.cfgnetapp/Output/SP_FW.tar.gz )
+setenv bootarg.init.nvram9_error_on_warning false
+setenv bootarg.nvram.force_update true
+setenv bootarg.init.nvram9_clear_error true
+setenv bootarg.init.nvram9_stage_crc_recheck 0
+
+/x/eng/testbedN,rtp/nate_hosts/ 
+
+Other Boot args
+setenv bootarg.init.ignore_chassis_config true
+
+
+
+
+

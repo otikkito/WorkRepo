@@ -66,8 +66,10 @@ ontap8 cabling
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
 
+
+NetApp Disk administration: http://www.datadisk.co.uk/html_docs/netapp/netapp_disk.htm
 Work todo: 
-*Find all out of bandmangment card for each type of server brand.
+*Find all out of band mangment card for each type of server brand.
 *create a pictorial sheet for the type of cabling and connections.
 *Create a tutorial on ssh, telnet, ftp and the installation of client and server in RedHat
 
@@ -186,5 +188,8 @@ INC11387659
 INC11386028
 INC11385570
 
-
+Job duties:
+•	Lab Support for NetApp datacenters; daily task: received and responded to customer inquiries to troubleshoot devices, replace disk drives, rack and stack, and decom equipment.
+•	Rack and Stack of equipment, KVM installation and configuration, ELMS updates – New entries, moves, and audits, labeling of all new equipment and cabling – front, back, bezel, and cables, MPO cartridge Installs, RMA’s replacements - CF cards, LCD panels, Disks, Fans, Power Supplies, Cable Pulls, Manage QuickTouch (QT) queue, Basic Cabling – RLM, console, Ethernet, and Power, Basic Shelf Cabling – Shelves with wiring maps, Power distribution unit (PDU) configuration and replacement
+•	Work well individually and with a team. 
 

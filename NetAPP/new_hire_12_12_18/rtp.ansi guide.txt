@@ -1,0 +1,25 @@
+Some of you are aware that we have started to use our IPAM tool to now also manage DHCP.  This will be a gradual move, but as it is starting to appear in production I wanted to do a quick howto for people not familiar with it.  An ELMS API key is required for this, so if you don’t have one then ask a neighbor for assistance (technically you can do it from the GUI but it is inefficient).
+ 
+1.       Identify DHCP relay for your VLAN.  I am using some helper scripts here.  There are multiple ways to do this.  The address you are looking for to indicate that IPAM is managing DHCP is 10.60.232.9.
+[05:16 joshuap@cycrh6rtp08 ~]: /u/jlmccorm/bin/ip_info.sh 10.231.74.1
+vlan1304(10.231.74.0/24) -mask=255.255.255.0 -gw=10.231.74.1 NST-mgmt1:andrew7
+ 
+[05:17 joshuap@cycrh6rtp08 ~]: /x/eng/rtp-bin/vlan_info -v 1304
+VLAN1304 (10.231.74.0/24)
+Description:    NST-mgmt1:andrew7
+DHCP Relay:     10.60.232.9
+IPv6 Subnet:    fd20:8b1e:b255:8598::/64
+ 
+2.       Gather information:
+a.      Hostname: foo123.gdl.englab.netapp.com          (provided by the customer)
+b.      IPv4 CIDR block: 10.231.74.0/24 (provided by ip_info.sh script run above)
+c.       MAC-Address: 00:01:02:03:04:ff                (Get from host you are configuring)
+ 
+3.       Use ELMS API to register the entry in DNS:
+[05:21 joshuap@cycrh6rtp08 ~]: elms add dns -t DHCP -h foo123.gdl.englab.netapp.com --mac="00:01:02:03:04:ff" --ipv4-cidr=10.231.74.0/24
+IP Address 10.231.74.45 assigned from 10.231.74.0/24
+Host foo123.gdl.englab.netapp.com added to dns as 10.231.74.45/00:01:02:03:04:ff
+ 
+4.       Wait for DNS to update.
+ 
+5.      PXE boot should be pointing to rtppxe.rtp.netapp.com so you can net-boot your favorite OS.

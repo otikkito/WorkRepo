@@ -202,3 +202,307 @@ Job duties:
 •	Rack and Stack of equipment, KVM installation and configuration, ELMS updates – New entries, moves, and audits, labeling of all new equipment and cabling – front, back, bezel, and cables, MPO cartridge Installs, RMA’s replacements - CF cards, LCD panels, Disks, Fans, Power Supplies, Cable Pulls, Manage QuickTouch (QT) queue, Basic Cabling – RLM, console, Ethernet, and Power, Basic Shelf Cabling – Shelves with wiring maps, Power distribution unit (PDU) configuration and replacement
 •	Work well individually and with a team. 
 
+
+
+as: kito
+***********************************************************************
+You are attempting to log into a NetApp owned and controlled system.
+Unauthorized access and/or improper use of this system may result in
+disciplinary action, termination of employment and possibly civil and
+criminal liability.  By using this system you agree to any published
+NetApp policy covering such use, including the
+
+NetApp Code of Conduct found at Integrity and Compliance Office Website;
+http://legal.corp.netapp.com/ico/wp-content/uploads/2012/05/NetApp_COC_internal.pdf
+NetApp Data Classification Policy found at Data Classification Policy;
+http://it-web.corp.netapp.com/support_services/policies/security_and_you/protecting_netapp_data.html.
+
+The system and the data, files and information contained herein are the
+property of NetApp and may contain confidential and/or personal data.
+Except where prohibited by law, NetApp may in its sole discretion use,
+intercept, monitor, record, copy, audit, inspect, delete, or modify
+such Information and further may disclose such Information to NetApp
+personnel, law enforcement agencies, or any other third parties as
+NetApp deems necessary to conduct its business and/or in accordance
+with relevant laws.
+***********************************************************************
+kito@cyclrtp.rtp.netapp.com's password:
+Access denied
+kito@cyclrtp.rtp.netapp.com's password:
+Last login: Wed Mar 20 12:35:19 2019 from dc-pxy-rsp-hap-inf-a2-eth1.rtp.eng.netapp.com
+
+****************************************************************************
+
+  Welcome to cycrh6rtp50.rtp.eng.netapp.com at RTP
+
+  Linux cycrh6rtp50.rtp.eng.netapp.com 2.6.32-696.23.1.el6.x86_64 x86_64
+
+   If there are any problems, please submit a request to:
+   http://netappeng.service-now.com
+
+   For information about system outages see:
+   http://onestop.netapp.com/portal/
+
+   For information about the function of a given machine see:
+   https://wikid.netapp.com/w/Engineering_Support/Build_Infrastructure/RTP
+
+****************************************************************************
+[kito@cycrh6rtp50 ~]$ bash
+bash: /u/kito/.bashrc_colors: No such file or directory
+[14:25 kito@cycrh6rtp50 ~]: ssh
+usage: ssh [-1246AaCfgKkMNnqsTtVvXxYy] [-b bind_address] [-c cipher_spec]
+           [-D [bind_address:]port] [-e escape_char] [-F configfile]
+           [-I pkcs11] [-i identity_file]
+           [-L [bind_address:]port:host:hostport]
+           [-l login_name] [-m mac_spec] [-O ctl_cmd] [-o option] [-p port]
+           [-R [bind_address:]port:host:hostport] [-S ctl_path]
+           [-W host:port] [-w local_tun[:remote_tun]]
+           [user@]hostname [command]
+[14:25 kito@cycrh6rtp50 ~]:
+[14:25 kito@cycrh6rtp50 ~]: ssh
+usage: ssh [-1246AaCfgKkMNnqsTtVvXxYy] [-b bind_address] [-c cipher_spec]
+           [-D [bind_address:]port] [-e escape_char] [-F configfile]
+           [-I pkcs11] [-i identity_file]
+           [-L [bind_address:]port:host:hostport]
+           [-l login_name] [-m mac_spec] [-O ctl_cmd] [-o option] [-p port]
+           [-R [bind_address:]port:host:hostport] [-S ctl_path]
+           [-W host:port] [-w local_tun[:remote_tun]]
+           [user@]hostname [command]
+[14:25 kito@cycrh6rtp50 ~]:
+[14:25 kito@cycrh6rtp50 ~]: ssh 10.226.182.1
+The authenticity of host '10.226.182.1 (10.226.182.1)' can't be established.
+RSA key fingerprint is ac:66:ad:12:44:cd:97:11:2c:99:48:7b:2d:d7:e2:ee.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.226.182.1' (RSA) to the list of known hosts.
+
+ ********************************************************************************
+ *                                                                              *
+ *      NNNNNNNNNNNNNNNNNNNNNN       __  ___  __      _   __  _  _              *
+ *      NNNNNNNNNNNNNNNNNNNNNN      |__)  |  |__) __ | \ (_  / \ _)             *
+ *      NNNNNNNNNNNNNNNNNNNNNN      |  \  |  |       |_/ __) \_/ _)             *
+ *      NNNNNNNNNNNNNNNNNNNNNN                                                  *
+ *      NNNNNNN        NNNNNNN                                                  *
+ *      NNNNNNN        NNNNNNN    Bldg: 4 / Lab: GDL / Row: LDF / Rack: 18      *
+ *      NNNNNNN        NNNNNNN                                                  *
+ *      NNNNNNN        NNNNNNN                                                  *
+ *      NNNNNNN        NNNNNNN                                                  *
+ *      NNNNNNN        NNNNNNN                                                  *
+ *                                                                              *
+ *              *This is a NetApp RTP Engineering computer system*              *
+ *                                                                              *
+ *      Unauthorized or improper use of this system may result in               *
+ *      administrative or disciplinary action. Do not make changes to this      *
+ *      or any system in RTP Engineering unless *authorized* to do so.          *
+ *                                                                              *
+ *      By continuing to use this system you indicate your awareness of and     *
+ *      consent to these terms and conditions of use.  LOG OFF IMMEDIATELY      *
+ *      if you do not agree to the conditions stated in this warning.           *
+ *                                                                              *
+ ********************************************************************************
+ *                                                                              *
+ *      NOTICE:  Any Changes Made To This Switch MUST Also Be Made On The       *
+ *                                                                              *
+ *                          vPC Peer. (RTP-DS04)                                *
+ *                                                                              *
+ ********************************************************************************
+Password:
+Bad terminal type: "xterm". Will assume vt100.
+Cisco Nexus Operating System (NX-OS) Software
+TAC support: http://www.cisco.com/tac
+Copyright (C) 2002-2015, Cisco and/or its affiliates.
+All rights reserved.
+The copyrights to certain works contained in this software are
+owned by other third parties and used and distributed under their own
+licenses, such as open source.  This software is provided "as is," and unless
+otherwise stated, there is no warranty, express or implied, including but not
+limited to warranties of merchantability and fitness for a particular purpose.
+Certain components of this software are licensed under
+the GNU General Public License (GPL) version 2.0 or
+GNU General Public License (GPL) version 3.0  or the GNU
+Lesser General Public License (LGPL) Version 2.1 or
+Lesser General Public License (LGPL) Version 2.0.
+A copy of each such license is available at
+http://www.opensource.org/licenses/gpl-2.0.php and
+http://opensource.org/licenses/gpl-3.0.html and
+http://www.opensource.org/licenses/lgpl-2.1.php and
+http://www.gnu.org/licenses/old-licenses/library.txt.
+RTP-DS03-41LD18# sh run interface vlan 787
+
+!Command: show running-config interface Vlan787
+!Time: Wed May  1 14:27:47 2019
+
+version 6.1(2)I3(5)
+
+interface Vlan787
+  description Perfqa-Dev-mgmt3:Wilson
+  no shutdown
+  mtu 9216
+  no ip redirects
+  ip address 10.226.182.2/24
+  no ipv6 redirects
+  ip ospf passive-interface
+  ip router ospf 1 area 10.226.0.0
+  hsrp version 2
+  hsrp 787
+    preempt delay minimum 180
+    priority 120 forwarding-threshold lower 1 upper 120
+    ip 10.226.182.1
+  ip dhcp relay address 10.60.132.162
+
+RTP-DS03-41LD18# exit
+Connection to 10.226.182.1 closed.
+[14:28 kito@cycrh6rtp50 ~]: host 10.60.132.162
+162.132.60.10.in-addr.arpa domain name pointer rtppxe.rtp.netapp.com.
+[14:28 kito@cycrh6rtp50 ~]: el fo3650x04
+-  Serial  Console0
+-  Eth     e1a       ../../../Rack:13/NetSw:perfqa-cisco-5596x02/Eth: 1-45
+-  Eth     e1b       ../../../Rack:13/NetSw:perfqa-cisco-5596x02/Eth: 1-46
+-  Eth     eth0      ../../../Rack:29/NetSw:rtp-as01-41ss29/Eth: 14
+-  Eth     eth1
+-  PS      ps1       ../../PDU:pd41ss19/Outlet: Right 3 (3xy)
+-  Eth     rlm0      ../../../Rack:29/NetSw:rtp-as01-41ss29/Eth: 13
+-  Serial  serial0
+[14:29 kito@cycrh6rtp50 ~]: ssh rtp-as01-41ss29
+
+************************************************************************
+*                                                                      *
+*              NNNNNNNNNNNNNNNNNNNNNNN                                 *
+*              NNNNNNNNNNNNNNNNNNNNNNN                                 *
+*              NNNNNNNNNNNNNNNNNNNNNNN                                 *
+*              NNNNNNN         NNNNNNN         RTP                     *
+*              NNNNNNN         NNNNNNN         ENGINEERING             *
+*              NNNNNNN         NNNNNNN                                 *
+*              NNNNNNN         NNNNNNN                                 *
+*              NNNNNNN         NNNNNNN                                 *
+*              NNNNNNN         NNNNNNN                                 *
+*                                                                      *
+*              *This is a NetApp RTP Engineering computer system*      *
+*                                                                      *
+* Unauthorized or improper use of this system may result in            *
+* administrative or disciplinary action. Do not make changes to this   *
+* or any system in RTP Engineering unless *authorized* to do so.       *
+*                                                                      *
+* By continuing to use this system you indicate your awareness of and  *
+* consent to these terms and conditions of use.  LOG OFF IMMEDIATELY   *
+* if you do not agree to the conditions stated in this warning.        *
+************************************************************************
+Password:
+Password:
+Password:
+Bad terminal type: "xterm". Will assume vt100.
+Cisco Nexus Operating System (NX-OS) Software
+TAC support: http://www.cisco.com/tac
+Copyright (C) 2002-2015, Cisco and/or its affiliates.
+All rights reserved.
+The copyrights to certain works contained in this software are
+owned by other third parties and used and distributed under their own
+licenses, such as open source.  This software is provided "as is," and unless
+otherwise stated, there is no warranty, express or implied, including but not
+limited to warranties of merchantability and fitness for a particular purpose.
+Certain components of this software are licensed under
+the GNU General Public License (GPL) version 2.0 or
+GNU General Public License (GPL) version 3.0  or the GNU
+Lesser General Public License (LGPL) Version 2.1 or
+Lesser General Public License (LGPL) Version 2.0.
+A copy of each such license is available at
+http://www.opensource.org/licenses/gpl-2.0.php and
+http://opensource.org/licenses/gpl-3.0.html and
+http://www.opensource.org/licenses/lgpl-2.1.php and
+http://www.gnu.org/licenses/old-licenses/library.txt.
+RTP-LF01-41SS23# sh mac
+access-lists    address-table
+RTP-LF01-41SS23# sh mac address-table
+address        count          interface      static
+aging-time     dynamic        notification   vlan
+RTP-LF01-41SS23# sh mac address-table interface
+ethernet       port-channel
+RTP-LF01-41SS23# sh fex
+  FEX         FEX           FEX                       FEX
+Number    Description      State            Model            Serial
+------------------------------------------------------------------------
+121  RTP-AS01-41SS20                Online   N2K-C2248TP-E-1GE   FOX1848GCH7
+122  RTP-AS01-41SS23                Online   N2K-C2248TP-E-1GE   FOX1844G4WP
+123  RTP-AS01-41SS24                Online     N2K-C2248TP-1GE   SSI15180CZ6
+124  RTP-AS01-41SS29                Online   N2K-C2248TP-E-1GE   FOX1845G3EM
+126  RTP-AS02-41ss20                Online   N2K-C2248TP-E-1GE   FOX1932G1AU
+RTP-LF01-41SS23# sh int stat fex 124
+
+--------------------------------------------------------------------------------
+Port          Name               Status    Vlan      Duplex  Speed   Type
+--------------------------------------------------------------------------------
+Eth124/1/1    RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/2    RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/3    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/4    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/5    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/6    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/7    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/8    RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/9    RTP-AS01-41SS29    notconnec 948       auto    auto    --
+Eth124/1/10   RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/11   RTP-AS01-41SS29    connected 953       full    100     --
+Eth124/1/12   RTP-AS01-41SS29    connected 953       full    100     --
+Eth124/1/13   RTP-AS01-41SS29    connected 787       full    100     --
+Eth124/1/14   RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/15   RTP-AS01-41SS29    connected 787       full    100     --
+Eth124/1/16   RTP-AS01-41SS29    notconnec 787       auto    auto    --
+Eth124/1/17   RTP-AS01-41SS29    connected 787       full    100     --
+Eth124/1/18   RTP-AS01-41SS29    connected 786       full    1000    --
+Eth124/1/19   RTP-AS01-41SS29    notconnec 787       auto    auto    --
+Eth124/1/20   RTP-AS01-41SS29    notconnec 787       auto    auto    --
+Eth124/1/21   RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/22   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/23   RTP-AS01-41SS29    connected 953       full    1000    --
+Eth124/1/24   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/25   RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/26   RTP-AS01-41SS29    connected 953       full    1000    --
+Eth124/1/27   RTP-AS01-41SS29    connected 787       full    100     --
+Eth124/1/28   RTP-AS01-41SS29    notconnec 787       auto    auto    --
+Eth124/1/29   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/30   RTP-AS01-41SS29    connected 787       full    1000    --
+Eth124/1/31   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/32   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/33   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/34   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/35   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/36   RTP-AS01-41SS29    connected 785       full    1000    --
+Eth124/1/37   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/38   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/39   RTP-AS01-41SS29    connected 948       full    1000    --
+Eth124/1/40   RTP-AS01-41SS29    notconnec 948       auto    auto    --
+Eth124/1/41   RTP-AS01-41SS29    connected 948       full    100     --
+Eth124/1/42   RTP-AS01-41SS29    connected 948       full    100     --
+RTP-LF01-41SS23# sh mac address-table
+address        count          interface      static
+aging-time     dynamic        notification   vlan
+RTP-LF01-41SS23# sh mac address-table interface Eth124/1/14
+Legend:
+        * - primary entry, G - Gateway MAC, (R) - Routed MAC, O - Overlay MAC
+        age - seconds since last seen,+ - primary entry using vPC Peer-Link,
+        (T) - True, (F) - False
+   VLAN     MAC Address      Type      age     Secure NTFY Ports
+---------+-----------------+--------+---------+------+----+------------------
+*  787     5cf3.fc4c.1610   dynamic  0         F      F    Eth124/1/14
+*  787     5cf3.fc52.1610   dynamic  0         F      F    Eth124/1/14
+RTP-LF01-41SS23# sh mac address-table interface Eth124/1/17
+Legend:
+        * - primary entry, G - Gateway MAC, (R) - Routed MAC, O - Overlay MAC
+        age - seconds since last seen,+ - primary entry using vPC Peer-Link,
+        (T) - True, (F) - False
+   VLAN     MAC Address      Type      age     Secure NTFY Ports
+---------+-----------------+--------+---------+------+----+------------------
+RTP-LF01-41SS23# sh mac address-table interface Eth124/1/17
+Legend:
+        * - primary entry, G - Gateway MAC, (R) - Routed MAC, O - Overlay MAC
+        age - seconds since last seen,+ - primary entry using vPC Peer-Link,
+        (T) - True, (F) - False
+   VLAN     MAC Address      Type      age     Secure NTFY Ports
+---------+-----------------+--------+---------+------+----+------------------
+RTP-LF01-41SS23# sh mac address-table interface Eth124/1/17
+Legend:
+        * - primary entry, G - Gateway MAC, (R) - Routed MAC, O - Overlay MAC
+        age - seconds since last seen,+ - primary entry using vPC Peer-Link,
+        (T) - True, (F) - False
+   VLAN     MAC Address      Type      age     Secure NTFY Ports
+---------+-----------------+--------+---------+------+----+------------------
+RTP-LF01-41SS23#

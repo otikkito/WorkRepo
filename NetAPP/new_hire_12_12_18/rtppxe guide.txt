@@ -1,0 +1,120 @@
+10.60.132.162 - is the IP pxe server
+
+1.) ssh rtppxe.rtp.netapp.com (ssh into server)
+
+2.) cd /etc (change directory)
+
+3.) sudo vi dhcpd.conf (takes you to the file you will edit)   
+       "shift g" to move to bottom of pxe file
+
+4.) press "i" and scroll all the way to the bottom
+
+5a.) for esx or linux follow this template also for **esx**
+host dpg-esx-210-188 {
+hardware ethernet e4:1f:13:ba:7d:78;
+fixed-address dpg-esx-210-188;
+option host-name "dpg-esx-210-188.gdl.englab.netapp.com";
+}
+
+5b.) for windows follow this template
+
+host mva-dev-smhv-02 {
+hardware ethernet 00:26:2D:0A:9C:A2;
+fixed-address mva-dev-smhv-02;
+option host-name "mva-dev-smhv-02";
+next-server 10.60.250.226;
+filename "Boot\\x86\\wdsnbp.com";
+}
+
+6.) after you enter your info into the file press escape,
+then press :wq to write to file 
+            or :q to quit without saving 
+            or :q! to quit if you have typed something.
+ 
+7.) log into the core switch of that quadrant  
+    ssh gdl-ds01 / 03 / 05 / 07   
+    ssh RTP-DS09  for lab 1
+
+    show run int vl < whatever vlan your looking for > to make sure your vlan is listed  
+
+    look for dhcp relay address which 
+    should be rtppxe or 10.60.132.162
+    if not there then you have to add it(ask for help on this)
+    then exit and then you will have to do step 8
+
+8.) ssh rtppxe 
+    check to make sure your subnet and netmask are in the file
+    grep "subnet (10.226.228.0)" /etc/dhcpd.conf
+                 the broadcast is the gatway but with a zero as last octet
+ 
+    Example: grep 10.227.12.0 /etc/dhcpd.conf
+
+     if it comes back with anything you're fine   
+     if not, 
+
+    vi /etc/dhcpd.conf into the file to add the correct subnet/netmask  
+    this is what you will add to pxeserver
+
+    Checking Subnets for RTPPXE \ DHCPGDL01
+
+	1. ssh rtppxe
+	2. grep <subnet> /etc/dhcpd.conf
+	ex: grep 10.225.12.0 /etc/dhcpd.conf
+
+	# VLAN 1087
+	# added by Robert Conlan 11/27/2013
+	subnet 10.227.12.0 netmask 255.255.254.0 {
+	option routers 10.227.12.1;
+	next-server 10.60.132.162;
+	filename "linux/pxelinux.0";
+	option domain-name "gdl.englab.netapp.com";
+	option domain-name-servers 10.224.223.130, 10.224.223.131;
+	option subnet-mask 255.255.254.0;
+	option nis-domain "netapp.com";
+	option nis-servers 10.227.254.51, 10.227.254.52;
+	}
+
+   
+
+9.) sudo /sbin/service dhcpd configtest   If you did everything right nothing will show. 
+    sudo /etc/init.d/dhcpd configtest
+
+
+10.) sudo /etc/init.d/dhcpd restart or reload(restarts the server so your changes will take effect)
+
+11.) in the pxe server
+     vi /etc/dhcpd.conf pxeboot file and edit
+
+
+
+
+** You are pxebooting off of the e0a port not the rlm port***
+
+
+
+
+
+
+
+
+
+
+log into the core switch of that quadrant  
+ssh gdl-ds01 / 03 / 05 / 07   
+
+show run int vl < whatever vlan your looking for >   
+
+look for dhcp relay address which 
+should be rtppxe or 10.60.132.162  
+
+ssh rtppxe 
+check to make sure your subnet and netmask are in the file
+grep "subnet 10.226.228.0" /etc/dhcpd.conf
+             ip address of server 
+
+vi /etc/dhcpd.conf file for the correct subnet/gateway  
+   
+if it comes back with anything you're fine   
+if not, edit the file 
+
+vi /etc/dhcpd.conf pxeboot file and edit

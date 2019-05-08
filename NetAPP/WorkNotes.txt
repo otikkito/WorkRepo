@@ -4,12 +4,18 @@ https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp train
 Think about joining spicework.
 https://www.godaddy.com/garage/add-adsense-to-wordpress/
 
+
+Katana:  https://wikid.netapp.com/w/Katana_RTP
+
 RMA: https://wikid.netapp.com/w/Netapp_misc/RMA_Process
 sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
 
 http://www.openculture.com/ 
  
 godaddy: 4390
+ 
+ 
+dhcp:PXE, 
  
 hsa/flex : https://employee.eflexgroup.com
 pierece law 919-584-5556
@@ -42,7 +48,7 @@ Thanksgiving Day
 Christmas Day
 
 gym:http://wpr.netapp.com/rtp/fitness-center/
-cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/content?readform&content=9GAV6W%7Ertp+caf%c3%a9%7EI%7Ecustom1%7EMobile%20Cafe%20and%20Menu%20Blast%7EMobile%20Cafe%20and%20Menu%20Blast%7E1&locID=9GAV6W&loc=rtp+caf%C3%A9
+cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/MenuContent?openform&content=9GAV6W~RTP+Cafe~1~rm~Restaurant%20Menus~Menu~1&locID=9GAV6W&loc=rtp+cafe
 
 kirsten laithong after hours asset managment point of contact
 
@@ -72,7 +78,10 @@ ontap8 cabling
 @@@@2Benifits portal and time : https://hes-ep.prismhr.com/#/auth/login
 use contract labor and cost code 17c1-189/1=Infrastructuure 2 contract labor
 
-
+common switch 2248, 5596, 3132c, 3232,
+atto
+brocade
+ 
 
 NetApp Disk administration: http://www.datadisk.co.uk/html_docs/netapp/netapp_disk.htm
 Work todo: 

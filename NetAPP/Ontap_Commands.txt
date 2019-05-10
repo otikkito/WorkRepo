@@ -1,0 +1,50 @@
+help
+Available commands:
+
+savenv              Save the environmental variables.
+netboot             Boots the supplied URL off the network.
+boot_diags          Boots the diagnostic image off of the boot device.
+boot_backup         Boots the backup image of Data ONTAP off of the boot device.
+boot_primary        Boots the primary image of Data ONTAP off of the boot device.
+boot_ontap          Boots the correct image of Data ONTAP
+update_flash        Updates the boot flash with the firmware image on the boot device.
+flash               Update a flash memory device
+sp status           Display the BMC status
+sp setup            Setup the BMC LAN via IPMI.
+
+If no arguments are present, then the current settings will
+be displayed.
+sp reboot           Reboots the BMC
+fc                  Compare two files from boot media in binary mode. This commandwill not work with network protocol.
+decryption          Decryption File to the disk by input key and data files
+encryption          Encryption File to the disk by input key and data files
+create_file         Create Encryption Key File or Random Data File command
+tar                 Extract zipped files in the .tgz or .zip format.
+version             Print the firmware version
+bye                 Reset the system.
+set date            Set current date
+set time            Set current time
+set console         Change the active console device
+lsmod               Per-file metadata.
+autoboot            Automatic system bootstrap.
+go                  Start a previously loaded program.
+boot_recovery       Boots a recovery image of Data ONTAP off of backup boot media.
+If not present there, it will boot from the USB device
+boot                Load an executable file into memory and execute it
+load                Load an executable file into memory without executing it
+ndp                 Display or modify the NDP Table(IPv6 only)
+ping                Ping a remote IP host.
+arp                 Display or modify the ARP Table
+ifconfig            Configure the Ethernet interface
+show date           Display current time according to RTC
+show time           Display current time according to RTC
+show devices        Display information about the installed devices.
+saveenv             Save the environmental variables.
+unsetenv            Delete an environment variable.
+set-defaults        Reset all system environmental variables to default values.
+setenv              Set an environment variable.
+printenv            Display the environment variables
+undi                UNDI driver diagnostic command
+help                Obtain help for loader commands
+
+For more information about a command, enter 'help command-name'

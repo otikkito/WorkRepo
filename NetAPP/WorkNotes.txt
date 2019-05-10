@@ -22,7 +22,7 @@ pierece law 919-584-5556
 allison 9192860411 ext177566
 NCDA: 
 
-Move item in elms from transit use move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain)
+Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain)
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions
 
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
@@ -515,3 +515,9 @@ Legend:
    VLAN     MAC Address      Type      age     Secure NTFY Ports
 ---------+-----------------+--------+---------+------+----+------------------
 RTP-LF01-41SS23#
+
+https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
+https://wikid.netapp.com/w/Katana_RTP
+
+to change port baud rate on Netapp Controller: set deviceport port 13 baud 115200
+

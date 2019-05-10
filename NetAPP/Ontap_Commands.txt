@@ -29,7 +29,7 @@ lsmod               Per-file metadata.
 autoboot            Automatic system bootstrap.
 go                  Start a previously loaded program.
 boot_recovery       Boots a recovery image of Data ONTAP off of backup boot media.
-If not present there, it will boot from the USB device
+                    If not present there, it will boot from the USB device
 boot                Load an executable file into memory and execute it
 load                Load an executable file into memory without executing it
 ndp                 Display or modify the NDP Table(IPv6 only)

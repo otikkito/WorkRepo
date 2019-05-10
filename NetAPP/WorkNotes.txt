@@ -13,9 +13,16 @@ sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/
 http://www.openculture.com/ 
  
 godaddy: 4390
- 
- 
+
+Katana notes:
+https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
+https://wikid.netapp.com/w/Katana_RTP
+https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
+
+
 dhcp:PXE, 
+ 
+3 modes of filler: loader, maintance, cluster 
  
 hsa/flex : https://employee.eflexgroup.com
 pierece law 919-584-5556

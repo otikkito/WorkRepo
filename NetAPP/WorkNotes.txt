@@ -21,7 +21,23 @@ https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 
 
 el command in cycle server to list connections: el <hostname>
+vlan_info from the bash terminal
+--------------------------------------------------------
+Host rtpnpi-kat-se-1a.gdl.englab.netapp.com added to dns as 10.228.245.160
 
+Host rtpnpi-kat-se-1a-bmc.gdl.englab.netapp.com added to dns as 10.228.245.166
+
+Host rtpnpi-kat-se-1b.gdl.englab.netapp.com added to dns as 10.228.245.167
+
+Host rtpnpi-kat-se-1b-bmc.gdl.englab.netapp.com added to dns as 10.228.245.168
+
+TO reserve IP address use DNS Add CIDR in move master.
+In bluecat yellow icon is the default gateway
+set controller to the above IP address: 
+*syntax: ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
+																					|>Use this DNS
+
+---------------------------------------------------------
 dhcp:PXE, 
  
 3 modes of filler: loader, maintance, cluster 
@@ -78,6 +94,7 @@ LOC: 275B
 Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
 BMC: to get from the bmc to loader sceen press control-D
 BMC: to get to the BMC press control G
+To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
 ----------------------
 
 https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now

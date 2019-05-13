@@ -20,6 +20,8 @@ https://wikid.netapp.com/w/Katana_RTP
 https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 
 
+el command in cycle server to list connections: el <hostname>
+
 dhcp:PXE, 
  
 3 modes of filler: loader, maintance, cluster 
@@ -72,7 +74,11 @@ Model# 7365
 Desc: c13 x c14 x 1'
 QTY:10
 LOC: 275B
-
+----------------------
+Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
+BMC: to get from the bmc to loader sceen press control-D
+BMC: to get to the BMC press control G
+----------------------
 
 https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
 

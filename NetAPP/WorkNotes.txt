@@ -22,6 +22,19 @@ https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal
+
+To add port to vlan:
+switch# configure terminal
+
+switch(config)# interface ethernet 1/7
+
+switch(config-if)# switchport access vlan 2
+
+switch(config-if)# end
+
+switch(config-if)# copy run start
+--------------------------------------------------------
+To find the bmc version run: "bmc version" from bmc prompt -> control g enter
 --------------------------------------------------------
 Host rtpnpi-kat-se-1a.gdl.englab.netapp.com added to dns as 10.228.245.160
 
@@ -33,15 +46,37 @@ Host rtpnpi-kat-se-1b-bmc.gdl.englab.netapp.com added to dns as 10.228.245.168
 
 TO reserve IP address use DNS Add CIDR in move master.
 In bluecat yellow icon is the default gateway
-set controller to the above IP address: 
+sp setup -a=10.228.245.166 -n=255.255.255.128 -g=10.228.245.129
+
+"bye" at the loader prompts reboots it the system.
+
+set controller to the above IP address: (can also use "fgen" script to create output
 *syntax: ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
 																					|>Use this DNS
 
 ---------------------------------------------------------
+
+heat tool:  /x/eng/rtp-bin/heat211/   common.cfg
+ipinfo
+To update all firmware:
+assign a port to a vlan: 
+
 dhcp:PXE, 
  
 3 modes of filler: loader, maintance, cluster 
  
+	Katana – FAS8300, FAS8700, AFF-A400, AFF-A600 (P2)
+	Saber – AFF-A320 (P2 and  Pilots arrive ng soon)
+	Tahiti 
+	Coruscant (Solidfire) – H615C
+	Bono and Edge cards (Bonos have been removed; Edge just installed today)
+	Dagger – these should arrived this week
+	Bandit – a ways out
+
+
+CO-OP NPI – YES
+CO-OP NPI – NO, rope in a Operations team member
+
 hsa/flex : https://employee.eflexgroup.com
 pierece law 919-584-5556
 allison 9192860411 ext177566
@@ -93,7 +128,7 @@ LOC: 275B
 ----------------------
 Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
 BMC: to get from the bmc to loader sceen press control-D
-BMC: to get to the BMC press control G
+BMC: to get to the BMC press control "G" then enter
 To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
 ----------------------
 

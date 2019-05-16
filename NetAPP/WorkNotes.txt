@@ -19,6 +19,12 @@ https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
 https://wikid.netapp.com/w/Katana_RTP
 https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 
+autoboot
+-------------------------------------------
+power cycle:
+5 sec power cycle: rpower <hostname> 
+turn off the device: rpower <hostname> off
+turn on the device: rpower <hostname> on
 
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal

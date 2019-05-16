@@ -1,24 +1,56 @@
 *My netapp-> support -> netapp customer support -> Doc and knowledgebase
-*https://wikid.netapp.com/w/Engineering_Support-RTP   ->Data center instructions
-https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   ->Netapp trainging modules.
-Think about joining spicework.
-https://www.godaddy.com/garage/add-adsense-to-wordpress/
+Cisco anyconnect # to call if can't access vpn: 408-822-6466
 
 
-Katana:  https://wikid.netapp.com/w/Katana_RTP
-
-RMA: https://wikid.netapp.com/w/Netapp_misc/RMA_Process
+Websites:
+------------------------------------------------------------------------------------------
+Netapp trainging modules -> https://netapp.sabacloud.com/Saba/Web_spf/NA1PRD0047/local/home   
+Katana bringup and install (Ved):  https://wikid.netapp.com/w/Katana_RTP
+Katana notes -> https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
+Katana notes -> https://wikid.netapp.com/w/Katana_RTP
+Katana notes -> https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
+RMA (VED) -> https://wikid.netapp.com/w/Netapp_misc/RMA_Process
 sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
-
-http://www.openculture.com/ 
+Data center instructions (VED) -> https://wikid.netapp.com/w/Engineering_Support-RTP
+Wiki for service now -> https://wikid.netapp.com/w/ServiceNow-RTP   
+gym -> http://wpr.netapp.com/rtp/fitness-center/
+cafe -> http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/MenuContent?openform&content=9GAV6W~RTP+Cafe~1~rm~Restaurant%20Menus~Menu~1&locID=9GAV6W&loc=rtp+cafe
+epic Parts supported/Documentation -> http://epic.netapp.com/NetLogin.aspx?ReturnUrl=%2fCCG%2fCCGReport.aspx
+Product documentation -> https://mysupport.netapp.com/documentation/productsatoz/index.html
+Heat user guide (ved) -> http://web.spin.eng.netapp.com/x/eng/docs/heat/current/doc/user.html#intro 
+------------------------------------------------------------------------------------------
  
-godaddy: 4390
+ Username and passowrds:
+------------------------------------------------------------------------------------------
+ontap username: admin password: no password just blank 
+Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
 
-Katana notes:
-https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
-https://wikid.netapp.com/w/Katana_RTP
-https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
+------------------------------------------------------------------------------------------
 
+common consumables:
+------------------------------------------------------------------------------------------
+
+
+
+Networking notes:
+------------------------------------------------------------------------------------------
+@
+To add port to vlan:
+switch# configure terminal
+switch(config)# interface ethernet 1/7
+switch(config-if)# switchport access vlan 2
+switch(config-if)# end
+switch(config-if)# copy run start
+@
+cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
+10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
+Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
+------------------------------------------------------------------------------------------
+
+ELms notes:
+------------------------------------------------------------------------------------------
+Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain)
+------------------------------------------------------------------------------------------
 autoboot
 -------------------------------------------
 power cycle:
@@ -29,16 +61,13 @@ turn on the device: rpower <hostname> on
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal
 
-To add port to vlan:
-switch# configure terminal
-
-switch(config)# interface ethernet 1/7
-
-switch(config-if)# switchport access vlan 2
-
-switch(config-if)# end
-
-switch(config-if)# copy run start
+1 meter 100gig cable PN#112-00574
+net port show
+------
+to create the cluser
+username: admin password: blank
+"fgen" to do node name setup 
+c to c d ,d to d
 --------------------------------------------------------
 To find the bmc version run: "bmc version" from bmc prompt -> control g enter
 --------------------------------------------------------
@@ -79,6 +108,7 @@ dhcp:PXE,
 	Dagger – these should arrived this week
 	Bandit – a ways out
 
+Bash guide: https://guide.bash.academy/
 
 CO-OP NPI – YES
 CO-OP NPI – NO, rope in a Operations team member
@@ -88,30 +118,21 @@ pierece law 919-584-5556
 allison 9192860411 ext177566
 NCDA: 
 
-Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain)
+
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions
 
-10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
-Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
 
-epic Parts supported/Documentation: http://epic.netapp.com/NetLogin.aspx?ReturnUrl=%2fCCG%2fCCGReport.aspx
-Product documentation: https://mysupport.netapp.com/documentation/productsatoz/index.html
 
-Cisco anyconnect # to call if can't access vpn: 408-822-6466
 
-cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 
-​[3:53 PM] Joseph, Kito
-    thanks!
 
-Holidays:
 
-New Year’s Day
-Memorial Day
-July 4th
-Labor Day
-Thanksgiving Day
-Christmas Day
+
+
+
+
+
+
 
 gym:http://wpr.netapp.com/rtp/fitness-center/
 cafe:http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/MenuContent?openform&content=9GAV6W~RTP+Cafe~1~rm~Restaurant%20Menus~Menu~1&locID=9GAV6W&loc=rtp+cafe
@@ -132,13 +153,13 @@ Desc: c13 x c14 x 1'
 QTY:10
 LOC: 275B
 ----------------------
-Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
+
 BMC: to get from the bmc to loader sceen press control-D
 BMC: to get to the BMC press control "G" then enter
 To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
 ----------------------
 
-https://wikid.netapp.com/w/ServiceNow-RTP    ->Wiki for service now
+
 
 vlan: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vlans.html
 bluecat address manager I# :ipam.eng.netapp.com/app
@@ -215,19 +236,6 @@ Ontap simulator: https://community.netapp.com/t5/Developer-Network-Articles-and-
 ****Do not load any builds older than 3/14 on any Saber / Tahiti systems,
  you can brick the shelves and they need sent overseas for repair.****
  
-Sysadmin:
----------
-1. Be nice. Be likable. Be the best you that you can!
-2. Monitor Your Systems
-3. Perform Disaster Recovery Planning
-4. Keep Your Users Informed
-5. Back Up Everything
-6. Check Your Log Files
-7. Implement Strong Security
-8. Document Your Work
-9. Automate Routine & Complex Tasks
-10. Beware the Late Friday Afternoon Task
-
 
 Knowdlege area while at NetApp
 **ontap command line
@@ -587,8 +595,6 @@ Legend:
 ---------+-----------------+--------+---------+------+----+------------------
 RTP-LF01-41SS23#
 
-https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
-https://wikid.netapp.com/w/Katana_RTP
 
 to change port baud rate on Netapp Controller: set deviceport port 13 baud 115200
 

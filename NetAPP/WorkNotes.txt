@@ -42,6 +42,22 @@ switch(config-if)# switchport access vlan 2
 switch(config-if)# end
 switch(config-if)# copy run start
 @
+To enable an interface on a Cisco switch or router:
+# enable
+# configure terminal
+(config)# interface FastEthernet 0/1
+(config-subif)# no shutdown
+(config-subif)# end
+# write
+@
+To disable an interface on a Cisco switch or router:
+# enable
+# configure terminal
+(config)# interface FastEthernet 0/1
+(config-subif)# shutdown
+(config-subif)# end
+# write
+@
 cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
 Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
@@ -121,11 +137,53 @@ NCDA:
 
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions
 
+---------------
+to get back to cluster: boot_ontap
+1)to halt: halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
+if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
+2)rpower <hostnameOfTheChasis> off
 
 
+ net port show
+ run local sysconfig -v
+---------------------------
+Heat 
+1)  /x/eng/rtp-bin/heat211
+2) /x/eng/rtp-bin/heat/common.cfg   -> add entries if not already there
+3) get to the loader prompt
+4)./heat/katana/si-firmware update=1 unit=<hostname>,<hostname>
+
+/x/eng/rtp-bin/heat211
 
 
+------------
 
+
+rtpnpi-kat-se-1b::> net port show
+  (network port show)
+
+Node: rtpnpi-kat-se-1b
+                                                  Speed(Mbps) Health
+Port      IPspace      Broadcast Domain Link MTU  Admin/Oper  Status
+--------- ------------ ---------------- ---- ---- ----------- --------
+e0M       Default      -                up   1500  auto/1000  -
+e0c       Default      -                up   1500  auto/100000
+                                                              -
+e0d       Default      -                up   1500  auto/100000
+                                                              -
+e0e       Default      -                down 1500  auto/auto  -
+e0f       Default      -                down 1500  auto/auto  -
+e0g       Default      -                down 1500  auto/auto  -
+e0h       Default      -                down 1500  auto/auto  -
+e3a       Cluster      -                down 9000  auto/auto  -
+8 entries were displayed.
+
+rtpnpi-kat-se-1b::> run local sysconfig -v 3
+        slot 3: 100G Ethernet Controler Ionic
+                e3a MAC Address:    00:ae:cd:00:30:d8 (auto-unknown-down)
+                Device Type:        ionic
+                Firmware Version:   0.7.0-throttle-base
+                Serial Number:      FLM185100E9
 
 
 
@@ -158,8 +216,14 @@ BMC: to get from the bmc to loader sceen press control-D
 BMC: to get to the BMC press control "G" then enter
 To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
 ----------------------
-
-
+-------------------------------------------------------------------------
+Blue cat
+red network address
+green reserve for the core
+blue host that are assigned
+gray are available
+yellow are the default gateway
+-------------------------------------------------------------------------
 
 vlan: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vlans.html
 bluecat address manager I# :ipam.eng.netapp.com/app

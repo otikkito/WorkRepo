@@ -65,7 +65,7 @@ Basic switch commands to remeber: https://www.dummies.com/programming/certificat
 
 ELms notes:
 ------------------------------------------------------------------------------------------
-Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain)
+Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain) then click edit to change the u location
 ------------------------------------------------------------------------------------------
 autoboot
 -------------------------------------------
@@ -146,17 +146,18 @@ if the system complains about the : -skip-lif-migration-before-shutdown true , d
 
  net port show
  run local sysconfig -v
----------------------------
+------------------------------------------------------------------------------------------
 Heat 
 1)  /x/eng/rtp-bin/heat211
 2) /x/eng/rtp-bin/heat/common.cfg   -> add entries if not already there
 3) get to the loader prompt
 4)./heat/katana/si-firmware update=1 unit=<hostname>,<hostname>
-
+5) heat verification: "./heat/katana/si-firmware errors=1 unit=<host name>,<host name>"
 /x/eng/rtp-bin/heat211
 
-
-------------
+Heat documentation: http://web.spin.eng.netapp.com/x/eng/docs/heat/heat208/doc/index.html
+Heat user guide: http://web.spin.netapp.com/~plathw/heat/current/doc/user.html#quickstart
+------------------------------------------------------------------------------------------
 
 
 rtpnpi-kat-se-1b::> net port show
@@ -342,6 +343,7 @@ https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576
 Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-python-windows/
 
 Tickets that I worked:
+*INC11386144
 INC11391793
 INC11389721
 INC11387661

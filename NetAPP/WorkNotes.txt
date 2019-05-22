@@ -211,6 +211,8 @@ Model# 7365
 Desc: c13 x c14 x 1'
 QTY:10
 LOC: 275B
+
+to search for cat6 cable in consumables: *cat 6
 ----------------------
 
 BMC: to get from the bmc to loader sceen press control-D
@@ -659,8 +661,26 @@ Legend:
         (T) - True, (F) - False
    VLAN     MAC Address      Type      age     Secure NTFY Ports
 ---------+-----------------+--------+---------+------+----+------------------
+
+Matthew Wescom wiki: https://wikid.netapp.com/w/User:Wescom
 RTP-LF01-41SS23#
 
 
 to change port baud rate on Netapp Controller: set deviceport port 13 baud 115200
+---------------------------------------------------------------------------------
+1) "vinfo" command from the cycle server to get network info such as the subnet mask and default gateway.
+2) You can either use the move sheet or "ipgen"
+   Move sheet
+   2a1)Move sheet use DNS Add CIDR, Remove the fully qualified hostname and Ip subnet
+   2a2) Insert from the vinfo command out put for ip subnet and mask for the vlan along with the fully qualified hostname and domain name   
+   2a3) Copy the coulums C to the cycle server to commit the change and make sure that they are executed correctly. (at this time I still dont have access at this time.)
+   ipgen:
+   2b1)Use
+   bluecat: (if you have a 1000 ips this will be a problem.)
+   2c1)select a gray ip address under ip space tab and enter the fully qualified hostname along with domain name.
+   
+How to setup and asigned Ip address and vlans for new installs sp and bmc:
 
+
+
+---------------------------------------------------------------------------------

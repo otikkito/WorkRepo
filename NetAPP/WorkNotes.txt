@@ -139,7 +139,7 @@ Code challange submission email: As always, send your submissions to @ng-code-ch
 
 ---------------
 to get back to cluster: boot_ontap
-1)to halt: halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
+1)to : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
 if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
 2)rpower <hostnameOfTheChasis> off
 
@@ -154,6 +154,15 @@ Heat
 4)./heat/katana/si-firmware update=1 unit=<hostname>,<hostname>
 5) heat verification: "./heat/katana/si-firmware errors=1 unit=<host name>,<host name>"
 /x/eng/rtp-bin/heat211
+
+common.cfg 
+1st line hostname seperated by semicolon with a space and a + signature
+2nd line .platform <model name i.e. katana>
+3rd line sc.host <terminal server ip address>
+4th line .sc.port  <host terminal server>;<host on terminal server>
+5th line .power <command used to power i.e. RPOWER>,<chassis name>
+6th line .ipparm <e0M host 1 address>,<e0M host 1 netmask>,<e0M host 1 gateway>;<e0M host 2 address>,<e0M host 2 netmask>,<e0M host 2 gateway>
+
 
 Heat documentation: http://web.spin.eng.netapp.com/x/eng/docs/heat/heat208/doc/index.html
 Heat user guide: http://web.spin.netapp.com/~plathw/heat/current/doc/user.html#quickstart

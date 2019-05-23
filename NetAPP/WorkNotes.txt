@@ -24,6 +24,13 @@ Heat user guide (ved) -> http://web.spin.eng.netapp.com/x/eng/docs/heat/current/
 ------------------------------------------------------------------------------------------
 ontap username: admin password: no password just blank 
 Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
+switches: SSO username and password
+Cisco switches and some servers
+any possible combination:
+user: sysadmin, admin
+password: PASS,admin,Netapp123,Netapp@123,netapp1!
+Nexus 5000: <admin>Sislab123
+Brocade switch : user: admin password: password (default) 
 
 ------------------------------------------------------------------------------------------
 
@@ -71,8 +78,8 @@ autoboot
 -------------------------------------------
 power cycle:
 5 sec power cycle: rpower <hostname> 
-turn off the device: rpower <hostname> off
-turn on the device: rpower <hostname> on
+turn off the device: rpower <hostname/chassisName> off
+turn on the device: rpower <hostname/chassisName> on
 
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal
@@ -80,7 +87,7 @@ vlan_info from the bash terminal
 1 meter 100gig cable PN#112-00574
 net port show
 ------
-to create the cluser
+to create the cluster
 username: admin password: blank
 "fgen" to do node name setup 
 c to c d ,d to d
@@ -148,7 +155,7 @@ if the system complains about the : -skip-lif-migration-before-shutdown true , d
  run local sysconfig -v
 ------------------------------------------------------------------------------------------
 Heat 
-1)  /x/eng/rtp-bin/heat211
+1)  /x/eng/rtp-bin/heat211   (you have to run command from this directory.)
 2) /x/eng/rtp-bin/heat/common.cfg   -> add entries if not already there
 3) get to the loader prompt
 4)./heat/katana/si-firmware update=1 unit=<hostname>,<hostname>
@@ -162,7 +169,7 @@ common.cfg
 4th line .sc.port  <host terminal server>;<host on terminal server>
 5th line .power <command used to power i.e. RPOWER>,<chassis name>
 6th line .ipparm <e0M host 1 address>,<e0M host 1 netmask>,<e0M host 1 gateway>;<e0M host 2 address>,<e0M host 2 netmask>,<e0M host 2 gateway>
-
+7th line .bmcipparm "optional don't need to use " 
 
 Heat documentation: http://web.spin.eng.netapp.com/x/eng/docs/heat/heat208/doc/index.html
 Heat user guide: http://web.spin.netapp.com/~plathw/heat/current/doc/user.html#quickstart

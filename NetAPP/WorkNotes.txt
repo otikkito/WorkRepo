@@ -44,7 +44,7 @@ Networking notes:
 @
 To add port to vlan:
 switch# configure terminal
-switch(config)# interface ethernet 1/7
+switch(config)# interface ethernet 1/7 (to do range ehternet 1/7-10)
 switch(config-if)# switchport access vlan 2
 switch(config-if)# end
 switch(config-if)# copy run start

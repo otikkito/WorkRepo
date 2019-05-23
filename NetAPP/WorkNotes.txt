@@ -122,6 +122,8 @@ assign a port to a vlan:
 dhcp:PXE, 
  
 3 modes of filler: loader, maintance, cluster 
+
+to get to maintance mode:  at menu, choose Option 5   2) from LOADER> command is "boot_diags" or "boot_ontap maint"
  
 	Katana – FAS8300, FAS8700, AFF-A400, AFF-A600 (P2)
 	Saber – AFF-A320 (P2 and  Pilots arrive ng soon)

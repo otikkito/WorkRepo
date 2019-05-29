@@ -31,7 +31,7 @@ user: sysadmin, admin
 password: PASS,admin,Netapp123,Netapp@123,netapp1!
 Nexus 5000: <admin>Sislab123
 Brocade switch : user: admin password: password (default) 
-Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn
+Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn - AA is the left bank BB is the right bank
 ------------------------------------------------------------------------------------------
 
 common consumables:

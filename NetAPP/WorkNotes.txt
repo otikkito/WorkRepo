@@ -31,7 +31,7 @@ user: sysadmin, admin
 password: PASS,admin,Netapp123,Netapp@123,netapp1!
 Nexus 5000: <admin>Sislab123
 Brocade switch : user: admin password: password (default) 
-
+Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn
 ------------------------------------------------------------------------------------------
 
 common consumables:
@@ -143,6 +143,11 @@ pierece law 919-584-5556
 allison 9192860411 ext177566
 NCDA: 
 
+Model#UTP28SP20
+Desc:Cat 6, 28 AWG UTP patch cord, 20 ft
+Qty#2
+Loc:103B54
+
 
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions
 
@@ -245,7 +250,11 @@ blue host that are assigned
 gray are available
 yellow are the default gateway
 -------------------------------------------------------------------------
+Cabling guide:
+https://library.netapp.com/ecm/ecm_get_file/ECMM1280392
 
+https://library.netapp.com/ecm/ecm_download_file/ECMLP2485106
+-------------------------------------------------------------------------
 vlan: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vlans.html
 bluecat address manager I# :ipam.eng.netapp.com/app
 Company intranet: https://my.netapp.com/

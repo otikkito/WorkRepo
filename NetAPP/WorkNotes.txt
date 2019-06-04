@@ -71,6 +71,8 @@ To get vlan to use run
 hostg <hostname> to get the ip address
 ip <ip addresss> to get the vlan information
 @
+vlan and vinfo do the same thing.
+
 cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
 Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
@@ -379,6 +381,7 @@ Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-pyth
 
 Tickets that I worked:
 *INC11386144
+*INC11412844
 INC11391793
 INC11389721
 INC11387661

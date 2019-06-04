@@ -42,6 +42,8 @@ common consumables:
 Networking notes:
 ------------------------------------------------------------------------------------------
 @
+show vlan brief
+@
 To add port to vlan:
 switch# configure terminal
 switch(config)# interface ethernet 1/7 (to do range ehternet 1/7-10)
@@ -64,6 +66,10 @@ To disable an interface on a Cisco switch or router:
 (config-subif)# shutdown
 (config-subif)# end
 # write
+@
+To get vlan to use run
+hostg <hostname> to get the ip address
+ip <ip addresss> to get the vlan information
 @
 cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/

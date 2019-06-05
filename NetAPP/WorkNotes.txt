@@ -189,7 +189,34 @@ common.cfg
 Heat documentation: http://web.spin.eng.netapp.com/x/eng/docs/heat/heat208/doc/index.html
 Heat user guide: http://web.spin.netapp.com/~plathw/heat/current/doc/user.html#quickstart
 ------------------------------------------------------------------------------------------
+Make sure that you are using the correct HEAT version
+To set AUTOBOOT to false:
+./heat/si-env autoboot=0 unit=gull-katana-01,gull-katana-02
+To set AUTOBOOT to true:
+./heat/si-env autoboot=1 unit=gull-katana-01,gull-katana-02
+To update all firmware:
+./heat/katana/si-firmware update=1 unit=gull-katana-01,gull-katana-02
+To update SFPGA if necessary:
+./heat/katana/si-sfpga update=1 unit=gull-katana-01,gull-katana-02
+To update Mezz16G VPD chip 0 if necessary
+./heat/katana/util/si-mezz16vpd unit=gull-katana-01,gull-katana-02 which=0
+To update Mezz16G VPD chip 1 if necessary
+./heat/katana/util/si-mezz16vpd unit=gull-katana-01,gull-katana-02 which=1
+To check all firmware:
+./heat/katana/si-firmware update=0 unit=gull-katana-01,gull-katana-02
+To power cycle using HEAT:
+./heat/ac-cycle dwell=60 unit=gull-katana-01,gull-katana-02
+For more detailed information in regards to using HEAT, please see the following page:
+http://web.spin.eng.netapp.com/~plathw/heat/current/doc/index.html
+For more information regarding HEAT and Katanas, please see the following page:
+https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 
+*Note* Prior to using HEAT, please check the above wikid
+
+*Note* The support to change the model number is currently expected to be in HEAT r.210 and later
+
+
+------------------------------------------------------------------------------------------
 
 rtpnpi-kat-se-1b::> net port show
   (network port show)
@@ -249,7 +276,15 @@ to search for cat6 cable in consumables: *cat 6
 BMC: to get from the bmc to loader sceen press control-D
 BMC: to get to the BMC press control "G" then enter
 To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
+
+to set ip of bmc: [10:18 AM] Evans, Teresa
+ifconfig eth0 0.0.0.0 netmask 0.0.0.0
+route add default gw 0.0.0.0 eth0
+bmc prompt: ~#
+sp setup to view ip address 
+
 ----------------------
+To view a list of emls connection: elms ls <hostname>
 -------------------------------------------------------------------------
 Blue cat
 red network address

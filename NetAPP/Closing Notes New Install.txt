@@ -1,0 +1,1000 @@
+-----NEW INSTALL-----
+Please install the following Katana in GDL1 D37. The 2x DS2246 are currently racked in D46 u9 & 11. You can power down those shelves at any point to move.
+
+GDL1 D37:
+u2 - Katana: Asset #: 292778 w/ hostname: ssan-8300-01a-01b
+u6 - DS2246: Asset#: 175643 w/ hostname: ssan-8300-01a-01b-ds1
+u8 - DS2246: Asset#: 175634 w/ hostname: ssan-8300-01a-01b-ds2
+
+[eteresa@cycrh6rtp23 ~]$ rconsole -fv ssan-8300-01a-01b-ch
+ssan-8300-01a-01b-ch.gdl.englab.netapp.com  (/NetApp/RTP/4/Global Dynamic Lab/D/37)
+   Type: Storage Appliance  Model: NetApp - Katana P2 Chassis
+   Serial No.: 941912000377  Asset Number: 292778
+   Ustart: 2 Uend: 6 Height: 4
+   Cost Center: 010-6502 Owner: axel Custodian: vipul
+      Power: pd41d37.gdl.englab.netapp.com 22 (PDU sentry CDU)
+      Power: pd41d37.gdl.englab.netapp.com 41 (PDU sentry CDU)
+      Power: pd41d37.gdl.englab.netapp.com 23 (PDU sentry CDU)
+      Power: pd41d37.gdl.englab.netapp.com 48 (PDU sentry CDU)
+
+[eteresa@cycrh6rtp23 ~]$ rconsole -fv ssan-8300-01a-01b-ds1
+ssan-8300-01a-01b-ds1.gdl.englab.netapp.com  (/NetApp/RTP/4/Global Dynamic Lab/D/37)
+   Type: Disk Shelf  Model: NetApp - DS2246
+   Serial No.: 6000221472  Asset Number: 175643
+   Ustart: 6 Uend: 8 Height: 2
+   Cost Center: 010-6223 Owner: marthad Custodian: vipul
+      Power: pd41d37.gdl.englab.netapp.com 21 (PDU sentry CDU)
+      Power: pd41d37.gdl.englab.netapp.com 40 (PDU sentry CDU)
+
+[eteresa@cycrh6rtp23 ~]$ rconsole -fv ssan-8300-01a-01b-ds2
+ssan-8300-01a-01b-ds2.gdl.englab.netapp.com  (/NetApp/RTP/4/Global Dynamic Lab/D/37)
+   Type: Disk Shelf  Model: NetApp - DS2246
+   Serial No.: 6000222294  Asset Number: 175634
+   Ustart: 8 Uend: 10 Height: 2
+   Cost Center: 010-6223 Owner: marthad Custodian: vipul
+      Power: pd41d37.gdl.englab.netapp.com 20 (PDU sentry CDU)
+      Power: pd41d37.gdl.englab.netapp.com 33 (PDU sentry CDU)
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Please install the following cards before racking the Katana.
+Then run the requested connections.
+
+Slot 1: 111-03648 X1135A - Port A connected to ssan-broc-g620-01. Port C connected to ssan-broc-g620-02. Ports B and D will be empty
+Slot 2: 111-04451 X1149A - Port A and B connected to ssan-fc0e-2. (I'll check on the VLAN and get back to you)
+Slot 3: 111-03852 X1146A - No connections for now
+Slot 4: 111-04025X1148A - No connections for now
+Slot 5: Blank
+16G Mezz card: Port e0e connected to ssan-broc-3a. Port e0g connected to ssan-broc-3b for the Mezz card.
+Cable 100G ports e0c/e0d back to back for switchless cluster.
+
+ssan-8300-01a-01b::> cluster show
+Node                  Health  Eligibility
+--------------------- ------- ------------
+ssan-8300-01a         true    true
+ssan-8300-01b         true    true
+2 entries were displayed.
+
+ssan-8300-01a-01b::> net port show
+  (network port show)
+
+Node: ssan-8300-01a
+                                                  Speed(Mbps) Health
+Port      IPspace      Broadcast Domain Link MTU  Admin/Oper  Status
+--------- ------------ ---------------- ---- ---- ----------- --------
+e0M       Default      Default          up   1500  auto/1000  healthy
+e0a       Default      Default          down 1500  auto/-     -
+e0b       Default      Default          down 1500  auto/-     -
+e0c       Cluster      Cluster          up   9000  auto/100000 healthy
+e0d       Cluster      Cluster          up   9000  auto/100000 healthy
+e2a       Default      Default          up   1500  auto/1000  healthy
+e2b       Default      Default          up   1500  auto/1000  healthy
+e3a       Default      -                down 1500  auto/-     -
+e3b       Default      -                down 1500  auto/-     -
+e4a       Default      -                down 1500  auto/-     -
+e4b       Default      -                down 1500  auto/-     -
+
+Node: ssan-8300-01b
+                                                  Speed(Mbps) Health
+Port      IPspace      Broadcast Domain Link MTU  Admin/Oper  Status
+--------- ------------ ---------------- ---- ---- ----------- --------
+e0M       Default      Default          up   1500  auto/1000  healthy
+e0a       Default      Default          down 1500  auto/-     -
+e0b       Default      Default          down 1500  auto/-     -
+e0c       Cluster      Cluster          up   9000  auto/100000 healthy
+e0d       Cluster      Cluster          up   9000  auto/100000 healthy
+e2a       Default      Default          up   1500  auto/1000  healthy
+e2b       Default      Default          up   1500  auto/1000  healthy
+e3a       Default      -                down 1500  auto/-     -
+e3b       Default      -                down 1500  auto/-     -
+e4a       Default      -                down 1500  auto/-     -
+e4b       Default      -                down 1500  auto/-     -
+22 entries were displayed.
+
+ssan-8300-01a-01b::> fcp adap show -fie sw
+  (network fcp adapter show)
+node          adapter switch-port
+------------- ------- -----------
+ssan-8300-01a 0e      :
+ssan-8300-01a 0f      :
+ssan-8300-01a 0g      :
+ssan-8300-01a 0h      :
+ssan-8300-01a 1a      ssan-broc-g620-01:46
+ssan-8300-01a 1b      :
+ssan-8300-01a 1c      ssan-broc-g620-02:46
+ssan-8300-01a 1d      :
+ssan-8300-01b 0e      :
+ssan-8300-01b 0f      :
+ssan-8300-01b 0g      :
+ssan-8300-01b 0h      :
+ssan-8300-01b 1a      ssan-broc-g620-01:47
+ssan-8300-01b 1b      :
+ssan-8300-01b 1c      ssan-broc-g620-02:47
+ssan-8300-01b 1d      :
+16 entries were displayed.
+
+ssan-8300-01a-01b::>
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Please run HEAT 211 and install the Approved Ontap Build that is listed on the Katana Wiki site.
+Please follow any process that is listed on this site as well.
+https://wikid.netapp.com/w/Katana_RTP
+
+Determine system configuration...
+AUDIT: Target 'ssan-8300-01a' logging to 'log/record-ssan-8300-01a-sc' file.
+AUDIT: Target 'ssan-8300-01b' logging to 'log/record-ssan-8300-01b-sc' file.
+Unit 'ssan-8300-01a' platform KATANA revision 2 configuration pools:
+common katana force
+Unit 'ssan-8300-01b' platform KATANA revision 2 configuration pools:
+common katana force
+
+For Unit 'ssan-8300-01a'.
+--- BIOS ............................ 16.0X21
+--- Loader .......................... 6.4X11
+--- BMC System ...................... 13.0.42
+*** Support FPGA .................... 0.8 vs 0.10
+--- Ethernet Switch ................. 31
+--- Battery Type-45/R1 Nexergy ...... A2
+--- PSU #1 .......................... 3.20.0
+--- PSU #2 .......................... 3.20.0
+--- PCIe Switch #0 (PEX8733) ........ 2.01
+--- PCIe Switch #1 (PEX8748) ........ 2.02
+--- PCIe Switch #2 (PEX8796) ........ 2.02
+--- Fan #1(FAN1_1) .................. 22
+--- Fan #2(FAN2_1) .................. 22
+--- Fan #3(FAN3_1) .................. 22
+--- Fan #4(FAN4_1) .................. 22
+--- Fan #5(FAN1_2) .................. 22
+--- Fan #6(FAN2_2) .................. 22
+--- Fan #7(FAN3_2) .................. 22
+--- Fan #8(FAN4_2) .................. 22
+--- Intel I210(e0M) ................. 3.25-5.5
+--- Intel I210(e0S) ................. 3.25-5.5
+--- ConnectX5 100G .................. 16.24.1000
+--- ConnectX5 25G ................... 16.24.1000
+--- NVMe Samsung PM983 1.0TB #1 ..... NA01
+--- M.2 SATA ........................ D0MU051
+--- Mezz16G card #0 ................. 12.0.378.1
+--- Mezz16G card #1 ................. 12.0.378.1
+--- SAS CTL ......................... 8000000_08000107
+
+------------------------------------------------
+Controller VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04198
+    Product Version : 30
+    Product Serial  : 021903016529
+Midplane-2 VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04200
+    Product Version : 30
+    Product Serial  : 021851030725
+Midplane-1 VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04200
+    Product Version : 30
+    Product Serial  : 021851030725
+
+------------------------------------------------
+
+
+For Unit 'ssan-8300-01b'.
+--- BIOS ............................ 16.0X21
+--- Loader .......................... 6.4X11
+--- BMC System ...................... 13.0.42
+*** Support FPGA .................... 0.8 vs 0.10
+--- Ethernet Switch ................. 31
+--- Battery Type-45/R1 Nexergy ...... A2
+--- PSU #1 .......................... 3.20.0
+--- PSU #2 .......................... 3.20.0
+--- PCIe Switch #0 (PEX8733) ........ 2.01
+--- PCIe Switch #1 (PEX8748) ........ 2.02
+--- PCIe Switch #2 (PEX8796) ........ 2.02
+--- Fan #1(FAN1_1) .................. 22
+--- Fan #2(FAN2_1) .................. 22
+--- Fan #3(FAN3_1) .................. 22
+--- Fan #4(FAN4_1) .................. 22
+--- Fan #5(FAN1_2) .................. 22
+--- Fan #6(FAN2_2) .................. 22
+--- Fan #7(FAN3_2) .................. 22
+--- Fan #8(FAN4_2) .................. 22
+--- Intel I210(e0M) ................. 3.25-5.5
+--- Intel I210(e0S) ................. 3.25-5.5
+--- ConnectX5 100G .................. 16.24.1000
+--- ConnectX5 25G ................... 16.24.1000
+--- NVMe Samsung PM983 1.0TB #1 ..... NA01
+--- M.2 SATA ........................ D0MU051
+--- Mezz16G card #0 ................. 12.0.378.1
+--- Mezz16G card #1 ................. 12.0.378.1
+--- SAS CTL ......................... 8000000_08000107
+
+------------------------------------------------
+Controller VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04198
+    Product Version : 30
+    Product Serial  : 021911008525
+Midplane-2 VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04200
+    Product Version : 30
+    Product Serial  : 021851030725
+Midplane-1 VPD:
+    Product Name    : FAS8300
+    Product PartNum : 111-04200
+    Product Version : 30
+    Product Serial  : 021851030725
+
+------------------------------------------------
+
+
+--------------------------------------------------
+TEST: Katana Firmware Update
+TEST: Leave Loop 1 of 1 at 3m18s at Tue May 21 11:01:19 2019
+--------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Please reserve IP address from the following VLANs:
+MGMT: vlan1449(10.228.16.0/23) -mask=255.255.254.0 -gw=10.228.16.1 sanqa-man-2
+===============================================================
+Host ssan-8300-01a.gdl.englab.netapp.com added to dns as 10.228.16.71
+Host ssan-8300-01a-cm.gdl.englab.netapp.com added to dns as 10.228.16.84
+Host ssan-8300-01a-bmc.gdl.englab.netapp.com added to dns as 10.228.16.74
+Host ssan-8300-01b.gdl.englab.netapp.com added to dns as 10.228.16.77
+Host ssan-8300-01b-bmc.gdl.englab.netapp.com added to dns as 10.228.16.83
+
+
+DATA: vlan1448(10.228.32.0/21) -mask=255.255.248.0 -gw=10.228.32.1 sanqa-data-2
+==============================================================
+Host ssan-8300-01a-d1.gdl.englab.netapp.com added to dns as 10.228.37.142
+Host ssan-8300-01a-d2.gdl.englab.netapp.com added to dns as 10.228.37.144
+Host ssan-8300-01a-d3.gdl.englab.netapp.com added to dns as 10.228.37.146
+Host ssan-8300-01a-d4.gdl.englab.netapp.com added to dns as 10.228.37.148
+Host ssan-8300-01a-d5.gdl.englab.netapp.com added to dns as 10.228.37.150
+Host ssan-8300-01a-d6.gdl.englab.netapp.com added to dns as 10.228.37.151
+Host ssan-8300-01a-d7.gdl.englab.netapp.com added to dns as 10.228.37.152
+Host ssan-8300-01a-d8.gdl.englab.netapp.com added to dns as 10.228.37.153
+Host ssan-8300-01b-d1.gdl.englab.netapp.com added to dns as 10.228.37.155
+Host ssan-8300-01b-d2.gdl.englab.netapp.com added to dns as 10.228.37.157
+Host ssan-8300-01b-d3.gdl.englab.netapp.com added to dns as 10.228.37.162
+Host ssan-8300-01b-d4.gdl.englab.netapp.com added to dns as 10.228.37.164
+Host ssan-8300-01b-d5.gdl.englab.netapp.com added to dns as 10.228.37.167
+Host ssan-8300-01b-d6.gdl.englab.netapp.com added to dns as 10.228.37.169
+Host ssan-8300-01b-d7.gdl.englab.netapp.com added to dns as 10.228.37.190
+Host ssan-8300-01b-d8.gdl.englab.netapp.com added to dns as 10.228.37.192
+
+
+-----ELMS UPDATES-----
+[eteresa@cycrh6rtp23 ~]$ elms ls ssan-8300-01a
+-  FCint   1a       ../../../../Rack:35/FCSw:ssan-broc-g620-01/FCint: fc-46
+-  FCint   1c       ../../../../Rack:35/FCSw:ssan-broc-g620-02/FCint: fc-46
+-  Serial  console  ../../../../Rack:38/Terminal Server:ts41d38/Serial: 2019
+-  Multi   e0e      ../../../../Rack:35/FCSw:ssan-broc-3a/FCint: 1
+-  Multi   e0g      ../../../../Rack:35/FCSw:ssan-broc-3b/FCint: 1
+-  Eth     e2a      ../../../../Rack:35/NetSw:rtp-as01-410d35/Eth: 37
+-  Eth     e2b      ../../../../Rack:35/NetSw:rtp-as01-410d35/Eth: 38
+-  Eth     rlm      ../../../../Rack:41/NetSw:rtp-as01-410d41/Eth: 39
+[eteresa@cycrh6rtp23 ~]$ elms ls ssan-8300-01b
+-  FCint   1a       ../../../../Rack:35/FCSw:ssan-broc-g620-01/FCint: fc-47
+-  FCint   1c       ../../../../Rack:35/FCSw:ssan-broc-g620-02/FCint: fc-47
+-  Serial  console  ../../../../Rack:38/Terminal Server:ts41d38/Serial: 2020
+-  Multi   e0e      ../../../../Rack:35/FCSw:ssan-broc-3a/FCint: 7
+-  Multi   e0g      ../../../../Rack:35/FCSw:ssan-broc-3b/FCint: 7
+-  Eth     e2a      ../../../../Rack:35/NetSw:rtp-as01-410d35/Eth: 45
+-  Eth     e2b      ../../../../Rack:35/NetSw:rtp-as01-410d35/Eth: 47
+-  Eth     rlm      ../../../../Rack:41/NetSw:rtp-as01-410d41/Eth: 40
+
+
+----SYSTEM VALIDATION----
+ssan-8300-01a-01b::> system node run -node ssan-8300-01a -command sysconfig -v
+        NetApp Release devN_190419_0146: Fri Apr 19 02:08:21 EDT 2019
+        System ID: 0538032082 (ssan-8300-01a); partner ID: 0538040356 (ssan-8300-01b)
+        System Serial Number: 941912000251 (ssan-8300-01a)
+        System Rev: 30
+        System Storage Configuration: Multi-Path HA
+        System ACP Connectivity: Inband Active
+        All-Flash Optimized: false
+        Capacity Optimized: false
+        Backplane Part Number: 111-04200
+        Backplane Rev: 30
+        Backplane Serial Number: 021851030725
+        slot 0: System Board 2.2 GHz (System Board XXVII 30)
+                Model Name:         FAS8300
+                Part Number:        111-04198
+                Revision:           30
+                Serial Number:      021903016529
+                BIOS version:       16.0X21
+                Loader version:     6.4X11
+                Processors:         20
+                Processor type:     Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz
+                Memory Size:        147456 MB
+                Memory Attributes:  Node Interleaving
+                                    Hoisting
+                                    Rank Interleaving
+                                    Channel Interleaving
+                                    Chipkill ECC
+                NVMEM Size:         16382 MB of Main Memory Used
+                NVDIMM ID:          0
+                NVDIMM Manufacturer:MICRON
+                NVDIMM Version:     2.6.2.c
+                Controller:         A
+        Service Processor           Status: Online
+                Firmware Version:   13.0X42
+                Mgmt MAC Address:   00:a0:98:fd:63:5a
+                Ethernet Link:      up, 1Gbps
+                Using DHCP:         yes
+        IPv4 configuration:
+                IP Address:         10.228.16.74
+                Netmask:            255.255.254.0
+                Gateway:            0.0.0.0
+        IPv6 configuration:
+                Global IP:          ::
+                Prefix Length:      0
+                Gateway:            ::
+                Router Assigned IP: Not Available
+                Link Local IP:      Not Available
+        slot 0: NVMe Disks
+        slot 0: Gigabit Ethernet I210
+                e0S MAC Address:    00:a0:98:fd:63:59 (auto-1000t-fd-up)
+                e0M MAC Address:    00:a0:98:fd:63:58 (auto-1000t-fd-up)
+                Device Type:        1533
+                Firmware Version:   3.25-5.5 0x80000674
+        slot 0: 10G/25G Ethernet Controller CX5
+                e0a MAC Address:    00:a0:98:fd:63:54 (auto-unknown-fd-down)
+                e0b MAC Address:    00:a0:98:fd:63:55 (auto-unknown-fd-down)
+                Device Type:        CX5 PSID(NAP0000000006)
+                Firmware Version:   16.24.1000
+        slot 0: 40G/100G Ethernet Controller CX5
+                e0c MAC Address:    00:a0:98:fd:63:56 (auto-100g_cr4-fd-up)
+                e0d MAC Address:    00:a0:98:fd:63:57 (auto-100g_cr4-fd-up)
+                Device Type:        CX5 PSID(NAP0000000005)
+                Firmware Version:   16.24.1000
+        slot 0: SAS Host Adapter 0a (Avago Technologies SAS3616W rev. 2, SAS, <UP>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b32f3:28
+                Phy State:         [0] Enabled, 6.0 Gb/s
+                                   [1] Enabled, 6.0 Gb/s
+                                   [2] Enabled, 6.0 Gb/s
+                                   [3] Enabled, 6.0 Gb/s
+                 ID     Vendor   Model            FW    Size
+                01.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.9 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.9 : NETAPP   X421_HCOBD450A10 NA03 418.0GB (879097968 520B/sect)
+                02.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                Shelf 1: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+                Shelf 2: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+        slot 0: SAS Host Adapter 0b (Avago Technologies SAS3616W rev. 2, SAS, <OFFLINE (hard)>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b32f3:2c
+                Phy State:         [0] Enabled, Rate unknown
+                                   [1] Enabled, Rate unknown
+                                   [2] Enabled, Rate unknown
+                                   [3] Enabled, Rate unknown
+        slot 0: SAS Host Adapter 0c (Avago Technologies SAS3616W rev. 2, SAS, <OFFLINE (hard)>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b32f3:30
+                Phy State:         [0] Enabled, Rate unknown
+                                   [1] Enabled, Rate unknown
+                                   [2] Enabled, Rate unknown
+                                   [3] Enabled, Rate unknown
+        slot 0: SAS Host Adapter 0d (Avago Technologies SAS3616W rev. 2, SAS, <UP>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b32f3:34
+                Phy State:         [0] Enabled, 6.0 Gb/s
+                                   [1] Enabled, 6.0 Gb/s
+                                   [2] Enabled, 6.0 Gb/s
+                                   [3] Enabled, 6.0 Gb/s
+                 ID     Vendor   Model            FW    Size
+                01.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.9 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.9 : NETAPP   X421_HCOBD450A10 NA03 418.0GB (879097968 520B/sect)
+                02.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                Shelf 1: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+                Shelf 2: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+        slot 0: PLX DMA Engine 2 (PLX87d0)
+                State:             Inactive
+        slot 0: Interconnect HBA: Generic OFED Provider
+                Port Name:
+                GID:                fe80:0000:0000:0000:0000:0000:0000:0104
+                Base LID:           0x0
+                Active MTU:         8192
+        slot 0: NTB Interconnect (PLX87b0)
+                Max HW Data Rate:  PCIe Gen 3 x 8
+                HW Data Rate:      PCIe Gen 3 x 8
+                SW Data Rate:      PCIe Gen 3 x 8
+                Logical Link:      Down
+                Port State:        Disabled
+        slot 0: Intel LBG SATA Controller 0 (0x9d000000)
+                boot0 Micron 5100 MTFDDAV480TCB    D0MU051 457862MB  512B/sect       (18151BED6C13)
+        slot 0: Intel USB XHCI Adapter u0 (0x00003803fff00000)
+        slot 0: Fibre Channel Target Host Adapter 0e
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:85:80:51:b7:d2 (500a09858051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1712GE07C
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 0: Fibre Channel Target Host Adapter 0f
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:86:80:51:b7:d2 (500a09868051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+        slot 0: Fibre Channel Target Host Adapter 0g
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:87:80:51:b7:d2 (500a09878051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1712GE149
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 0: Fibre Channel Target Host Adapter 0h
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:88:80:51:b7:d2 (500a09888051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+        slot 1: Fibre Channel Target Host Adapter 1a
+                (Emulex LPe32000 (LPe32004) rev. 12, <ONLINE>)
+                Board Name:        111-03648
+                Serial Number:     FC72040268
+                Firmware rev:      11.4.277.0
+                Host Port Addr:    632e00
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:81:80:51:b7:d2 (500a09818051b7d2)
+                Connection:        PTP, Fabric
+                Switch Port:       ssan-broc-g620-01:46
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1738G00BU
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1b
+                (Emulex LPe32000 (LPe32004) rev. 12, <LINK NOT CONNECTED>)
+                Board Name:        111-03648
+                Serial Number:     FC72040268
+                Firmware rev:      11.4.277.0
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:82:80:51:b7:d2 (500a09828051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   FINISAR CORP.
+                SFP Vendor P/N:    FTLF8529P3BCVAN1
+                SFP Vendor Rev:    A
+                SFP Serial No.:    UTN07NV
+                SFP Connector:     LC
+                SFP Capabilities:  4, 8, 16 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1c
+                (Emulex LPe32000 (LPe32004) rev. 12, <ONLINE>)
+                Board Name:        111-03648
+                Serial Number:     FC72040268
+                Firmware rev:      12.0.377.0
+                Host Port Addr:    632e00
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:83:80:51:b7:d2 (500a09838051b7d2)
+                Connection:        PTP, Fabric
+                Switch Port:       ssan-broc-g620-02:46
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1738G00UT
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1d
+                (Emulex LPe32000 (LPe32004) rev. 12, <LINK NOT CONNECTED>)
+                Board Name:        111-03648
+                Serial Number:     FC72040268
+                Firmware rev:      12.0.377.0
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:51:b7:d2 (500a09808051b7d2)
+                FC Portname:       50:0a:09:84:80:51:b7:d2 (500a09848051b7d2)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   FINISAR CORP.
+                SFP Vendor P/N:    FTLF8529P3BCVAN1
+                SFP Vendor Rev:    A
+                SFP Serial No.:    US71QC5
+                SFP Connector:     LC
+                SFP Capabilities:  4, 8, 16 Gbit/Sec
+        slot 2: 1/10 Gigabit Ethernet Controller IX4-T
+                e2a MAC Address:    b4:96:91:41:17:2c (auto-1000t-fd-up)
+                e2b MAC Address:    b4:96:91:41:17:2d (auto-1000t-fd-up)
+                Device Type:        X550, PBA H86377-006
+                Firmware Version:   1.86-0.3
+                Serial Number:      B4969141172C
+        slot 3: Dual 40/100G Ethernet T62100-CR
+                e3a MAC Address:    00:07:43:4c:e2:f0 (auto-unknown-fd-down)
+                e3b MAC Address:    00:07:43:4c:e2:f8 (auto-unknown-fd-down)
+                Device Type:        T6 2
+                Firmware Version:   1.23.0.0
+                Part Number:        110122860B1
+                Hardware Revision:  0
+                Serial Number:      PT41181094
+        slot 4: 40G/100G Ethernet Controller CX5
+                e4a MAC Address:    98:03:9b:92:49:56 (auto-unknown-fd-down)
+                e4b MAC Address:    98:03:9b:92:49:57 (auto-unknown-fd-down)
+                Device Type:        CX5 PSID(NAP0000001002)
+                Firmware Version:   16.24.1000
+                Part Number:        MCX516A-CCAT_C21
+                Hardware Revision:  A1
+                Serial Number:      MT1850K13629
+        slot 7: Flash Cache NVMe
+                Serial Number:      S46YNB0KB00297
+                Part Number:        119-00329
+                Hardware Revision:  10
+                Firmware Version:   NA01
+                Model Name:         X3311A
+                Capacity:           1024 GB
+                State:              ok
+
+
+
+
+ssan-8300-01b> sysconfig -v
+        NetApp Release devN_190419_0146: Fri Apr 19 02:08:21 EDT 2019
+        System ID: 0538040356 (ssan-8300-01b); partner ID: 0538032082 (ssan-8300-01a)
+        System Serial Number: 941915000334 (ssan-8300-01b)
+        System Rev: 30
+        System Storage Configuration: Multi-Path HA
+        System ACP Connectivity: Inband Active
+        All-Flash Optimized: false
+        Capacity Optimized: false
+        Backplane Part Number: 111-04200
+        Backplane Rev: 30
+        Backplane Serial Number: 021851030725
+        slot 0: System Board 2.2 GHz (System Board XXVII 30)
+                Model Name:         FAS8300
+                Part Number:        111-04198
+                Revision:           30
+                Serial Number:      021911008525
+                BIOS version:       16.0X21
+                Loader version:     6.4X11
+                Processors:         20
+                Processor type:     Intel(R) Xeon(R) Silver 4210 CPU @ 2.20GHz
+                Memory Size:        147456 MB
+                Memory Attributes:  Node Interleaving
+                                    Hoisting
+                                    Rank Interleaving
+                                    Channel Interleaving
+                                    Chipkill ECC
+                NVMEM Size:         16382 MB of Main Memory Used
+                NVDIMM ID:          0
+                NVDIMM Manufacturer:MICRON
+                NVDIMM Version:     2.6.2.c
+                Controller:         B
+        Service Processor           Status: Online
+                Firmware Version:   13.0X42
+                Mgmt MAC Address:   d0:39:ea:01:02:01
+                Ethernet Link:      up, 1Gbps
+                Using DHCP:         yes
+        IPv4 configuration:
+                IP Address:         10.228.16.83
+                Netmask:            255.255.254.0
+                Gateway:            0.0.0.0
+        IPv6 configuration:
+                Global IP:          ::
+                Prefix Length:      0
+                Gateway:            ::
+                Router Assigned IP: Not Available
+                Link Local IP:      Not Available
+        slot 0: NVMe Disks
+        slot 0: Gigabit Ethernet I210
+                e0S MAC Address:    d0:39:ea:01:02:00 (auto-1000t-fd-up)
+                e0M MAC Address:    d0:39:ea:01:01:ff (auto-1000t-fd-up)
+                Device Type:        1533
+                Firmware Version:   3.25-5.5 0x80000674
+        slot 0: 10G/25G Ethernet Controller CX5
+                e0a MAC Address:    d0:39:ea:01:01:fb (auto-unknown-fd-down)
+                e0b MAC Address:    d0:39:ea:01:01:fc (auto-unknown-fd-down)
+                Device Type:        CX5 PSID(NAP0000000006)
+                Firmware Version:   16.24.1000
+        slot 0: 40G/100G Ethernet Controller CX5
+                e0c MAC Address:    d0:39:ea:01:01:fd (auto-100g_cr4-fd-up)
+                e0d MAC Address:    d0:39:ea:01:01:fe (auto-100g_cr4-fd-up)
+                Device Type:        CX5 PSID(NAP0000000005)
+                Firmware Version:   16.24.1000
+        slot 0: SAS Host Adapter 0a (Avago Technologies SAS3616W rev. 2, SAS, <OFFLINE (hard)>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b3fb0:00
+                Phy State:         [0] Enabled, Rate unknown
+                                   [1] Enabled, Rate unknown
+                                   [2] Enabled, Rate unknown
+                                   [3] Enabled, Rate unknown
+        slot 0: SAS Host Adapter 0b (Avago Technologies SAS3616W rev. 2, SAS, <UP>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b3fb0:04
+                Phy State:         [0] Enabled, 6.0 Gb/s
+                                   [1] Enabled, 6.0 Gb/s
+                                   [2] Enabled, 6.0 Gb/s
+                                   [3] Enabled, 6.0 Gb/s
+                 ID     Vendor   Model            FW    Size
+                01.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.9 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.9 : NETAPP   X421_HCOBD450A10 NA03 418.0GB (879097968 520B/sect)
+                02.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                Shelf 1: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+                Shelf 2: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+        slot 0: SAS Host Adapter 0c (Avago Technologies SAS3616W rev. 2, SAS, <OFFLINE (hard)>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b3fb0:08
+                Phy State:         [0] Enabled, Rate unknown
+                                   [1] Enabled, Rate unknown
+                                   [2] Enabled, Rate unknown
+                                   [3] Enabled, Rate unknown
+        slot 0: SAS Host Adapter 0d (Avago Technologies SAS3616W rev. 2, SAS, <UP>)
+                Firmware rev:      8.00.00.00
+                NVDATA rev:        8.00.01.07
+                Base WWN:          5:00a098:00b3fb0:0c
+                Phy State:         [0] Enabled, 6.0 Gb/s
+                                   [1] Enabled, 6.0 Gb/s
+                                   [2] Enabled, 6.0 Gb/s
+                                   [3] Enabled, 6.0 Gb/s
+                 ID     Vendor   Model            FW    Size
+                01.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.9 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                01.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.0 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.1 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.2 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.3 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.4 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.5 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.6 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.7 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.8 : NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.9 : NETAPP   X421_HCOBD450A10 NA03 418.0GB (879097968 520B/sect)
+                02.10: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.11: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.12: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.13: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.14: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.15: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.16: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.17: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.18: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.19: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.20: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.21: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.22: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                02.23: NETAPP   X421_FAL12450A10 NA02 418.0GB (860480768 520B/sect)
+                Shelf 1: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+                Shelf 2: DS2246  Firmware rev. IOM6 A: 0191  IOM6 B: 0191
+        slot 0: PLX DMA Engine 2 (PLX87d0)
+                State:             Inactive
+        slot 0: Interconnect HBA: Generic OFED Provider
+                Port Name:
+                GID:                fe80:0000:0000:0000:0000:0000:0000:0105
+                Base LID:           0x0
+                Active MTU:         8192
+        slot 0: NTB Interconnect (PLX87b0)
+                Max HW Data Rate:  PCIe Gen 3 x 8
+                HW Data Rate:      PCIe Gen 3 x 8
+                SW Data Rate:      PCIe Gen 3 x 8
+                Logical Link:      Down
+                Port State:        Disabled
+        slot 0: Intel LBG SATA Controller 0 (0x9d000000)
+                boot0 Micron 5100 MTFDDAV480TCB    D0MU051 457862MB  512B/sect       (18151BEE5427)
+        slot 0: Intel USB XHCI Adapter u0 (0x00003803fff00000)
+        slot 0: Fibre Channel Target Host Adapter 0e
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:85:80:21:d8:24 (500a09858021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1710GE1ES
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 0: Fibre Channel Target Host Adapter 0f
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:86:80:21:d8:24 (500a09868021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+        slot 0: Fibre Channel Target Host Adapter 0g
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:87:80:21:d8:24 (500a09878021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1712GE06W
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 0: Fibre Channel Target Host Adapter 0h
+                (Emulex LPe16000 (XE201) rev. 13, <LINK NOT CONNECTED>)
+                Firmware rev:      12.0.378.1
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:88:80:21:d8:24 (500a09888021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+        slot 1: Fibre Channel Target Host Adapter 1a
+                (Emulex LPe32000 (LPe32004) rev. 12, <ONLINE>)
+                Board Name:        111-03648
+                Serial Number:     FC80179591
+                Firmware rev:      11.2.219.0
+                Host Port Addr:    632f00
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:81:80:21:d8:24 (500a09818021d824)
+                Connection:        PTP, Fabric
+                Switch Port:       ssan-broc-g620-01:47
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1738G00C9
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1b
+                (Emulex LPe32000 (LPe32004) rev. 12, <LINK NOT CONNECTED>)
+                Board Name:        111-03648
+                Serial Number:     FC80179591
+                Firmware rev:      11.2.219.0
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:82:80:21:d8:24 (500a09828021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   FINISAR CORP.
+                SFP Vendor P/N:    FTLF8529P3BCVAN1
+                SFP Vendor Rev:    A
+                SFP Serial No.:    USR1RZT
+                SFP Connector:     LC
+                SFP Capabilities:  4, 8, 16 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1c
+                (Emulex LPe32000 (LPe32004) rev. 12, <ONLINE>)
+                Board Name:        111-03648
+                Serial Number:     FC80179591
+                Firmware rev:      11.2.219.0
+                Host Port Addr:    632f00
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:83:80:21:d8:24 (500a09838021d824)
+                Connection:        PTP, Fabric
+                Switch Port:       ssan-broc-g620-02:47
+                SFP Vendor Name:   AVAGO
+                SFP Vendor P/N:    AFBR-57G5MZ-ELX
+                SFP Vendor Rev:
+                SFP Serial No.:    AD1738G00UA
+                SFP Connector:     LC
+                SFP Capabilities:  8, 16, 32 Gbit/Sec
+        slot 1: Fibre Channel Target Host Adapter 1d
+                (Emulex LPe32000 (LPe32004) rev. 12, <LINK NOT CONNECTED>)
+                Board Name:        111-03648
+                Serial Number:     FC80179591
+                Firmware rev:      11.2.219.0
+                Host Port Addr:    000000
+                FC Nodename:       50:0a:09:80:80:21:d8:24 (500a09808021d824)
+                FC Portname:       50:0a:09:84:80:21:d8:24 (500a09848021d824)
+                Connection:        No link
+                Switch Port:       Unknown
+                SFP Vendor Name:   FINISAR CORP.
+                SFP Vendor P/N:    FTLF1429P3BNV
+                SFP Vendor Rev:    A
+                SFP Serial No.:    UUR0EYH
+                SFP Connector:     LC
+                SFP Capabilities:  4, 8, 16 Gbit/Sec
+        slot 2: 1/10 Gigabit Ethernet Controller IX4-T
+                e2a MAC Address:    b4:96:91:3b:67:04 (auto-1000t-fd-up)
+                e2b MAC Address:    b4:96:91:3b:67:05 (auto-1000t-fd-up)
+                Device Type:        X550, PBA H86377-006
+                Firmware Version:   1.86-0.3
+                Serial Number:      B496913B6704
+        slot 3: Dual 40/100G Ethernet T62100-CR
+                e3a MAC Address:    00:07:43:4c:e2:20 (auto-unknown-fd-down)
+                e3b MAC Address:    00:07:43:4c:e2:28 (auto-unknown-fd-down)
+                Device Type:        T6 2
+                Firmware Version:   1.23.0.0
+                Part Number:        110122860B1
+                Hardware Revision:  0
+                Serial Number:      PT41180972
+        slot 4: 40G/100G Ethernet Controller CX5
+                e4a MAC Address:    98:03:9b:92:4b:5e (auto-unknown-fd-down)
+                e4b MAC Address:    98:03:9b:92:4b:5f (auto-unknown-fd-down)
+                Device Type:        CX5 PSID(NAP0000001002)
+                Firmware Version:   16.24.1000
+                Part Number:        MCX516A-CCAT_C21
+                Hardware Revision:  A1
+                Serial Number:      MT1850K13706
+        slot 7: Flash Cache NVMe
+                Serial Number:      S46YNB0KB00290
+                Part Number:        119-00329
+                Hardware Revision:  10
+                Firmware Version:   NA01
+                Model Name:         X3311A
+                Capacity:           1024 GB
+                State:              ok
+ssan-8300-01b>
+
+
+-----CLEANUP-----
+Cable labeling complete

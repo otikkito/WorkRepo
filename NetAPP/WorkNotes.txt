@@ -18,6 +18,7 @@ cafe -> http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/MenuContent
 epic Parts supported/Documentation -> http://epic.netapp.com/NetLogin.aspx?ReturnUrl=%2fCCG%2fCCGReport.aspx
 Product documentation -> https://mysupport.netapp.com/documentation/productsatoz/index.html
 Heat user guide (ved) -> http://web.spin.eng.netapp.com/x/eng/docs/heat/current/doc/user.html#intro 
+SP/RLM/BMC tutorial: https://wikid.netapp.com/w/SP_TOI
 ------------------------------------------------------------------------------------------
  
  Username and passowrds:
@@ -31,6 +32,7 @@ user: sysadmin, admin
 password: PASS,admin,Netapp123,Netapp@123,netapp1!
 Nexus 5000: <admin>Sislab123
 Brocade switch : user: admin password: password (default) 
+terminal server username:sysadmin password: netapp
 Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn - AA is the left bank BB is the right bank
 ------------------------------------------------------------------------------------------
 
@@ -161,7 +163,7 @@ Code challange submission email: As always, send your submissions to @ng-code-ch
 
 ---------------
 to get back to cluster: boot_ontap
-1)to : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
+1)to gracefully shutdown : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
 if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
 2)rpower <hostnameOfTheChasis> off
 
@@ -417,6 +419,7 @@ Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-pyth
 Tickets that I worked:
 *INC11386144
 *INC11412844
+*INC11407075
 INC11391793
 INC11389721
 INC11387661

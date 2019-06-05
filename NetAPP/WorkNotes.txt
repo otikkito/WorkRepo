@@ -25,6 +25,7 @@ SP/RLM/BMC tutorial: https://wikid.netapp.com/w/SP_TOI
 ------------------------------------------------------------------------------------------
 ontap username: admin password: no password just blank 
 Login for katana bmc : username sysadmin, password: "superuser" or "root" or "sysadmin"
+login from managment:username admin password: netapp1!
 switches: SSO username and password
 Cisco switches and some servers
 any possible combination:
@@ -163,7 +164,7 @@ Code challange submission email: As always, send your submissions to @ng-code-ch
 
 ---------------
 to get back to cluster: boot_ontap
-1)to gracefully shutdown : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
+1)to gracefully shutdown (make sure it is in cluster "rtpnpi-kat-se-1a::>" : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
 if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
 2)rpower <hostnameOfTheChasis> off
 
@@ -212,12 +213,13 @@ For more detailed information in regards to using HEAT, please see the following
 http://web.spin.eng.netapp.com/~plathw/heat/current/doc/index.html
 For more information regarding HEAT and Katanas, please see the following page:
 https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
-
+***Neeed to power off system for 60 seconds.
 *Note* Prior to using HEAT, please check the above wikid
 
 *Note* The support to change the model number is currently expected to be in HEAT r.210 and later
 
-
+------------------------------------------------------------------------------------------
+Wescom notes:https://wikid.netapp.com/w/User:Wescom#IC_.2F_Interconnect_troubleshooting
 ------------------------------------------------------------------------------------------
 
 rtpnpi-kat-se-1b::> net port show

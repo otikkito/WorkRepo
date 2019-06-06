@@ -172,13 +172,15 @@ if the system complains about the : -skip-lif-migration-before-shutdown true , d
  net port show
  run local sysconfig -v
 ------------------------------------------------------------------------------------------
-Heat 
+Heat (power cycle before running the heat tool and set autoboot to false using the scipt located in /u/jcapps/scripts/heat_tool/heatfw)
+(the only time you don't need to powercycle the katana is if you just powered on)
 1)  /x/eng/rtp-bin/heat211   (you have to run command from this directory.)
 2) /x/eng/rtp-bin/heat/common.cfg   -> add entries if not already there
 3) get to the loader prompt
 4)./heat/katana/si-firmware update=1 unit=<hostname>,<hostname>
 5) heat verification: "./heat/katana/si-firmware errors=1 unit=<host name>,<host name>"
 /x/eng/rtp-bin/heat211
+
 
 common.cfg 
 1st line hostname seperated by semicolon with a space and a + signature

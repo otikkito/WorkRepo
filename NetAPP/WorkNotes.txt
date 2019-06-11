@@ -17,8 +17,7 @@ gym -> http://wpr.netapp.com/rtp/fitness-center/
 cafe -> http://dining.guckenheimer.com/clients/netapprtp/fss/fss.nsf/MenuContent?openform&content=9GAV6W~RTP+Cafe~1~rm~Restaurant%20Menus~Menu~1&locID=9GAV6W&loc=rtp+cafe
 epic Parts supported/Documentation -> http://epic.netapp.com/NetLogin.aspx?ReturnUrl=%2fCCG%2fCCGReport.aspx
 Product documentation -> https://mysupport.netapp.com/documentation/productsatoz/index.html
-Heat user guide (ved) -> http://web.spin.eng.netapp.com/x/eng/docs/heat/current/doc/user.html#intro 
-SP/RLM/BMC tutorial: https://wikid.netapp.com/w/SP_TOI
+Heat user guide (ved): https://wikid.netapp.com/w/SP_TOI
 ------------------------------------------------------------------------------------------
  
  Username and passowrds:
@@ -98,6 +97,8 @@ vlan_info from the bash terminal
 1 meter 100gig cable PN#112-00574
 net port show
 ------
+to setup cluster wizard: cluster setup
+
 to create the cluster
 username: admin password: blank
 "fgen" to do node name setup 
@@ -120,7 +121,7 @@ sp setup -a=10.228.245.166 -n=255.255.255.128 -g=10.228.245.129
 "bye" at the loader prompts reboots it the system.
 
 set controller to the above IP address: (can also use "fgen" script to create output
-*syntax: ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
+*syntax:  ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
 																					|>Use this DNS
 
 ---------------------------------------------------------
@@ -166,7 +167,7 @@ Code challange submission email: As always, send your submissions to @ng-code-ch
 to get back to cluster: boot_ontap
 1)to gracefully shutdown (make sure it is in cluster "rtpnpi-kat-se-1a::>" : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
 if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
-2)rpower <hostnameOfTheChasis> off
+2)rpower <hostnameOfTheChasis> 21off
 
 
  net port show
@@ -218,11 +219,16 @@ https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
 ***Neeed to power off system for 60 seconds.
 *Note* Prior to using HEAT, please check the above wikid
 
+To get a list of heat commands run hreatfw.py from  /u/jcapps/scripts/heat_tool/heatfw]: ./heatfw.py to get a list of specific commands.
+
 *Note* The support to change the model number is currently expected to be in HEAT r.210 and later
 
 ------------------------------------------------------------------------------------------
 Wescom notes:https://wikid.netapp.com/w/User:Wescom#IC_.2F_Interconnect_troubleshooting
 ------------------------------------------------------------------------------------------
+Naples Katana notes: https://wikid.netapp.com/w/Katana_Software_Releases/X8release
+
+-------------------------------------------------------------------------------------------
 
 rtpnpi-kat-se-1b::> net port show
   (network port show)

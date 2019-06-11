@@ -20,7 +20,7 @@ enable an interface #ip link set eth1 up
 disable an interface #ip link set eth1 down
 how to check the routing table #ip route show
 How do I add Persistence static route : edit /etc/sysconfig/network-scripts/route-eth0
-how do I ad default gateway: ip route add default via 192.168.50.100
+how do I add default gateway: ip route add default via 192.168.50.100
 *ifconfig
 *traceroute
 *dig

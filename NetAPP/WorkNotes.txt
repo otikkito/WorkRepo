@@ -80,6 +80,10 @@ cisco exam objective: https://learningnetwork.cisco.com/community/certifications
 Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
 ------------------------------------------------------------------------------------------
 
+
+to reboot one controller from the bmc: system power cycle
+
+-------------------------------------------------------------------------------------------
 ELms notes:
 ------------------------------------------------------------------------------------------
 Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain) then click edit to change the u location
@@ -124,6 +128,12 @@ set controller to the above IP address: (can also use "fgen" script to create ou
 *syntax:  ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
 																					|>Use this DNS
 
+To setup bmc ip address:
+
+ifconfig eth0 0.0.0.0 netmask 0.0.0.0
+route add default gw 0.0.0.0 eth0
+bmc prompt: ~#
+sp setup to view ip address 
 ---------------------------------------------------------
 
 heat tool:  /x/eng/rtp-bin/heat211/   common.cfg
@@ -167,7 +177,7 @@ Code challange submission email: As always, send your submissions to @ng-code-ch
 to get back to cluster: boot_ontap
 1)to gracefully shutdown (make sure it is in cluster "rtpnpi-kat-se-1a::>" : halt -node <HOSTNAME A>,<HOSTNAME B> -inhibit-takeover true -skip-lif-migration-before-shutdown true -ignore-quorum-warnings true
 if the system complains about the : -skip-lif-migration-before-shutdown true , delete it from the command line.
-2)rpower <hostnameOfTheChasis> 21off
+2)rpower <hostnameOfTheChasis> off
 
 
  net port show
@@ -289,11 +299,7 @@ BMC: to get from the bmc to loader sceen press control-D
 BMC: to get to the BMC press control "G" then enter
 To get elevated permission: LOADER> "priv set test"  | to get LOADER*>
 
-to set ip of bmc: [10:18 AM] Evans, Teresa
-ifconfig eth0 0.0.0.0 netmask 0.0.0.0
-route add default gw 0.0.0.0 eth0
-bmc prompt: ~#
-sp setup to view ip address 
+
 
 ----------------------
 To view a list of emls connection: elms ls <hostname>
@@ -768,3 +774,36 @@ How to setup and asigned Ip address and vlans for new installs sp and bmc:
 
 
 ---------------------------------------------------------------------------------
+Cluster notes
+-Write anywhere File Stem
+-cluster is more than one Fas controller that all run ontap, a controller that is called a node. Nodes can be added to and remove from a cluster.
+-a nodde consists of a Fas or all flash Fas controller running ontap-
+-HA pair are two connected nodes that form a partnership, connection to the same disk shelveds, ability of surving node to take control of failed partne's disk.
+-components of HA pair connections: HA interconnect,multipath HA shelf connectivity, cluster interconnect connectivity
+-When more than two nodes are connected a switch is need for private network.
+-Management network: for cluster administration, management and data may be on a shared ethernet network
+-data network: one or more networks that are used for data access from clients or host, Ethernet, FC or converged network.
+-disk are group into raid groups, then aggregate, then flexVol Volumes, Files and Luns
+-disk: disk ownership can be assigned to one controller, a disk can be used as a spare or added to a RAID group
+-RAID group: a raid group is a collection of disks, data is striped across the disk
+-Aggregate:one or more RAID groups can be used to form an aggregate,and aggregate is owned by one controller.
+-storage virtual machine(SVM): container for data volumes, client data is accessed through a LIF
+-Volume: Logical data container for files and LUNs,ONTAP software provides three types of volumes:FlexVol volumes, FlexGroup volumes, and FlexCache volumes
+-LIF: representation of the network address that is associated with a port, access to client data
+-LUN: logical unit that represents a SCSI disk
+-NVMe: quanity of nonvolatile memory formatted into logical blocks.
+-NAS Volume: NFSv3,NFSv4,CIFS
+-FlexCache Volume:NFSv3
+-Single-node cluster:special implementation of a cluster that runs on a standalone node
+-HA pairs provide hardware redundancy to do the following: perform nondisruptive operations and upgrades, provide fault tolerance, enable a node to take over its partner's storage and later give back the storage,
+eliminate most hardware components and cables as single points of failure, improve data availability
+-Cluster interconnect, inter-switch links, cluster switch
+-What is the maximum number of cluster switches that can be used in a multinode switched cluster configuration? (ans:2)
+-Creat a cluster: cluster setup wizard, using the cli;guided cluster setup, using OnCommand System Manager
+-cli-
+ 1)create the cluster on the first node use cluster worksheet
+ 2)join remaing nodes to the cluster
+ 3)Configure the cluster time and AutoSupport
+-Data are stored on disk,sata disk for capacity,sas for performance,solid state drives for ultra-performance
+-What happens when a disk is inserted into a system:the disk is initially "unowned.", by default, disk ownership is assigned automatically, disk ownership can be changed.
+-what happens after ownership is assigned: the disk functions as a hot spare.

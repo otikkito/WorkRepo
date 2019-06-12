@@ -80,6 +80,7 @@ cisco exam objective: https://learningnetwork.cisco.com/community/certifications
 Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/
 ------------------------------------------------------------------------------------------
 
+boot menu: boot_ontap menu, option 4
 
 to reboot one controller from the bmc: system power cycle
 
@@ -102,7 +103,7 @@ vlan_info from the bash terminal
 net port show
 ------
 to setup cluster wizard: cluster setup
-
+cluster documentation: https://docs.netapp.com/ontap-9/index.jsp?topic=%2Fcom.netapp.doc.dot-cm-cmpr-950%2Fcluster__setup.html
 to create the cluster
 username: admin password: blank
 "fgen" to do node name setup 
@@ -126,7 +127,7 @@ sp setup -a=10.228.245.166 -n=255.255.255.128 -g=10.228.245.129
 
 set controller to the above IP address: (can also use "fgen" script to create output
 *syntax:  ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
-																					|>Use this DNS
+																					|>Use this DNS 10.224.223.131
 
 To setup bmc ip address:
 

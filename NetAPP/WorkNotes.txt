@@ -38,7 +38,7 @@ Pdu(power supply) ping it to get ip address, put address in browser, username:ad
 
 common consumables:
 ------------------------------------------------------------------------------------------
-
+To get version: run "version" from the cluster mode to see version of ontap being used.
 
 
 Networking notes:
@@ -81,6 +81,7 @@ Basic switch commands to remeber: https://www.dummies.com/programming/certificat
 ------------------------------------------------------------------------------------------
 
 boot menu: boot_ontap menu, option 4
+boot arguments: 
 
 to reboot one controller from the bmc: system power cycle
 
@@ -90,7 +91,15 @@ ELms notes:
 Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain) then click edit to change the u location
 ------------------------------------------------------------------------------------------
 autoboot
--------------------------------------------
+------------------------------------------------------------------------------------------
+bandit: https://wikid.netapp.com/w/Bandit_RTP
+
+------------------------------------------------------------------------------------------
+netboot (at the loader prompt as long is the ifconfig e0M is set)
+path to ontap version (debug): netboot http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64.debug/tarball/image.tgz (only changing  the devN... portion)
+                 * (non-debug): netboot http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64/netboot/netboot/kernel
+				               option 7   http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64/tarball/image.tgz
+------------------------------------------------------------------------------------------
 power cycle:
 5 sec power cycle: rpower <hostname> 
 turn off the device: rpower <hostname/chassisName> off
@@ -108,6 +117,14 @@ to create the cluster
 username: admin password: blank
 "fgen" to do node name setup 
 c to c d ,d to d
+
+to setup cluster refer to cluster guide in Netapp folder called: ClusterSetup.wordfile
+
+cluster set:cluster show (to make sure the cluster is healthy and two nodes are there)(trues, healthy, any false or no have a problem)
+names the node the cluster name -1 -2, use command to rename node 
+to rename cluster: Cluster::>node rename -node <old Name> -newname <new Name>  (rtpnpi-kat-se-1a-1b)
+cluster show (to verify the node names)
+
 --------------------------------------------------------
 To find the bmc version run: "bmc version" from bmc prompt -> control g enter
 --------------------------------------------------------
@@ -776,7 +793,7 @@ How to setup and asigned Ip address and vlans for new installs sp and bmc:
 
 ---------------------------------------------------------------------------------
 Cluster notes
--Write anywhere File Stem
+-Write anywhere File System
 -cluster is more than one Fas controller that all run ontap, a controller that is called a node. Nodes can be added to and remove from a cluster.
 -a nodde consists of a Fas or all flash Fas controller running ontap-
 -HA pair are two connected nodes that form a partnership, connection to the same disk shelveds, ability of surving node to take control of failed partne's disk.

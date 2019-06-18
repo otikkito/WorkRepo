@@ -1,0 +1,31 @@
+I have attached a KVM to ocum-ibm3650-05 as you requested. Credentials are as follows: 
+
+
+ 
+
+
+IP: 10.224.234.108
+
+User: kvm_user 
+
+Password: 24hours 
+
+
+ 
+
+
+
+
+Please keep in mind KVMs are left attached for at least 24 hours. If you require an extension, please feel free to send an email or ping me, and I will be happy to extend the duration.
+
+
+ 
+
+
+Have a great day!
+
+
+ 
+
+
+Harry

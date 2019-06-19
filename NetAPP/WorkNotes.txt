@@ -104,6 +104,8 @@ power cycle:
 5 sec power cycle: rpower <hostname> 
 turn off the device: rpower <hostname/chassisName> off
 turn on the device: rpower <hostname/chassisName> on
+power cycle 60 seconds: ./heat/ac-cycle dwell=60 unit=<node1>,<node2>
+
 
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal
@@ -789,6 +791,115 @@ to change port baud rate on Netapp Controller: set deviceport port 13 baud 11520
    
 How to setup and asigned Ip address and vlans for new installs sp and bmc:
 
+---------------------------------------------------------------------------------
+alias:
+
+ alias
+alias decom='/u/mketner/Scripts/decom.py'
+alias dhcp='/u/mketner/Scripts/dhcpcheck.pl'
+alias dhcpfind='/x/eng/rtp-bin/dhcpfind.sh'
+alias dhcprestart='sudo /etc/init.d/dhcpd restart'
+alias dhcptest='/etc/init.d/dhcpd configtest'
+alias dnsadd='elms add dns -h'
+alias dnsalias='elms add dns -C'
+alias dnsdelete='elms delete dns -f -h'
+alias dnshoname='./scripts/dnshostnamechange.sh'
+alias ea='elms find -f -node_type,-reservation,model,parent-node-path,location-in-container -a'
+alias ec='/u/mketner/Scripts/elmscheck.sh'
+alias ef='elms find --field=-reservation,path,location-in-container,asset-number --headers'
+alias el='elms ls'
+alias elmsall='/u/mketner/Scripts/elmsconnall.sh'
+alias elmsconn='/u/mketner/Scripts/elmsconn.sh'
+alias elmsedit='/u/mketner/Scripts/elmsedit.sh'
+alias elmspower='/u/mketner/Scripts/post_setup.sh'
+alias els='elms ls'
+alias eq='elms query --full'
+alias er='elms find -f -node_type,-reservation,model,parent-node-path,location-in-container,asset-number -req'
+alias fgen='/u/mketner/Scripts/filer_setup.py'
+alias findhelp='elms info nodes'
+alias fipinfo='/u/mketner/Scripts/filer_ipinfo.sh'
+alias freeip='/x/eng/rtp-bin/freeip.sh'
+alias gen='./scripts/gen.sh'
+alias heat='/u/jcapps/scripts/heatfw.py'
+alias hl='/x/eng/rtp-bin/hlookup.sh'
+alias hostc='host -l ctl.gdl.englab.netapp.com ans1.rtp.netapp.com | grep -i'
+alias hostg='host -l gdl.englab.netapp.com ans1.rtp.netapp.com | grep -i'
+alias hostp='host -l perf1.rtp.netapp.com rtpperfcntl04.perf1.rtp.netapp.com | grep -i'
+alias hostr='host -l rtp.netapp.com ans1.rtp.netapp.com | grep -i'
+alias ip='ip_info.sh'
+alias ipgen='/u/mketner/Scripts/ipupdate.py'
+alias ipinfo='ip_info.sh'
+alias la='ls -al'
+alias lab1s='/x/eng/rtp-bin/lab1ls'
+alias ll='ls -alF'
+alias parent='/x/eng/rtp-bin/parent'
+alias pi='/u/mketner/Scripts/ot_install.sh'
+alias pingtest='/u/mketner/Scripts/host_pingall.sh'
+alias rc='rconsole'
+alias rp='rpower'
+alias rpc='rpcontroller.pl -f'
+alias rpvm='bash rpvm'
+alias rpxe='ssh 10.60.132.162'
+alias rt='rlmtest'
+alias sf='bash switchFind.sh'
+alias sm='sendmail Mark.Nyoike@netapp.com'
+alias swapcon='/u/mketner/Scripts/Connection_Swap.pl'
+alias test='test.pl'
+alias vc='~ehess/bin/vlancheck'
+alias vidhcp='sudo vi /etc/dhcpd.conf'
+alias vinfo='vlan_info'
+alias vlan='/x/eng/rtp-bin/vlan_info -v'
+alias x='exit'
+
+---------------------------------------------------------------------------------
+#elms help  -> output
+elms - CLI tool to access the ELMS Central Database
+
+SYNOPSIS
+    elms [action] [values] [options] [switches]
+
+DESCRIPTION
+    This is the general help for the ELMS CLI tool.  More specific help can be found by typing:
+
+    elms help [action]
+
+    **Note:
+        When using the long notation, always use an equals sign followed by the value.
+        EX: --node-type="Blade Center"
+
+        If using a switch, do not use a value.
+        EX: --verbose
+
+        If you just use the short notation, you do not use the equals sign.
+        EX: -t "Blade Center"
+
+ACTIONS (Currently implemented.)
+    add                                       - Add node to ELMS
+    assign [node] [association]               - Assign a node to an association (assign a node to a tag)
+    cancel [node_1] [node_2] [node_n]         - Cancel reservation. Can only succeed if user who created is same user who is canceling.
+    check [node_1] [node_2] [node_n]          - Check a node (pinging/resolving).
+    connect [node_1] [node_2] [options]       - Create interface connection
+    delete [node_1] [node_2] [node_n]         - Delete nodes
+    disconnect [node_1] [node_2] [options]    - Disconnect two nodes in ELMS
+    echo [data]                               - Echo data back from the API.  Used for debugging commands.
+    edit [node_1] [node_n] [options]          - Edit a node or multiple nodes in elms
+        edit tags [tag_1] [tag_2] [options]   - Edit a tag or multiple tags in elms
+    extend [node_1] [node_2] [options]        - Extend a reservation. This can also be used to extend a queue.
+    find [query]                              - Find nodes
+        find log [query]                      - Find log (change histories)
+        find reservations [query]             - Find reservations
+    help [action]                             - Print help options, if action is supplied, print help on specific action
+    info                                      - Display the current version of ELMS and the build date
+    list [model]                              - List the values of a particular model in ELMS.
+    ls [location]                             - List the contents of [location].
+    mv [src] [dest]                           - Move source node under destination node
+    provision [node] [options]                - Provision a given node passing the specified OS Label.
+    query [node]                              - Display information of node (parent node, node type, etc.)
+    query environments [node]                 - Display environment information for given site ([node])
+    remove [node] [association]               - Remove a node from an association (remove a node from a tag, but do not delete node or tag)
+    reserve [node_1] [node_2] [node_n]        - Reserve nodes (error returned if currently reserved and -q not specified)
+    status [node]                             - Display status if node (is reservable? currently reserved? currently available?)
+    rtools [node]                             - Return json formatted data structure with rtools information about a node
 
 
 ---------------------------------------------------------------------------------

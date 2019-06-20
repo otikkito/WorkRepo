@@ -901,6 +901,16 @@ ACTIONS (Currently implemented.)
     status [node]                             - Display status if node (is reservable? currently reserved? currently available?)
     rtools [node]                             - Return json formatted data structure with rtools information about a node
 
+---------------------------------------------------------------------------------
+Common elms command:
+Listing all connections of a node (elms ls “hostname”)
+Getting information on node/hostname (elms find “hostname/asset/serial” -f “information I’m looking for”)
+Checking if orders have arrived (elms find –req=) OR (elms find –po-so=)
+Doing multiple edits to one or more nodes (elms find -a “asset #’s” –id | elms edit “typically parent, location in container, and domain”)
+Making connections between 2 nodes (elms connect “host 1” “host 2”) – Sometimes need to use variables to store hostnames or elms ID’s in order to use elms connect
+
+
+
 
 ---------------------------------------------------------------------------------
 Cluster notes

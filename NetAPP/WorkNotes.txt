@@ -38,7 +38,7 @@ Pdu(power supply) ping it to get ip address, put address in browser, username:ad
 
 common consumables:
 ------------------------------------------------------------------------------------------
-
+To get version: run "version" from the cluster mode to see version of ontap being used.
 
 
 Networking notes:
@@ -81,6 +81,7 @@ Basic switch commands to remeber: https://www.dummies.com/programming/certificat
 ------------------------------------------------------------------------------------------
 
 boot menu: boot_ontap menu, option 4
+boot arguments: 
 
 to reboot one controller from the bmc: system power cycle
 
@@ -90,11 +91,21 @@ ELms notes:
 Move item in elms from transit use:  move children, choose parent, expand CO:NetApp, RTP, BLD 4,Global dynamic lab, Click the rack, Move children ( check the u location, the name, and the domain) then click edit to change the u location
 ------------------------------------------------------------------------------------------
 autoboot
--------------------------------------------
+------------------------------------------------------------------------------------------
+bandit: https://wikid.netapp.com/w/Bandit_RTP
+
+------------------------------------------------------------------------------------------
+netboot (at the loader prompt as long is the ifconfig e0M is set)
+path to ontap version (debug): netboot http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64.debug/tarball/image.tgz (only changing  the devN... portion)
+                 * (non-debug): netboot http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64/netboot/netboot/kernel
+				               option 7   http://10.60.132.117/DOT/devN_190508_0146/final/bedrock/export/x86_64/tarball/image.tgz
+------------------------------------------------------------------------------------------
 power cycle:
 5 sec power cycle: rpower <hostname> 
 turn off the device: rpower <hostname/chassisName> off
 turn on the device: rpower <hostname/chassisName> on
+power cycle 60 seconds: ./heat/ac-cycle dwell=60 unit=<node1>,<node2>
+
 
 el command in cycle server to list connections: el <hostname>
 vlan_info from the bash terminal
@@ -108,6 +119,14 @@ to create the cluster
 username: admin password: blank
 "fgen" to do node name setup 
 c to c d ,d to d
+
+to setup cluster refer to cluster guide in Netapp folder called: ClusterSetup.wordfile
+
+cluster set:cluster show (to make sure the cluster is healthy and two nodes are there)(trues, healthy, any false or no have a problem)
+names the node the cluster name -1 -2, use command to rename node 
+to rename cluster: Cluster::>node rename -node <old Name> -newname <new Name>  (rtpnpi-kat-se-1a-1b)
+cluster show (to verify the node names)
+
 --------------------------------------------------------
 To find the bmc version run: "bmc version" from bmc prompt -> control g enter
 --------------------------------------------------------
@@ -772,11 +791,130 @@ to change port baud rate on Netapp Controller: set deviceport port 13 baud 11520
    
 How to setup and asigned Ip address and vlans for new installs sp and bmc:
 
+---------------------------------------------------------------------------------
+alias:
+
+ alias
+alias decom='/u/mketner/Scripts/decom.py'
+alias dhcp='/u/mketner/Scripts/dhcpcheck.pl'
+alias dhcpfind='/x/eng/rtp-bin/dhcpfind.sh'
+alias dhcprestart='sudo /etc/init.d/dhcpd restart'
+alias dhcptest='/etc/init.d/dhcpd configtest'
+alias dnsadd='elms add dns -h'
+alias dnsalias='elms add dns -C'
+alias dnsdelete='elms delete dns -f -h'
+alias dnshoname='./scripts/dnshostnamechange.sh'
+alias ea='elms find -f -node_type,-reservation,model,parent-node-path,location-in-container -a'
+alias ec='/u/mketner/Scripts/elmscheck.sh'
+alias ef='elms find --field=-reservation,path,location-in-container,asset-number --headers'
+alias el='elms ls'
+alias elmsall='/u/mketner/Scripts/elmsconnall.sh'
+alias elmsconn='/u/mketner/Scripts/elmsconn.sh'
+alias elmsedit='/u/mketner/Scripts/elmsedit.sh'
+alias elmspower='/u/mketner/Scripts/post_setup.sh'
+alias els='elms ls'
+alias eq='elms query --full'
+alias er='elms find -f -node_type,-reservation,model,parent-node-path,location-in-container,asset-number -req'
+alias fgen='/u/mketner/Scripts/filer_setup.py'
+alias findhelp='elms info nodes'
+alias fipinfo='/u/mketner/Scripts/filer_ipinfo.sh'
+alias freeip='/x/eng/rtp-bin/freeip.sh'
+alias gen='./scripts/gen.sh'
+alias heat='/u/jcapps/scripts/heatfw.py'
+alias hl='/x/eng/rtp-bin/hlookup.sh'
+alias hostc='host -l ctl.gdl.englab.netapp.com ans1.rtp.netapp.com | grep -i'
+alias hostg='host -l gdl.englab.netapp.com ans1.rtp.netapp.com | grep -i'
+alias hostp='host -l perf1.rtp.netapp.com rtpperfcntl04.perf1.rtp.netapp.com | grep -i'
+alias hostr='host -l rtp.netapp.com ans1.rtp.netapp.com | grep -i'
+alias ip='ip_info.sh'
+alias ipgen='/u/mketner/Scripts/ipupdate.py'
+alias ipinfo='ip_info.sh'
+alias la='ls -al'
+alias lab1s='/x/eng/rtp-bin/lab1ls'
+alias ll='ls -alF'
+alias parent='/x/eng/rtp-bin/parent'
+alias pi='/u/mketner/Scripts/ot_install.sh'
+alias pingtest='/u/mketner/Scripts/host_pingall.sh'
+alias rc='rconsole'
+alias rp='rpower'
+alias rpc='rpcontroller.pl -f'
+alias rpvm='bash rpvm'
+alias rpxe='ssh 10.60.132.162'
+alias rt='rlmtest'
+alias sf='bash switchFind.sh'
+alias sm='sendmail Mark.Nyoike@netapp.com'
+alias swapcon='/u/mketner/Scripts/Connection_Swap.pl'
+alias test='test.pl'
+alias vc='~ehess/bin/vlancheck'
+alias vidhcp='sudo vi /etc/dhcpd.conf'
+alias vinfo='vlan_info'
+alias vlan='/x/eng/rtp-bin/vlan_info -v'
+alias x='exit'
+
+---------------------------------------------------------------------------------
+#elms help  -> output
+elms - CLI tool to access the ELMS Central Database
+
+SYNOPSIS
+    elms [action] [values] [options] [switches]
+
+DESCRIPTION
+    This is the general help for the ELMS CLI tool.  More specific help can be found by typing:
+
+    elms help [action]
+
+    **Note:
+        When using the long notation, always use an equals sign followed by the value.
+        EX: --node-type="Blade Center"
+
+        If using a switch, do not use a value.
+        EX: --verbose
+
+        If you just use the short notation, you do not use the equals sign.
+        EX: -t "Blade Center"
+
+ACTIONS (Currently implemented.)
+    add                                       - Add node to ELMS
+    assign [node] [association]               - Assign a node to an association (assign a node to a tag)
+    cancel [node_1] [node_2] [node_n]         - Cancel reservation. Can only succeed if user who created is same user who is canceling.
+    check [node_1] [node_2] [node_n]          - Check a node (pinging/resolving).
+    connect [node_1] [node_2] [options]       - Create interface connection
+    delete [node_1] [node_2] [node_n]         - Delete nodes
+    disconnect [node_1] [node_2] [options]    - Disconnect two nodes in ELMS
+    echo [data]                               - Echo data back from the API.  Used for debugging commands.
+    edit [node_1] [node_n] [options]          - Edit a node or multiple nodes in elms
+        edit tags [tag_1] [tag_2] [options]   - Edit a tag or multiple tags in elms
+    extend [node_1] [node_2] [options]        - Extend a reservation. This can also be used to extend a queue.
+    find [query]                              - Find nodes
+        find log [query]                      - Find log (change histories)
+        find reservations [query]             - Find reservations
+    help [action]                             - Print help options, if action is supplied, print help on specific action
+    info                                      - Display the current version of ELMS and the build date
+    list [model]                              - List the values of a particular model in ELMS.
+    ls [location]                             - List the contents of [location].
+    mv [src] [dest]                           - Move source node under destination node
+    provision [node] [options]                - Provision a given node passing the specified OS Label.
+    query [node]                              - Display information of node (parent node, node type, etc.)
+    query environments [node]                 - Display environment information for given site ([node])
+    remove [node] [association]               - Remove a node from an association (remove a node from a tag, but do not delete node or tag)
+    reserve [node_1] [node_2] [node_n]        - Reserve nodes (error returned if currently reserved and -q not specified)
+    status [node]                             - Display status if node (is reservable? currently reserved? currently available?)
+    rtools [node]                             - Return json formatted data structure with rtools information about a node
+
+---------------------------------------------------------------------------------
+Common elms command:
+Listing all connections of a node (elms ls “hostname”)
+Getting information on node/hostname (elms find “hostname/asset/serial” -f “information I’m looking for”)
+Checking if orders have arrived (elms find –req=) OR (elms find –po-so=)
+Doing multiple edits to one or more nodes (elms find -a “asset #’s” –id | elms edit “typically parent, location in container, and domain”)
+Making connections between 2 nodes (elms connect “host 1” “host 2”) – Sometimes need to use variables to store hostnames or elms ID’s in order to use elms connect
+
+
 
 
 ---------------------------------------------------------------------------------
 Cluster notes
--Write anywhere File Stem
+-Write anywhere File System
 -cluster is more than one Fas controller that all run ontap, a controller that is called a node. Nodes can be added to and remove from a cluster.
 -a nodde consists of a Fas or all flash Fas controller running ontap-
 -HA pair are two connected nodes that form a partnership, connection to the same disk shelveds, ability of surving node to take control of failed partne's disk.

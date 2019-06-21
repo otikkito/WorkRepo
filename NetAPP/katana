@@ -1,0 +1,45 @@
+VLAN ID: 1635
+Description: HA-QA-mgmt:cmori
+IPv4 Subnet: 10.233.204.0/23
+Subnet Mask: 255.255.254.0
+Gateway: 10.233.204.1
+IPv6 Subnet: N/A
+IPv6 Mask: N/A
+Located on: GDL-DS03/4 - GDL1 Quad 2
+
+The management port ip address has change for rtpnpi-kat-12b to as follows:
+Host rtpnpi-kat-12b.gdl.englab.netapp.com added to dns as 10.233.205.134
+Host rtpnpi-kat-12b-bmc.gdl.englab.netapp.com added to dns as 10.233.205.119
+
+-----------------------
+
+Port    MTU     IP              Netmask
+e3a     9000    169.254.216.201 255.255.0.0
+e3b     9000    169.254.152.169 255.255.0.0
+
+Existing cluster interface configuration found:
+
+Port    MTU     IP              Netmask
+e3a     9000    169.254.248.214 255.255.0.0
+e3b     9000    169.254.188.175 255.255.0.0
+
+netapp1!
+
+Where is the controller located []: RTP
+cluster show
+storage failover show
+
+Shelf to shelf and controller to controller you don't have to put into elms
+run local takes it out cluster mode
+sysconfig -v (to check all disk, ha, multipath)
+hostg -> list all IP address associated with the hostname22/7
+22/7 menu (use as last resort.) "wipeclean"
+--------------------------------
+
+ hostg rtpnpi-kat-12a
+rtpnpi-kat-12a.gdl.englab.netapp.com has address 10.233.204.182
+rtpnpi-kat-12a-12b-cm.gdl.englab.netapp.com has address 10.233.205.118
+rtpnpi-kat-12a-bmc.gdl.englab.netapp.com has address 10.233.204.183
+[16:20 kito@cycrh6rtp18 ~]: hostg rtpnpi-kat-12b
+rtpnpi-kat-12b.gdl.englab.netapp.com has address 10.233.205.134
+rtpnpi-kat-12b-bmc.gdl.englab.netapp.com has address 10.233.205.119

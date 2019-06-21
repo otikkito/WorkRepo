@@ -1,0 +1,1 @@
+Online Verilog HDL Quick Reference Guide: http://www.emmelmann.org/Library/Tutorials/docs/verilog_ref_guide/vlog_ref_top.html

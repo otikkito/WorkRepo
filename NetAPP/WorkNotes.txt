@@ -19,8 +19,12 @@ epic Parts supported/Documentation -> http://epic.netapp.com/NetLogin.aspx?Retur
 Product documentation -> https://mysupport.netapp.com/documentation/productsatoz/index.html
 Heat user guide (ved): https://wikid.netapp.com/w/SP_TOI
 Time off calendar ( make sure you notify team lead): https://netapp.sharepoint.com/sites/EngineeringSupport/TechProc/Lists/EngSup%20Time%20Off/calendar.aspx 
+RMA -> https://wikid.netapp.com/w/RMA_and_RCA_Process
 
 ------------------------------------------------------------------------------------------
+ 
+ 
+------------------------------------------------------------------------------------------ 
  
  Username and passowrds:
 ------------------------------------------------------------------------------------------

@@ -81,6 +81,9 @@ ip <ip addresss> to get the vlan information
 @
 vlan and vinfo do the same thing.
 
+To find the vlan ip address belongs to use: ipinfo <ip address>
+
+
 cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/
 Basic switch commands to remeber: https://www.dummies.com/programming/certification/basic-switch-commands-to-remember-for-the-ccent-certification-exam/

@@ -39,6 +39,7 @@ password: PASS,admin,Netapp123,Netapp@123,netapp1!
 Nexus 5000: <admin>Sislab123
 Brocade switch : user: admin password: password (default) 
 terminal server username:sysadmin password: netapp
+IMM: username: USERID password: PASSW0RD
 Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn - AA is the left bank BB is the right bank
 ------------------------------------------------------------------------------------------
 
@@ -67,6 +68,7 @@ To enable an interface on a Cisco switch or router:
 (config-subif)# end
 # write
 @
+show int stat fex <number>
 To disable an interface on a Cisco switch or router:
 # enable
 # configure terminal
@@ -83,6 +85,7 @@ vlan and vinfo do the same thing.
 
 To find the vlan ip address belongs to use: ipinfo <ip address>
 
+assignment group: EngSup RTP-GDL
 
 cisco exam objective: https://learningnetwork.cisco.com/community/certifications/ccna/ccna-exam/exam-topics
 10 commands you should master when working with cisco IOS: https://www.techrepublic.com/blog/data-center/10-commands-you-should-master-when-working-with-the-cisco-ios-104071/

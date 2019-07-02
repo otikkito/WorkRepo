@@ -45,6 +45,8 @@ Pdu(power supply) ping it to get ip address, put address in browser, username:ad
 
 common consumables:
 ------------------------------------------------------------------------------------------
+Ip address and subnett calculations via python use the following module: https://docs.python.org/3/library/ipaddress.html#module-ipaddress
+------------------------------------------------------------------------------------------
 To get version: run "version" from the cluster mode to see version of ontap being used.
 
 

@@ -17,10 +17,20 @@
 #Mon-Fri: First Shift (Eastern)
 #NetApp – RTP, NC
 
+#elms find dns -a 10.228.250.6
+
+import ipaddress
 
 def main():
 	print("Welcome to IP address availability")
-	subnet = input("Please enter a subnet: ")
+	
+	subnet = input("Please enter a netword (in the form of XXX.XXX.XXX.XXX/YY): ")
+	network = ipaddress.ip_network(subnet)
+	#192.168.256.0/24
+	for i in network.hosts():
+		print(i)
+	print("The program has terminated.")
+	
 
 if __name__ == "__main__":
 	main()

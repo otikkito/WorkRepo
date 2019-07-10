@@ -1,0 +1,5 @@
+Eth124/1/14   AS41G59            connected 1329      full    1000    --
+Eth124/1/15   AS41G59            connected 1331      full    1000    --
+INC11435280
+
+INC11435772 failed disk need to rma

@@ -16,6 +16,7 @@
 #ESIS AUTO
 #Mon-Fri: First Shift (Eastern)
 #NetApp – RTP, NC
+#definitions: subnet- is a logical subdivision of an IP network
 
 #elms find dns -a 10.228.250.6
 

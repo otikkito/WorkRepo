@@ -22,6 +22,8 @@ Time off calendar ( make sure you notify team lead): https://netapp.sharepoint.c
 RMA -> https://wikid.netapp.com/w/RMA_and_RCA_Process
 InfoBlox: https://ipam.stl.netapp.com/ui/
 ------------------------------------------------------------------------------------------
+ RMA process: source (VED) :https://wikid.netapp.com/w/RMA_and_RCA_Process
+ 
  
  
 ------------------------------------------------------------------------------------------ 
@@ -73,7 +75,7 @@ To enable an interface on a Cisco switch or router:
 show int stat fex <number>
 To disable an interface on a Cisco switch or router:
 # enable
-# configure terminal
+#  terminal
 (config)# interface FastEthernet 0/1
 (config-subif)# shutdown
 (config-subif)# end

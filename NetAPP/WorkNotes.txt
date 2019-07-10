@@ -23,9 +23,23 @@ RMA -> https://wikid.netapp.com/w/RMA_and_RCA_Process
 InfoBlox: https://ipam.stl.netapp.com/ui/
 ------------------------------------------------------------------------------------------
  RMA process: source (VED) :https://wikid.netapp.com/w/RMA_and_RCA_Process
+ RMA page: https://mysupport.netapp.com/global/dashboard?_adf.ctrl-state=vnv5zmrfg_4&_adf.no-new-window-redirect=true&_afrLoop=6936874830842409&_afrWindowMode=2&_afrWindowId=null
+  |->Case & parts -> request a part
+  1) follow steps in:https://wikid.netapp.com/w/RMA_and_RCA_Process
+  2)To clear the following alert: Alert ID#:241015
+"Alert ID: 241015
+ Alert Name: NetApp Inc. – Owner company level – Technical case level
+ ========================================================
+ Attn:
+ Filers with the owner company, NetApp Inc. are usually not maintained or operated by the NetApp IT Department.
+ They are typically owned by a Sales or Engineering group. Look at the "dns.domain" option in Autosupport for clues to ownership.
+ Ifyou suspect the system belongs to Engineering, try the "ng-rtpengsup-ops@netapp.com" DL.
+
+ If you are unable to determine the properowner within 24 hours, please close the case. "
  
+ Do the following: Contact person Validated-> contact info not confirmed
  
- 
+ create a ticket that not a child: left side Create new ENgServ, asset template
 ------------------------------------------------------------------------------------------ 
  
  Username and passowrds:

@@ -41,7 +41,20 @@ InfoBlox: https://ipam.stl.netapp.com/ui/
  
  create a ticket that not a child: left side Create new ENgServ, asset template
 ------------------------------------------------------------------------------------------ 
- 
+Coding challange: 
+meeting 7-11-1019: https://confluence.eng.netapp.com/display/ESIS/2019-07-11+Recording
+submit code to: ng-code-challenge-submissions 
+Videos:
+https://confluence.ngage.netapp.com/display/ECO/Training
+
+Regular Expression ( regex ) :
+https://regexone.com/
+
+More Coding Challenges. I would suggest starting at 2015 but it doesn’t really matter that much:
+https://adventofcode.com/
+
+
+------------------------------------------------------------------------------------------ 
  Username and passowrds:
 ------------------------------------------------------------------------------------------
 ontap username: admin password: no password just blank 

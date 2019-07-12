@@ -104,3 +104,53 @@ OPTIONS - Developer
     -snproxy=[host:port]                    - Override automatic proxy detection
 
 ------------------------------------------------------------------------------------------------------------------
+
+This is the output of snow query. You need to be able to parse this in bash or python.
+
+ snow query x3550-29-57
+asset_tag                124168
+assigned_to              Ravindra Reddy (rrreddy)
+can_print                false
+category                 Hardware
+cd_rom                   false
+classification           Production
+correlation_id           939452
+cost_cc                  USD
+cost_center              010-6618
+cpu_core_count           1
+cpu_count                1
+discovery_source         ELMS
+dns_domain               gdl.englab.netapp.com
+firewall_status          Intranet
+first_discovered         2019-03-08 13:28:58
+fqdn                     x3550-29-57.gdl.englab.netapp.com
+hardware_status          Installed
+install_status           Installed
+invoice_number           181180
+last_discovered          2019-07-12 13:27:44
+location                 RTP/4/Global Dynamic Lab/R/42
+manufacturer             IBM
+model_id                 IBM x3550 M3
+monitor                  false
+name                     x3550-29-57
+operational_status       Production
+owned_by                 Angela Heinisch (heinisch)
+serial_number            KQ1433M
+skip_sync                false
+subcategory              Computer
+sys_class_name           Server
+sys_class_path           /!!/!E/!!/!$
+sys_created_by           sncmdbapi
+sys_created_on           2019-03-08 13:28:58
+sys_domain               global
+sys_domain_path          /
+sys_id                   994c2371db44b380ce41622dca9619cc
+sys_mod_count            127
+sys_updated_by           sncmdbapi
+sys_updated_on           2019-07-12 13:27:44
+u_height                 1
+u_location               33
+u_safe_to_archive        false
+unverified               false
+used_for                 Production
+virtual                  false

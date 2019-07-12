@@ -1,0 +1,106 @@
+
+Source/reference: https://confluence.ngage.netapp.com/display/ECO/SNOW+CLI
+
+The snow cli is currently hardcoded to talk to the development instance of Service NOW (DEV ALT netappengdevalt.service-now.com) by default. 
+This instance is updated daily (just like production), but may contain out-of-date, erroneous, and test data. You may attempt to access 
+and/or change data for testing as this will not affect production. 
+
+The Service Now CLI (snow) is a command line tool to retrieve and update information in the Service Now CMDB. 
+It is designed to be similar in operation to the ELMS command line tool which it replaces. It also includes an interface to the Service 
+Now Table and Attachment REST APIs, allowing you convenient access to those functions without having to write your own REST client, 
+or use arcane cURL invocations.
+
+General Syntax is:
+
+snow [action] [values] [options]
+
+where action is a cli action (query, find, edit, add, etc) or REST verb (GET/PUT/POST/DELETE/PATCH)
+------------------------------------------------------------------------------------------------------------------
+
+snow help
+NAME
+    snow - CLI tool to access the Service Now CMDB
+
+SYNOPSIS
+    snow [action] [args] [options] [switches]
+
+DESCRIPTION
+    This is the general help for the SNOW CLI tool.  The SNOW CLI tool performs multiple
+    operations on the Configuration Item and Asset Database in Service Now (CMDB), as
+    well as access to the Table REST functions including attachments.  Most operations
+    return a JSON data structure.
+    More specific help for each command can be found by typing:
+
+    snow help [action]
+
+    Note:
+        'args' are individual arguments/values that have meaning to the specific command, typically
+        names or ids. A command may take 0, 1 or many arguments. Often, commands that take
+        many arguments may accept a list of values piped in via stdin (with bare '-' switch).
+
+        'options' are key/value pairs
+
+        'switches' are single option keys with no value
+
+        Options are specified with either long or short names and are case sensitive.
+        Both - and -- are equvalent and the = is optional (unlike ELMS)
+        If = is used, there may be no spaces between the option key and value
+
+        Some options are processed internally by the snow command, but any unmatched options
+        are sent to Service Now for further processing. Options and Arguments can usually
+        be intermixed but since full syntax checking isn't performed immediately you should
+        put switches last. Otherwise "--switch arg" will be parsed as an Option not a Switch
+
+        [the -x option and environment varable SNOW_USE_PROXY are now DEPRECATED.
+         snow auto-detects proxy availability and is usable in SECLAB/OPENLAB/CLS
+         with no additional configuration]
+
+ACTIONS - CDMB (* to be implemented)
+    help [action]                           - Print help options, if action is supplied, print help on specific action
+    info                                    - Display the current system information of Service Now instance
+    info [table]                            - Display the available fields in the SNOW table
+    find [query]                            - Find items
+    query [item]                            - Display information of a single item.
+    echo [data]                             - Echo data back from the API.  Used for debugging commands.
+    add                                     - [WIP] Add item to CMDB
+    edit                                    - [WIP] Edit item in CMDB
+    delete [ci]                             - delete CI/Asset (admin only)
+    *retire                                 - Retire item in CMDB
+    assign [ci]                             - assign a group/tag or note to a ci
+    remove [ci]                             - remove a group/tag from a ci
+    *relate [ci1] [ci2] [type]              - Create a relationship between 2 Configuration Items
+    *unrelate [ci1] [ci2] [type]            - Delete a relationship bewteen 2 Configuration Items
+    *connect [ci1:if1] [ci2:if2] -t type    - add connections
+    *disconnect [ci1:if1] [ci2:if2] -t type - remove connections
+
+ACTIONS - Table REST (actions are case insensitive except for DELETE)
+    GET [table]                             - get table records
+    POST [table]                            - insert new table record
+    PUT [table] [sys_id]                    - update table record
+    PATCH [table] [sys_id]                  - update table record
+    DELETE [table]                          - delete table record
+    ATTACH [table]                          - Upload File Attachment to Service Now
+
+SWITCHES - General
+    -                                       - take values from <STDIN>, whitespace or newline delimited.
+    -input-file [file]                      - read arguments/input from file. Unlike '-', this only delimits on newline.
+    -times                                  - reports Service Now response time on STDERR
+    -v, -verbose                            - print verbose output on STDERR (also implies -times)
+
+FORMATTERS
+    -simple                                 - Simple, human readable output
+    -jq <filter spec>                       - use 'jq' program to format json output per filter spec (-jq . to pretty print json)
+    -json                                   - force json output where the default is 'simple'
+
+OPTIONS - Developer
+    These options apply for all commands.  They override the default values.
+    They are useful for development and are not used for normal user operations.
+
+    -H, --snhost=[SN host]                  - Override default Service Now Host
+    -U, --snuser=[username]                 - Use specified username to log into Service Now
+    -P, --snpass=[password]                 - Use specified password to log into Service Now
+    -K, --apikey, --api-key=[key]           - Override user's default api-key
+    -T, --sntimeout=[timeout]               - Override default timeout
+    -snproxy=[host:port]                    - Override automatic proxy detection
+
+------------------------------------------------------------------------------------------------------------------

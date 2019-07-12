@@ -71,6 +71,10 @@ terminal server username:sysadmin password: netapp
 IMM: username: USERID password: PASSW0RD
 Pdu(power supply) ping it to get ip address, put address in browser, username:admn password:admn - AA is the left bank BB is the right bank
 ------------------------------------------------------------------------------------------
+Replacing a terminal service (VED): https://wikid.netapp.com/w/Replaceing_termserver
+Connection_Swap.pl
+
+------------------------------------------------------------------------------------------
 
 common consumables:
 ------------------------------------------------------------------------------------------

@@ -73,7 +73,7 @@ Pdu(power supply) ping it to get ip address, put address in browser, username:ad
 ------------------------------------------------------------------------------------------
 Replacing a terminal service (VED): https://wikid.netapp.com/w/Replaceing_termserver
 Connection_Swap.pl
-
+elms disconnect hostname all - to delete all connections from old term server
 ------------------------------------------------------------------------------------------
 
 common consumables:
@@ -950,6 +950,9 @@ ACTIONS (Currently implemented.)
     rtools [node]                             - Return json formatted data structure with rtools information about a node
 
 ---------------------------------------------------------------------------------
+elms ls -> snow query
+snow command pages wiki: https://confluence.ngage.netapp.com/display/ECO/SNOW+CLI
+
 18:15 kito@cycrh6rtp20 ~]: snow help
 NAME
     snow - CLI tool to access the Service Now CMDB

@@ -493,6 +493,34 @@ Complete ELMs updates
 Baffle any openings in the rack
  
 --------------------------------
+KVM GDL2
+
+GDL2 KVM Steps:
+
+1)Connect KVM to requested host.
+
+2)Connect "Serial" port of the KVM to the Term Server located in racks 14 or 15 in the row you'll installing the KVM
+
+3)Find the zone location your in zone 1 a-n, zone 2 p-ff and zone 3 ff-to end of lab
+
+4)Then find the zone IP address located on the KVM and paste in Brower in the VED
+
+5)Credentials for KVM are Login:kvm_user  Password:24hours
+
+6)Click "Click to open KVM Console" located on KVM page
+
+7)Go to "Start" in VED and open Configure Java
+
+8)On the "Java Control Panel" select "Security"
+
+9)Then click "Edit Site List" button
+
+10)Copy IP address link from browser and add to Exception Site List and follow prompt in "Java Control Panel"
+
+11)Update ticket and give customer IP Address, Login and Password
+
+
+--------------------------------
 Mulifactor:
 
 https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576

@@ -3,3 +3,62 @@ Eth124/1/15   AS41G59            connected 1331      full    1000    --
 INC11435280
 
 INC11435772 failed disk need to rma
+
+RTP-CS02-510Q45
+
+------------------------
+
+INC11386144 -State: cluster is setup to my knowledge. System is currently waiting till hand off. Chris Mori will be back 7/15/19.
+
+cluster username: admin password:netapp1! 
+Ip address assignments:
+
+rtpnpi-kat-12a.gdl.englab.netapp.com 10.233.204.182
+rtpnpi-kat-12a-bmc.gdl.englab.netapp.com 10.233.204.183
+rtpnpi-kat-12a-12b-cm.gdl.englab.netapp.com 10.233.205.118 
+rtpnpi-kat-12b-bmc.gdl.englab.netapp.com 10.233.205.119 
+rtpnpi-kat-12b.gdl.englab.netapp.com 10.233.205.134
+
+VLAN ID: 1635
+Description: HA-QA-mgmt:cmori
+IPv4 Subnet: 10.233.204.0/23
+Subnet Mask: 255.255.254.0
+Gateway: 10.233.204.1
+IPv6 Subnet: N/A
+IPv6 Mask: N/A
+Located on: GDL-DS03/4 - GDL1 Quad 2
+
+set controller to the above IP address: (can also use "fgen" script to create output
+*syntax: ifconfig e0M -addr=10.226.181.59 -mask=255.255.255.0 -gw=10.226.181.1 -dns=10.224.223.130
+|>Use this DNS
+
+hl rtpnpi-kat-12a 
+rtpnpi-kat-12a.gdl.englab.netapp.com has address 10.233.204.182 
+rtpnpi-kat-12a-12b-cm.gdl.englab.netapp.com has address 10.233.203.149 
+rtpnpi-kat-12a-bmc.gdl.englab.netapp.com has address 10.233.204.183 
+rtpnpi-kat-12a-c1.gdl.englab.netapp.com has address 10.233.207.64 
+rtpnpi-kat-12a-c2.gdl.englab.netapp.com has address 10.233.207.65 
+rtpnpi-kat-12a-d1.gdl.englab.netapp.com has address 10.233.203.150 
+rtpnpi-kat-12a-d2.gdl.englab.netapp.com has address 10.233.203.151 
+rtpnpi-kat-12a-d3.gdl.englab.netapp.com has address 10.233.203.152 
+rtpnpi-kat-12a-d4.gdl.englab.netapp.com has address 10.233.203.153 
+rtpnpi-kat-12a-d5.gdl.englab.netapp.com has address 10.233.203.154 
+rtpnpi-kat-12a-d6.gdl.englab.netapp.com has address 10.233.203.155 
+[19:56 kito@cycrh6rtp20 ~]: hl rtpnpi-kat-12b 
+rtpnpi-kat-12b.gdl.englab.netapp.com has address 10.233.205.134 
+rtpnpi-kat-12b-bmc.gdl.englab.netapp.com has address 10.233.205.119 
+rtpnpi-kat-12b-c1.gdl.englab.netapp.com has address 10.233.207.66 
+rtpnpi-kat-12b-c2.gdl.englab.netapp.com has address 10.233.207.67 
+rtpnpi-kat-12b-d1.gdl.englab.netapp.com has address 10.233.203.156 
+rtpnpi-kat-12b-d2.gdl.englab.netapp.com has address 10.233.203.157 
+rtpnpi-kat-12b-d3.gdl.englab.netapp.com has address 10.233.203.158 
+rtpnpi-kat-12b-d4.gdl.englab.netapp.com has address 10.233.203.159 
+rtpnpi-kat-12b-d5.gdl.englab.netapp.com has address 10.233.203.160 
+rtpnpi-kat-12b-d6.gdl.englab.netapp.com has address 10.233.203.161 
+[19:56 kito@cycrh6rtp20 ~]:
+
+--------------------------------------------------------------------------
+Port    MTU     IP              Netmask
+e3a     9000    169.254.193.79  255.255.0.0
+e3b     9000    169.254.160.113 255.255.0.0
+

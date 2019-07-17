@@ -25,7 +25,7 @@ import ipaddress
 def main():
 	print("Welcome to IP address availability")
 	
-	subnet = input("Please enter a netword (in the form of XXX.XXX.XXX.XXX/YY): ")
+	subnet = input("Please enter a network (in the form of XXX.XXX.XXX.XXX/YY): ")
 	network = ipaddress.ip_network(subnet)
 	#192.168.256.0/24
 	for i in network.hosts():

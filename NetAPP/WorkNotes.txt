@@ -75,6 +75,18 @@ Replacing a terminal service (VED): https://wikid.netapp.com/w/Replaceing_termse
 Connection_Swap.pl
 elms disconnect hostname all - to delete all connections from old term server
 ------------------------------------------------------------------------------------------
+Work languages and automation:
+Hey Kito,
+For what you are currently doing I would focus on using ansible/bash/python to automate common/repeated manual tasks 
+that you or the team is doing. You can also look into improving/supporting the pxe and wds servers. It would be nice to be 
+able to automate the patch process for the images on those servers using ansible and packer.
+Otherwise keep learning what you can about the lab environment and think about how to improve 
+overall administration of all the stuff that lives there 😊 
+
+Cheers!
+-Joel
+------------------------------------------------------------------------------------------
+
 
 common consumables:
 ------------------------------------------------------------------------------------------
@@ -528,7 +540,7 @@ https://netapp.service-now.com/kb_view.do?sysparm_article=KB0005576
 Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-python-windows/
 
 Tickets that I worked:
-*INC11386144
+****INC11386144
 *INC11412844
 *INC11407075
 *INC11428994 KVM

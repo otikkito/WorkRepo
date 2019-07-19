@@ -9,7 +9,7 @@
 #ex.:elms delete dns -h rtpnpi-kat-12a-12b-cm.gdl.englab.netapp.com --delrobin -f -v ; sleep 3
 #This challenge will be due Friday, 7/26 giving around two weeks to complete it.
 
-__authour__ = "Kito Joseph"
+__author__ = "Kito Joseph"
 __copyright__ = "Copyright 2019"
 __credits__ = "Kito Joseph"
 __license__ = "GPL"
@@ -21,13 +21,25 @@ import sys
 import getopt
 
 def usage():
-	print("The correct usage is hostlog -f <hostlist file name>")
+	print("The correct usage is hostlog -f <complete path of hostlist file name>")
 
 def main():
 	print("Welcome to the dns delete script.")
-	if(len(sys.argv) < 2):
+	
+	if((len(sys.argv) < 2) or (len(sys.argv) > 3)):
 		usage()
-	if(len(sys.argv) > 3):
-		usage()
+	
+	try:
+		opts, args = getopt.getopt(sys.argv[1:], '-f')
+		print(opts)
+		print(str(args))
+		f = open(args[0],"r")
+		for line in f:
+			print(line)
+	except getopt.GetoptError:
+		print("An getopt error has occurred")
+		sys.exit(2)
+	print("The program has ended now.")
+	
 if __name__ == "__main__":
 	main()

@@ -86,7 +86,25 @@ overall administration of all the stuff that lives there 😊
 Cheers!
 -Joel
 ------------------------------------------------------------------------------------------
+Anything: 
+www.google.com
 
+Netapp Gear:
+https://epic.netapp.com/ccg/ccgreport.aspx
+
+NetApp Support Site:
+https://mysupport.netapp.com/global/dashboard
+
+
+VED: 
+https://wikid.netapp.com/w/Main_Page
+https://confluence.eng.netapp.com
+
+
+Events log from Katana BMC: admin login
+
+BMC Katana-fc-mcc2-b1> system log sel
+------------------------------------------------------------------------------------------
 
 common consumables:
 ------------------------------------------------------------------------------------------

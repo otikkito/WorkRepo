@@ -8,6 +8,15 @@
 #elms delete dns -h <FQDN> --delrobin -f -v ; sleep 3
 #ex.:elms delete dns -h rtpnpi-kat-12a-12b-cm.gdl.englab.netapp.com --delrobin -f -v ; sleep 3
 #This challenge will be due Friday, 7/26 giving around two weeks to complete it.
+#time: https://thispointer.com/python-how-to-get-current-date-and-time-or-timestamp/
+#time with correct time zone: https://www.w3resource.com/python-exercises/python-basic-exercise-3.php
+#cygwin time zone: https://stackoverflow.com/questions/40350812/cygwin-shows-utc-time-instead-of-local-time
+#kito@KITO-PC ~/sandbox/WorkRepo/NetAPP/CodeChallenge/hostlog-7-16-19
+#$ echo $TZ
+#America/New_York
+#flush buffer: https://stackoverflow.com/questions/30793296/python-sleep-inhibit-print-with-comma
+
+#TODO fix the timezone issue or wrong time in cygwin
 
 __author__ = "Kito Joseph"
 __copyright__ = "Copyright 2019"
@@ -19,6 +28,9 @@ __email__ = "kito.joseph@netapp.com"
 
 import sys
 import getopt
+import datetime
+import time
+
 
 def usage():
 	print("The correct usage is hostlog -f <complete path of hostlist file name>")
@@ -31,11 +43,18 @@ def main():
 	
 	try:
 		opts, args = getopt.getopt(sys.argv[1:], '-f')
-		print(opts)
-		print(str(args))
-		f = open(args[0],"r")
-		for line in f:
-			print(line)
+		f1 = open(args[0],"r")
+		f2 = open("myLogFile.txt","w")
+		for line in f1:
+			bareLine = line.rstrip('\n')
+			now = datetime.datetime.now()
+			print("%s Host %s Deleted" %(now.strftime("%Y-%m-%d %H:%M:%S"),bareLine))
+			f2.write("%s Host %s Deleted\n" %(now.strftime("%Y-%m-%d %H:%M:%S"),bareLine))
+			sys.stdout.flush()
+			time.sleep(6)
+		f1.close();
+		f2.close();
+		
 	except getopt.GetoptError:
 		print("An getopt error has occurred")
 		sys.exit(2)

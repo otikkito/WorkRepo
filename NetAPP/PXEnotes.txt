@@ -1,0 +1,2 @@
+Link for setup of different distros of install of PXE server: https://www.tecmint.com/install-pxe-network-boot-server-in-centos-7/
+Configure pxe boot server: https://www.golinuxcloud.com/configure-pxe-boot-server-centos-redhat-7-linux/

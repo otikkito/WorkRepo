@@ -262,10 +262,54 @@ pierece law 919-584-5556
 allison 9192860411 ext177566
 NCDA: 
 
+------------------------------------------------------------------------------------------
+Parts:
+
 Model#UTP28SP20
 Desc:Cat 6, 28 AWG UTP patch cord, 20 ft
 Qty#2
 Loc:103B54
+
+Model# C14xC13x4
+Desc: Power Cord C14 to C13 15A/250V 4ft
+Qty: 10
+Loc: 122B 
+
+Model#C14x(2)C13x2
+Desc: Power Cord C14 to (2x)C13 20A/250V 2ft
+Qty#10
+Loc:122A45
+
+Model# 4962
+Desc:C14xC13x1.5
+Qty# 10
+Loc:276A14
+
+Model: 9183
+Desc:c20Xc13X6' foot
+Qty#5
+Loc: 9183
+
+Model 7365
+Desc: c14xC13x1
+Qty: 15, but only saw one in this location and will take what you have up to 15.
+LOC: 275B
+
+Model: 7420
+Desc: C14xC13x6
+qty: 15
+Loc:122A44
+
+Model: 9183
+Desc: c20xc13x16
+Qty#1
+Loc:276A31
+
+Model#C14xC13x3
+Desc Power Cord C14 to C13 15A/250V 3ft
+Qty 10
+Loc 276A11
+------------------------------------------------------------------------------------------
 
 
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions

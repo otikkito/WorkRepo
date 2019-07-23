@@ -30,6 +30,7 @@ import sys
 import getopt
 import datetime
 import time
+import os
 
 
 def usage():
@@ -50,6 +51,8 @@ def main():
 			now = datetime.datetime.now()
 			print("%s Host %s Deleted" %(now.strftime("%Y-%m-%d %H:%M:%S"),bareLine))
 			f2.write("%s Host %s Deleted\n" %(now.strftime("%Y-%m-%d %H:%M:%S"),bareLine))
+			#elms dns deletion
+			os.system("elms delete dns -h " + bareLine + " --delrobin -f -v ; sleep 3")
 			sys.stdout.flush()
 			time.sleep(6)
 		f1.close();

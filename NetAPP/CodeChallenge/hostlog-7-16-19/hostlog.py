@@ -16,7 +16,7 @@
 #America/New_York
 #flush buffer: https://stackoverflow.com/questions/30793296/python-sleep-inhibit-print-with-comma
 
-#TODO fix the timezone issue or wrong time in cygwin
+#TODO fix the timezone issue or wrong time in cygwin , it is 5 hours ahead and can't find out how to fix it.
 
 __author__ = "Kito Joseph"
 __copyright__ = "Copyright 2019"

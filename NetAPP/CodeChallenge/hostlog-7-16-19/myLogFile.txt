@@ -1,0 +1,12 @@
+2019-07-23 21:17:27 Host hostnetapp1 Deleted
+2019-07-23 21:17:33 Host hostnetapp2 Deleted
+2019-07-23 21:17:39 Host hostnetapp3 Deleted
+2019-07-23 21:17:45 Host hostnetapp4 Deleted
+2019-07-23 21:17:51 Host hostnetapp5 Deleted
+2019-07-23 21:17:58 Host hostnetapp6 Deleted
+2019-07-23 21:18:04 Host hostnetapp7 Deleted
+2019-07-23 21:18:10 Host hostnetapp8 Deleted
+2019-07-23 21:18:16 Host hostnetapp9 Deleted
+2019-07-23 21:18:22 Host hostnetapp10 Deleted
+2019-07-23 21:18:28 Host hostnetapp11 Deleted
+2019-07-23 21:18:35 Host hostnetapp12 Deleted

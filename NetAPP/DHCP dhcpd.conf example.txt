@@ -1,0 +1,23 @@
+*************HOST ADDITION***************
+host weevil-dl380-g10-01.gdl.englab.netapp.com { hardware ethernet E4:43:4B:2D:44:42; fixed-address 10.226.182.76; option host-name "weevil-dl380-g10-01.gdl.englab.netapp.com"; }
+host weevil-dl380-g10-02.gdl.englab.netapp.com { hardware ethernet E4:43:4B:29:2E:A6; fixed-address 10.226.182.78; option host-name "weevil-dl380-g10-02.gdl.englab.netapp.com"; }
+host cricket-r740xd-01.gdl.englab.netapp.com { hardware ethernet 54:80:28:50:72:24; fixed-address 10.226.182.88; option host-name "cricket-r740xd-01.gdl.englab.netapp.com"; }
+host cricket-r740xd-02.gdl.englab.netapp.com { hardware ethernet 54:80:28:50:74:E2; fixed-address 10.226.182.92; option host-name "cricket-r740xd-02.gdl.englab.netapp.com"; }
+
+************VLAN Addition****************
+# VLAN 1549
+# added by Mark Nyoike 12/12/2018
+subnet 10.231.42.0 netmask 255.255.254.0 {
+option routers 10.231.42.1;
+next-server 10.60.132.162;
+filename "linux/pxelinux.0";
+option domain-name "gdl.englab.netapp.com";
+option domain-name-servers 10.224.223.130, 10.224.223.131;
+option subnet-mask 255.255.254.0;
+option nis-domain "netapp.com";
+option nis-servers 10.227.254.51, 10.227.254.52;
+}
+
+
+host fo3650x04.gdl.englab.netapp.com { hardware ethernet 5C:F3:FC:4C:16:10; fixed-address 10.226.182.243; option host-name "fo3650x04.gdl.englab.netapp.com"; }
+host voliere4.gdl.englab.netapp.com { hardware ethernet E4:1F:13:B8:CD:80; fixed-address 10.226.182.60; option host-name "voliere4.gdl.englab.netapp.com"; }

@@ -593,7 +593,14 @@ GDL2 KVM Steps:
 
 11)Update ticket and give customer IP Address, Login and Password
 
-
+--------------------------------
+KVM openlab
+1) Install the kvm as normal
+2) pick a vlan that has "10.193" usually on vlan 507
+3)telnet into the terminal server and set as dhcp or can be done as static. 
+4) reset the device
+...
+5)provide the ip address, username, and password
 --------------------------------
 Mulifactor:
 

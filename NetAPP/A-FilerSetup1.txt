@@ -1,0 +1,187 @@
+-STEP 1 
+
+Set BootArgs for what your doing: 
+
+C-mode
+set-defaults
+setenv ONTAP_NG true
+setenv ntap.rlm.gdb 1
+setenv bootarg.rlm.gdb 1
+setenv ntap.init.usebootp false
+setenv bootarg.init.usebootp false
+setenv ntap.mgwd.autoconf.disable true
+setenv bootarg.mgwd.autoconf.disable true
+setenv ntap.bsdportname e0M
+setenv bootarg.bsdportname e0M
+setenv ntap.init.boot_clustered true
+setenv bootarg.init.boot_clustered true
+
+
+7-Mode
+
+set-defaults
+setenv ONTAP_NG true
+setenv ntap.rlm.gdb 1
+setenv bootarg.rlm.gdb 1
+setenv ntap.init.usebootp false
+setenv bootarg.init.usebootp false
+setenv ntap.mgwd.autoconf.disable true
+setenv bootarg.mgwd.autoconf.disable true
+setenv ntap.bsdportname e0M
+setenv bootarg.bsdportname e0M
+setenv ntap.init.boot_clustered false
+setenv bootarg.init.boot_clustered false
+
+MCC
+set-defaults
+setenv ONTAP_NG true
+setenv ntap.rlm.gdb 1
+setenv bootarg.rlm.gdb 1
+setenv ntap.init.usebootp false
+setenv bootarg.init.usebootp false
+setenv ntap.mgwd.autoconf.disable true
+setenv bootarg.mgwd.autoconf.disable true
+setenv ntap.bsdportname e0M
+setenv bootarg.bsdportname e0M
+setenv ntap.init.boot_clustered true
+setenv bootarg.init.boot_clustered true
+setenv bootarg.mcc.is_enabled true
+setenv bootarg.crs.enabled true
+setenv partner-sysid 536945600
+bye
+
+
+2-NODE MCC
+setenv bootarg.mcc.is_twoNode true
+unsetenv partner-sysid
+
+AFF SETUP
+set-defaults
+setenv bootarg.init.flash_optimized true
+setenv allow-flash-optimized? true
+saveenv
+
+
+
+-Step 2 - ifconfig e0M port so you can have network connection: 
+
+ifconfig e0M -addr=10.235.77.109 -mask=255.255.255.0 -gw=10.235.77.1 -dns=10.224.223.130 -domain=gdl.englab.netapp.com
+
+ifconfig e0M -addr=10.232.27.54 -mask=255.255.255.0 -gw=10.232.27.1 -dns=10.224.223.130 -domain=gdl.englab.netapp.com
+                    
+
+         
+-Step 3 - netboot the kernel onto the filer:
+
+64 bit
+
+Example of a PROMO build:
+netboot http://10.60.132.117/DOT/8.3RC2/promo/8.3RC2/x86_64/netboot/kernel
+
+Example of a Nightly build: 
+netboot http://10.60.132.117/DOT/nightly/RfullsteamN_150305_0339/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+Example of the Latest devN build: 
+netboot http://10.60.132.117/DOT/devN/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+Example of a specific devN build: 
+http://10.60.132.117/DOT/devN_140906_0600/final/bedrock/export/x86_64/netboot/netboot/kernel
+
+Example of a debug build(See the x86_64.debug)
+netboot http://10.60.132.117/DOT/R8.4.1xN/final/bedrock/export/x86_64.debug/netboot/netboot/kernel
+
+
+------------------------------------------------------------------------------------------
+
+Other Paths that you can netbook from if IP 10.60.132.117 does not ping: 
+http://10.57.61.40/engineering/x/eng/rlse/DOT/
+http://10.60.132.98/x/eng/rlse/DOT/
+
+
+
+
+-Step 4 - boot menu option 7 then install the image.tgz. 
+
+
+Example of a PROMO build image.tgz
+http://10.60.132.117/DOT/8.3RC2/promo/8.3RC2/x86_64/image.tgz
+
+Example of a Nightly build: 
+http://10.60.132.117/DOT/nightly/RfullsteamN_150305_0339/final/bedrock/export/x86_64/tarball/image.tgz
+
+Example of the Latest devN build: 
+http://10.60.132.117/DOT/devN/final/bedrock/export/x86_64/tarball/image.tgz
+
+Example of a specific devN build(See the date on the devN)
+http://10.60.132.117/DOT/devN_140906_0600/final/bedrock/export/x86_64/tarball/image.tgz
+
+Example of a debug build(See the x86_64.debug)
+http://10.60.132.117/DOT/R8.4.1xN/final/bedrock/export/x86_64.debug/tarball/image.tgz
+
+
+-Step 5
+
+Enter Boot menu and type 4a to begin disk init. Wait for Disk init to finish
+
+
+-Step 6 - Set the hostname for the controllers: 
+
+Hit CTRL+C to get out of cluster wizard
+Login with “admin”
+Then run the following on each controller in the cluster:
+::> system node rename -newname hostname
+
+Then go back into the cluster setup
+::> cluster setup
+
+-Step 7 - follow the cluster wizard
+
+If asked for a Cluster license then use the following: 
+ETYYFLXUQUMADFAAAAAAAAAAAAAA
+
+
+-Step 8 - Once finished with cluster setup then add the license, add date, enable failover, enable auto support, and enable cdpd on all nodes. 
+
+license add EBFARDBBVAAAAAAAAAAAAAAAAAAA
+license add QVCPRDBBVAAAAAAAAAAAAAAAAAAA
+license add YDVBQWDUSAFDAAAAAAAAAAAAAAAA
+license add SGHLQDBBVAAAAAAAAAAAAAAAAAAA 
+license add GMJWPDBBVAAAAAAAAAAAAAAAAAAA
+
+system node date modify -timezone US/Eastern
+
+date 201505200429.00.  (date is as follows  “year month day hour min . seconds” time is in military format)
+
+failover modify -enabled true *
+autosupport modify -support enable *
+run -node * -command options cdpd.enable on
+
+
+-Step 9 - Update ticket:
+
+Make sure to include cluster login, all reserved IP addresses, and vlan info in the ticket. 
+
+Run the following commands after setting up the cluster to provide a good output for ticket update:
+
+rows 0
+set advanced
+y
+cluster show
+net options switchless-cluster show
+version -b
+system image show
+storage failover show
+system service-processor show
+net int show
+net po show
+net device-discovery show
+
+
+
+
+
+
+
+
+
+

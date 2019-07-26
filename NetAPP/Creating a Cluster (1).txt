@@ -1,0 +1,251 @@
+************************
+*  Creating a cluster  *
+************************
+
+***Prerequesites*****
+-Both nodes must be running the same build of ONTAP.
+  -If not: Use Netboot to get both filers on the same build
+-When JOINING a cluster, the filer that is already in the cluster must be up in cluster mode
+
+**********
+* NODE A *
+**********
+Welcome to the cluster setup wizard.
+
+You can enter the following commands at any time:
+  "help" or "?" - if you want to have a question clarified,
+  "back" - if you want to change previously answered questions, and
+  "exit" or "quit" - if you want to quit the cluster setup wizard.
+     Any changes you made before quitting will be saved.
+
+You can return to cluster setup at any time by typing "cluster setup".
+To accept a default or omit a question, do not enter a value.
+
+This system will send event messages and periodic reports to NetApp Technical
+Support. To disable this feature, enter
+autosupport modify -support disable
+within 24 hours.
+
+Enabling AutoSupport can significantly speed problem determination and
+resolution should a problem occur on your system.
+For further information on AutoSupport, see:
+http://support.netapp.com/autosupport/
+
+Type yes to confirm and continue {yes}: yes
+
+Enter the node management interface port [e0M]:
+Enter the node management interface IP address: 10.228.186.142
+Enter the node management interface netmask: 255.255.254.0
+Enter the node management interface default gateway: 10.228.186.1
+A node management interface on port e0M with IP address 10.228.186.142 has been created.
+
+Use your web browser to complete cluster setup by accessing
+https://10.228.186.142
+
+Otherwise, press Enter to complete cluster setup using the command line
+interface:
+
+
+Do you want to create a new cluster or join an existing cluster? {create, join}:
+create
+
+
+Do you intend for this node to be used as a single node cluster? {yes, no} [no]:
+
+
+Existing cluster interface configuration found:
+
+Port    MTU     IP              Netmask
+e0a     9000    169.254.224.112 255.255.0.0
+e0b     9000    169.254.185.188 255.255.0.0
+e0c     9000    169.254.55.97   255.255.0.0
+e0d     9000    169.254.184.239 255.255.0.0
+
+Do you want to use this configuration? {yes, no} [yes]:
+
+Enter the cluster administrator's (username "admin") password:
+
+Retype the password:
+
+
+Step 1 of 5: Create a Cluster
+You can type "back", "exit", or "help" at any question.
+
+Enter the cluster name: fas8040-shu07-08
+
+Creating cluster fas8040-shu07-08
+
+Starting cluster support services ...
+
+Cluster fas8040-shu07-08 has been created.
+
+
+Step 2 of 5: Add Feature License Keys
+You can type "back", "exit", or "help" at any question.
+
+Enter an additional license key []:
+
+
+
+Step 3 of 5: Set Up a Vserver for Cluster Administration
+You can type "back", "exit", or "help" at any question.
+
+
+Enter the cluster management interface port [e0i]:
+Enter the cluster management interface IP address: 10.228.186.30
+Enter the cluster management interface netmask: 255.255.254.0
+Enter the cluster management interface default gateway [10.228.186.1]:
+
+
+A cluster management interface on port e0i with IP address 10.228.186.30 has been created.  You can use this address to connect to and manage the cluster.
+
+Enter the DNS domain names: gdl.englab.netapp.com
+Enter the name server IP addresses: 10.224.223.130
+DNS lookup for the admin Vserver will use the gdl.englab.netapp.com domain.
+
+Step 4 of 5: Configure Storage Failover (SFO)
+You can type "back", "exit", or "help" at any question.
+
+
+SFO will be enabled when the partner joins the cluster.
+
+
+Step 5 of 5: Set Up the Node
+You can type "back", "exit", or "help" at any question.
+
+Where is the controller located []: RTP
+
+
+Cluster "fas8040-shu07-08" has been created.
+
+To complete cluster setup, you must join each additional node to the cluster
+by running "system node show-discovered" and "cluster add-node" from a node in the cluster.
+
+To complete system configuration, you can use either OnCommand System Manager
+or the Data ONTAP command-line interface.
+
+To access OnCommand System Manager, point your web browser to the cluster
+management IP address (https://10.228.186.30).
+
+To access the command-line interface, connect to the cluster management
+IP address (for example, ssh admin@10.228.186.30).
+
+Thu Mar 28 19:41:26 UTC 2019
+login: admin
+Password:
+******************************************************
+* This is a serial console session. Output from this *
+* session is mirrored on the SP console session.     *
+******************************************************
+fas8040-shu07-08::>
+
+
+
+**********
+* NODE B *
+**********
+Welcome to the cluster setup wizard.
+
+You can enter the following commands at any time:
+  "help" or "?" - if you want to have a question clarified,
+  "back" - if you want to change previously answered questions, and
+  "exit" or "quit" - if you want to quit the cluster setup wizard.
+     Any changes you made before quitting will be saved.
+
+You can return to cluster setup at any time by typing "cluster setup".
+To accept a default or omit a question, do not enter a value.
+
+This system will send event messages and periodic reports to NetApp Technical
+Support. To disable this feature, enter
+autosupport modify -support disable
+within 24 hours.
+
+Enabling AutoSupport can significantly speed problem determination and
+resolution should a problem occur on your system.
+For further information on AutoSupport, see:
+http://support.netapp.com/autosupport/
+
+Type yes to confirm and continue {yes}: yes
+
+Enter the node management interface port [e0M]:
+Enter the node management interface IP address: 10.228.186.144
+Enter the node management interface netmask: 255.255.254.0
+Enter the node management interface default gateway: 10.228.186.1
+A node management interface on port e0M with IP address 10.228.186.144 has been created.
+
+Use your web browser to complete cluster setup by accessing
+https://10.228.186.144
+
+Otherwise, press Enter to complete cluster setup using the command line
+interface:
+
+This node's storage failover partner is already a member of a cluster.
+Storage failover partners must be members of the same cluster.
+The cluster setup wizard will default to the cluster join dialog.
+
+
+Do you want to create a new cluster or join an existing cluster? {join}:
+join
+
+
+Existing cluster interface configuration found:
+
+Port    MTU     IP              Netmask
+e0a     9000    169.254.40.141  255.255.0.0
+e0b     9000    169.254.1.216   255.255.0.0
+e0c     9000    169.254.130.101 255.255.0.0
+e0d     9000    169.254.8.143   255.255.0.0
+
+Do you want to use this configuration? {yes, no} [yes]:
+
+
+Step 1 of 3: Join an Existing Cluster
+You can type "back", "exit", or "help" at any question.
+
+
+Enter the IP address of an interface on the private cluster network from the
+cluster you want to join: 169.254.224.112
+
+Joining cluster at address 169.254.224.112
+
+System start up ......
+
+This node has joined the cluster fas8040-shu07-08.
+
+
+Step 2 of 3: Configure Storage Failover (SFO)
+You can type "back", "exit", or "help" at any question.
+
+
+SFO is enabled.
+
+
+Step 3 of 3: Set Up the Node
+You can type "back", "exit", or "help" at any question.
+
+
+This node has been joined to cluster "fas8040-shu07-08".
+
+To complete cluster setup, you must join each additional node to the cluster
+by running "system node show-discovered" and "cluster add-node" from a node in the cluster.
+
+To complete system configuration, you can use either OnCommand System Manager
+or the Data ONTAP command-line interface.
+
+To access OnCommand System Manager, point your web browser to the cluster
+management IP address (https://10.228.186.30).
+
+To access the command-line interface, connect to the cluster management
+IP address (for example, ssh admin@10.228.186.30).
+
+
+Notice: HA is configured in management.
+
+
+fas8040-shu07-08::> cluster show
+Node                  Health  Eligibility
+--------------------- ------- ------------
+fas8040-shu07-08-01   true    true
+fas8040-shu07-08-02   true    true
+2 entries were displayed.
+

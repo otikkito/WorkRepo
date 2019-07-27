@@ -105,6 +105,12 @@ Events log from Katana BMC: admin login
 
 BMC Katana-fc-mcc2-b1> system log sel
 ------------------------------------------------------------------------------------------
+training modules:
+https://www.fastlaneus.com/course/netapp-ontap9adm
+
+Lab on Demand - https://labondemand.netapp.com/lab/sl10527
+
+------------------------------------------------------------------------------------------
 
 common consumables:
 ------------------------------------------------------------------------------------------

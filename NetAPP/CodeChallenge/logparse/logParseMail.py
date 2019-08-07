@@ -7,6 +7,7 @@
 #deploy include the ‘mail’ and ‘sendmail’ commands that can be used to send an E-Mail (no attachments!). 
 #For some help with using mail or sendmail, this article can be very helpful: https://tecadmin.net/ways-to-send-email-from-linux-command-line/ 
 #mail example:  mail -s "This is the subject" somebody@example.com <<< 'This is the message'
+#convert end of line characters to unix use "dos2unix"
 
 __author__ = "Kito Joseph"
 __copyright__ = "Copyright 2019"
@@ -16,9 +17,12 @@ __version__ = "1.0.1"
 __maintainer__ = "Kito Joseph"
 __email__ = "kito.joseph@netapp.com"
 
+import os
+
 def emailAlert(message):
-	commandline = "mail -s \"Alert\" kito.joseph@netapp.com <<< " + message
+	commandline = "mail -s \"Alert\" kito.joseph@netapp.com <<< " + "'" + message + "'"
 	print(commandline)
+	os.system(commandline)
 	#function to email alert
 
 

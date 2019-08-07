@@ -9,6 +9,7 @@ Katana bringup and install (Ved):  https://wikid.netapp.com/w/Katana_RTP
 Katana notes -> https://wikid.netapp.com/w/Katana_Software_Releases/Katana_P2_Bringup#Tahiti
 Katana notes -> https://wikid.netapp.com/w/Katana_RTP
 Katana notes -> https://wikid.netapp.com/w/Katana_Firmware_Update_Tool
+Bandit: http://wikid.netapp.com/w/Bandit_RTP
 RMA (VED) -> https://wikid.netapp.com/w/Netapp_misc/RMA_Process
 sap crm: http://pcrmui.corp.netapp.com/sap(bD1lbiZjPTUwMCZkPW1pbg==)/bc/bsp/sap/crm_ui_start/default.htm
 Data center instructions (VED) -> https://wikid.netapp.com/w/Engineering_Support-RTP
@@ -276,6 +277,10 @@ Qty#
 Loc:
 
 Parts:
+
+model:FXE10-10M10y (10 meter fiber channel)
+model:FXE10-10M15y is om3 (15 meter fiber channel cable)
+ 
 
 Model#UTP28SP20
 Desc:Cat 6, 28 AWG UTP patch cord, 20 ft

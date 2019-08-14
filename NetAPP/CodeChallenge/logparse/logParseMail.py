@@ -34,8 +34,8 @@ def main():
 			bareLine = line.rstrip('\n')
 			print(bareLine)
 			emailAlert(bareLine)
+	fh.close()
 	
-
 if __name__ == "__main__":
 	main()
 

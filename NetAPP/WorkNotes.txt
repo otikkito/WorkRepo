@@ -1,6 +1,6 @@
 *My netapp-> support -> netapp customer support -> Doc and knowledgebase
 Cisco anyconnect # to call if can't access vpn: 408-822-6466
-
+Authenticator: https://docs.microsoft.com/en-us/azure/active-directory/user-help/multi-factor-authentication-end-user-troubleshoot
 
 Websites:
 ------------------------------------------------------------------------------------------
@@ -55,6 +55,10 @@ More Coding Challenges. I would suggest starting at 2015 but it doesn’t really
 https://adventofcode.com/
 
 
+Microsoft authenticator link: https://aka.ms/setupmfa
+------------------------------
+lab1 is in Bldg 1 eng 1 
+-----------------------------
 ------------------------------------------------------------------------------------------ 
  Username and passowrds:
 ------------------------------------------------------------------------------------------
@@ -112,7 +116,9 @@ https://www.fastlaneus.com/course/netapp-ontap9adm
 Lab on Demand - https://labondemand.netapp.com/lab/sl10527
 
 ------------------------------------------------------------------------------------------
+modes: *>   is in maintenance mode.     ::>    is cluster mode.       LOADER-A>     is at loader  ("halt" from maintenance mode to go to loader prompt)
 
+------------------------------------------------------------------------------------------
 common consumables:
 ------------------------------------------------------------------------------------------
 Ip address and subnett calculations via python use the following module: https://docs.python.org/3/library/ipaddress.html#module-ipaddress
@@ -327,7 +333,7 @@ Desc Power Cord C14 to C13 15A/250V 3ft
 Qty 10
 Loc 276A11
 ------------------------------------------------------------------------------------------
-
+cage key lock lab1: 4096
 
 Code challange submission email: As always, send your submissions to @ng-code-challenge-submissions
 

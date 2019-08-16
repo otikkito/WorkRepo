@@ -118,7 +118,12 @@ Lab on Demand - https://labondemand.netapp.com/lab/sl10527
 ------------------------------------------------------------------------------------------
 modes: *>   is in maintenance mode.     ::>    is cluster mode.       LOADER-A>     is at loader  ("halt" from maintenance mode to go to loader prompt)
 
+
 ------------------------------------------------------------------------------------------
+Serial and terminals: https://learn.sparkfun.com/tutorials/terminal-basics/all
+------------------------------------------------------------------------------------------
+How to access "Corps" website: https://netapp.service-now.com/kb_view.do?sysparm_article=KB0004124
+
 common consumables:
 ------------------------------------------------------------------------------------------
 Ip address and subnett calculations via python use the following module: https://docs.python.org/3/library/ipaddress.html#module-ipaddress

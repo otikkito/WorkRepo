@@ -127,6 +127,10 @@ How to access "Corps" website: https://netapp.service-now.com/kb_view.do?sysparm
 common consumables:
 ------------------------------------------------------------------------------------------
 Ip address and subnett calculations via python use the following module: https://docs.python.org/3/library/ipaddress.html#module-ipaddress
+
+---------------------
+disk wipe station: gdl2-ctl-dw-02
+---------------------
 ------------------------------------------------------------------------------------------
 To get version: run "version" from the cluster mode to see version of ontap being used.
 
@@ -634,6 +638,7 @@ Setting up python on Cygwin: https://www.davidbaumgold.com/tutorials/set-up-pyth
 
 Tickets that I worked:
 ****INC11386144 Notes on what questions to ask and passwords.
+*INC11447617 Network trunking, multple vlans per port 
 *INC11412844
 *INC11407075
 *INC11428994 KVM

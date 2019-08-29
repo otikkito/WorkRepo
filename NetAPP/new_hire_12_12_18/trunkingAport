@@ -1,0 +1,575 @@
+Vlan trunk ports:
+
+login as: kito
+Pre-authentication banner message from server:
+| ***********************************************************************
+| You are attempting to log into a NetApp owned and controlled system.
+| Unauthorized access and/or improper use of this system may result in
+| disciplinary action, termination of employment and possibly civil and
+| criminal liability.  By using this system you agree to any published
+| NetApp policy covering such use, including the
+|
+| NetApp Code of Conduct found at Integrity and Compliance Office Website;
+| http://legal.corp.netapp.com/ico/wp-content/uploads/2012/05/NetApp_COC_intern
+> al.pdf
+| NetApp Data Classification Policy found at Data Classification Policy;
+| http://it-web.corp.netapp.com/support_services/policies/security_and_you/prot
+> ecting_netapp_data.html.
+|
+| The system and the data, files and information contained herein are the
+| property of NetApp and may contain confidential and/or personal data.
+| Except where prohibited by law, NetApp may in its sole discretion use,
+| intercept, monitor, record, copy, audit, inspect, delete, or modify
+| such Information and further may disclose such Information to NetApp
+| personnel, law enforcement agencies, or any other third parties as
+| NetApp deems necessary to conduct its business and/or in accordance
+| with relevant laws.
+| ***********************************************************************
+End of banner message from server
+kito@cyclortp.rtp.openenglab.netapp.com's password:
+****************************************************************************
+
+             Welcome to cyclortp02.rtp.openenglab.netapp.com
+
+Linux cyclortp02.rtp.openenglab.netapp.com 2.6.32-696.23.1.el6.x86_64 x86_64
+
+ This machine is connected for doing BUILDS.
+ --- Please minimize interactive login activity on a build machine. ---
+
+ If there are any problems, please submit a request to:
+ https://netappeng.service-now.com
+
+ For information about system outages see:
+ http://engsupit.eng.netapp.com/engsys/apps/outage/index.php
+
+ For information about the function of a given machine see:
+ https://wikid.netapp.com/w/Engineering_Support/Build_Infrastructure/RTP
+
+****************************************************************************
+
+-bash-4.1$ telnet rtp-ts01-41qq24 2001
+Trying 10.193.14.32...
+Connected to rtp-ts01-41qq24.rtp.openeng.netapp.com (10.193.14.32).
+Escape character is '^]'.
+Connected to port 1.
+
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24# show fex
+  FEX         FEX           FEX                       FEX
+Number    Description      State            Model            Serial
+------------------------------------------------------------------------
+101  RTP-AS01-41QQ24                Online     N2K-C2248TP-1GE   SSI1535042Q
+102  RTP-AS01-41QQ23                Online     N2K-C2248TP-1GE   SSI15370LC7
+103  RTP-AS01-41QQ28                Online     N2K-C2248TP-1GE   SSI15330QWV
+104  RTP-AS02-41QQ24                Online     N2K-C2248TP-1GE   SSI14260DTK
+RTP-LF01-41QQ24# 2019 Aug 28 21:16:42 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 7 times
+
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24# show fex 101
+FEX: 101 Description: RTP-AS01-41QQ24   state: Online
+  FEX version: 9.2(3) [Switch version: 9.2(3)]
+  Extender Model: N2K-C2248TP-1GE,  Extender Serial: SSI1535042Q
+  Part No: 73-13232-01
+ pinning-mode: static    Max-links: 1
+  Fabric port for control traffic: Eth1/1
+  FCoE Admin: false
+  FCoE Oper: true
+  FCoE FEX AA Configured: false
+  Fabric interface state:
+    Po101 - Interface Up. State: Active
+    Eth1/1 - Interface Up. State: Active
+RTP-LF01-41QQ24# show fex
+  FEX         FEX           FEX                       FEX
+Number    Description      State            Model            Serial
+------------------------------------------------------------------------
+101  RTP-AS01-41QQ24                Online     N2K-C2248TP-1GE   SSI1535042Q
+102  RTP-AS01-41QQ23                Online     N2K-C2248TP-1GE   SSI15370LC7
+103  RTP-AS01-41QQ28                Online     N2K-C2248TP-1GE   SSI15330QWV
+104  RTP-AS02-41QQ24                Online     N2K-C2248TP-1GE   SSI14260DTK
+RTP-LF01-41QQ24# 2019 Aug 28 21:17:52 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 7 times
+
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24# show interface status fex  103
+
+--------------------------------------------------------------------------------
+Port          Name               Status    Vlan      Duplex  Speed   Type
+--------------------------------------------------------------------------------
+Eth103/1/1    RTP-AS01-41QQ28    connected 554       full    100     10/100/1000
+BaseT
+Eth103/1/2    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/3    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/4    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/5    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/6    RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/7    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/8    RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/9    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/10   RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/11   RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/12   RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/13   RTP-AS01-41QQ28    connected 554       full    1000    10/100/1000
+BaseT
+Eth103/1/14   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/15   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/16   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/17   RTP-AS01-41QQ28    connected 500       full    100     10/100/1000
+BaseT
+Eth103/1/18   RTP-AS01-41QQ28    connected 554       full    1000    10/100/1000
+BaseT
+Eth103/1/19   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/20   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/21   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+RTP-LF01-41QQ24# show running-config in
+include-switch-profile   interface
+RTP-LF01-41QQ24# show running-config interface 2019 Aug 28 21:19:02 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 7 times
+^C
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24# show interface status fex  1^C
+RTP-LF01-41QQ24# show running-config interface Eth103/1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!No configuration change since last restart
+!Time: Wed Aug 28 21:19:20 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  switchport access vlan 500
+  spanning-tree port type edge
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  switchport access vlan 500
+  spanning-tree port type edge
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  switchport access vlan 500
+  spanning-tree port type edge
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  switchport access vlan 554
+  spanning-tree port type edge
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  switchport access vlan 500
+  spanning-tree port type edge
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  switchport access vlan 500
+  spanning-tree port type edge
+
+RTP-LF01-41QQ24# show spanning-tree root
+
+                                        Root  Hello Max Fwd
+Vlan                   Root ID          Cost  Time  Age Dly  Root Port
+---------------- -------------------- ------- ----- --- ---  ----------------
+VLAN0001         32769 cc46.d663.b0a9       0    2   20  15  This bridge is root
+VLAN0500         33268 0062.ecf3.16bf       2    2   20  15    port-channel26
+VLAN0513         25089 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0515         25091 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0554         25130 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0608          4704 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0609          4705 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0610          4706 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0611          4707 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0612          4708 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0613          4709 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0614          4710 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0624          4720 88f0.3187.87b1       1    2   20  15    port-channel26
+VLAN0689         25265 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0690         25266 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0691         25267 88f0.3187.0017       2    2   20  15    port-channel26
+VLAN0692         25268 88f0.3187.0017       2    2   20  15    port-channel26
+RTP-LF01-41QQ24# conf t
+Enter configuration commands, one per line. End with CNTL/Z.
+RTP-LF01-41QQ24(config)# interface 2019 Aug 28 21:20:12 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 7 times
+^C
+RTP-LF01-41QQ24(config)# interface Eth103/1/15-20
+RTP-LF01-41QQ24(config-if-range)# no switchport access vlan 500
+RTP-LF01-41QQ24(config-if-range)# show run int eth103/2019 Aug 28 21:21:02 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!Running configuration last done at: Wed Aug 28 21:20:59 2019
+!Time: Wed Aug 28 21:21:05 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  spanning-tree port type edge
+
+RTP-LF01-41QQ24(config-if-range)# 2019 Aug 28 21:21:12 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+
+RTP-LF01-41QQ24(config-if-range)#
+RTP-LF01-41QQ24(config-if-range)#
+RTP-LF01-41QQ24(config-if-range)# switchport
+access                    host                      monitor
+autostate                 isolated                  trunk
+block                     mac-learn                 virtual-ethernet-bridge
+dot1q                     mode                      vlan
+RTP-LF01-41QQ24(config-if-range)# switchport mode trunk
+RTP-LF01-41QQ24(config-if-range)# switchport mode trunk 2019 Aug 28 21:21:32 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+RTP-LF01-41QQ24(config-if-range)# show run int eth103/1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!Running configuration last done at: Wed Aug 28 21:21:28 2019
+!Time: Wed Aug 28 21:21:35 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  spanning-tree port type edge
+
+RTP-LF01-41QQ24(config-if-range)# switchport trunk native vlan 608
+RTP-LF01-41QQ24(config-if-range)# switchport trunk allowed vlan 2019 Aug 28 21:22:02 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+RTP-LF01-41QQ24(config-if-range)# switchport trunk allowed vlan
+add      all      except   none     remove
+RTP-LF01-41QQ24(config-if-range)# switchport trunk allowed vlan 608-6122019 Aug 28 21:22:12 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+
+RTP-LF01-41QQ24(config-if-range)# spanning-tree port type edge trunk
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+Edge port type (portfast) should only be enabled on ports connected to a single
+ host. Connecting hubs, concentrators, switches, bridges, etc...  to this
+ interface when edge port type (portfast) is enabled, can cause temporary bridging loops.
+ Use with CAUTION
+
+
+RTP-LF01-41QQ24(config-if-range)#
+RTP-LF01-41QQ24(config-if-range)# show run int eth103/1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!Running configuration last done at: Wed Aug 28 21:22:31 2019
+!Time: Wed Aug 28 21:22:37 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+RTP-LF01-41QQ24(config-if-range)# 2019 Aug 28 21:22:52 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 4 times
+
+RTP-LF01-41QQ24(config-if-range)#
+RTP-LF01-41QQ24(config-if-range)# end
+RTP-LF01-41QQ24# copy running-config startup-config
+
+2019 Aug 28 21:23:42 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+2019 Aug 28 21:23:44 RTP-LF01-41QQ24 %$ VDC-1 %$  %USER-1-SYSTEM_MSG: TFTP put operation was successful - nxpython
+[########################################] 100%
+Copy complete, now saving to disk (please wait)...
+Copy complete.
+RTP-LF01-41QQ24#
+RTP-LF01-41QQ24# 2019 Aug 28 21:23:52 RTP-LF01-41QQ24 %$ VDC-1 %$ %PLATFORM-1-PFM_ALERT: FAN_BAD: fan4
+show run int eth103/1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!Running configuration last done at: Wed Aug 28 21:22:31 2019
+!Time: Wed Aug 28 21:23:58 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+RTP-LF01-41QQ24# show int stat fex 103
+
+--------------------------------------------------------------------------------
+Port          Name               Status    Vlan      Duplex  Speed   Type
+--------------------------------------------------------------------------------
+Eth103/1/1    RTP-AS01-41QQ28    connected 554       full    100     10/100/1000
+BaseT
+Eth103/1/2    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/3    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/4    RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/5    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/6    RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/7    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/8    RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/9    RTP-AS01-41QQ28    connected 613       full    1000    10/100/1000
+BaseT
+Eth103/1/10   RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/11   RTP-AS01-41QQ28    notconnec 613       auto    auto    10/100/1000
+BaseT
+Eth103/1/12   RTP-AS01-41QQ28    connected 613       full    100     10/100/1000
+BaseT
+Eth103/1/13   RTP-AS01-41QQ28    connected 554       full    1000    10/100/1000
+BaseT
+Eth103/1/14   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+Eth103/1/15   RTP-AS01-41QQ28    connected trunk     full    1000    10/100/1000
+BaseT
+Eth103/1/16   RTP-AS01-41QQ28    connected trunk     full    1000    10/100/1000
+BaseT
+Eth103/1/17   RTP-AS01-41QQ28    connected trunk     full    100     10/100/1000
+BaseT
+Eth103/1/18   RTP-AS01-41QQ28    connected trunk     full    1000    10/100/1000
+BaseT
+Eth103/1/19   RTP-AS01-41QQ28    connected trunk     full    1000    10/100/1000
+BaseT
+Eth103/1/20   RTP-AS01-41QQ28    connected trunk     full    1000    10/100/1000
+BaseT
+Eth103/1/21   RTP-AS01-41QQ28    connected 500       full    1000    10/100/1000
+BaseT
+RTP-LF01-41QQ24# show run int eth103/1/15-20
+
+!Command: show running-config interface Ethernet103/1/15-20
+!Running configuration last done at: Wed Aug 28 21:22:31 2019
+!Time: Wed Aug 28 21:24:24 2019
+
+version 9.2(3) Bios:version 07.65
+
+interface Ethernet103/1/15
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/16
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/17
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/18
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/19
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+interface Ethernet103/1/20
+  description RTP-AS01-41QQ28
+  switchport mode trunk
+  switchport trunk native vlan 608
+  switchport trunk allowed vlan 608-612
+  spanning-tree port type edge trunk
+
+RTP-LF01-41QQ24# 2019 Aug 28 21:24:32 RTP-LF01-41QQ24 %$ VDC-1 %$ last message repeated 4 times
+

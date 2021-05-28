@@ -59,3 +59,39 @@ Wireless - Enterprise level/managed networks
 IR & RF Principle
 Telephony (PBX/VOIP/SIP) - VoIP Phone Systems, Cisco, Avaya is a plus.
 Middleware (Rhapsody, Emergin, Connexall, etc.)
+
+------------
+"The main difference is that we officially fall under a customer service Business unit and not Hillrom IT. Our function is 100% IT in that we support servers, applications, network, and databases."
+------------
+
+@@@@Windows System Administrator Responsibilities and Duties@@@@
+
+Monitor all system alerts and assist to resolve complex issues in system hardware and software.
+
+Administer efficient work of servers and system and provide support to everyday operations.
+
+Analyze system for failure and assist to restore files with help of operating system.
+
+Supervise efficient application of various window patches and security controls.
+
+Manage and monitor system plans and supervise all activities for plan and unplanned systems.
+
+Install and configure various commercial products on window operating systems.
+
+Supervise system software processor and prepare upgrade strategies for storage.
+
+Administer and execute various management activities and manage all backup activities.
+
+Coordinate with various groups and perform troubleshoot on all production problems and provide resolution.
+
+Collaborate with networking department and install necessary hardware to systems.
+
+Perform research on system technology and provide resolution to complex issues for processes.
+
+Manage database, monitor trouble tickets and provide appropriate resolution for same.
+
+Determine support to patch application and timeframe for same and develop appropriate strategies.
+
+Develop complex system standards and recommend improvements to enhance performance.
+
+Coordinate with management and evaluate conduct capacity for system.

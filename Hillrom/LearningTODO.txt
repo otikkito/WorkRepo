@@ -1,0 +1,8 @@
+Learning objective and sources
+
+Windows server 2008/20012/2016
+https://www.udemy.com/topic/windows-server/
+
+Windows mysql
+-https://www.udemy.com/courses/search/?src=ukw&q=microsft+sql
+-https://en.wikipedia.org/wiki/Microsoft_SQL_Server

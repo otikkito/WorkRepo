@@ -37,3 +37,5 @@ job_spec [&]                            history [-c] [-d offset] [n] or hist>
  hash [-lr] [-p pathname] [-dt] [name >  while COMMANDS; do COMMANDS; done
  help [-dms] [pattern ...]               { COMMANDS ; }
 
+
+@To get further help or information about a command type "help <command>" at the command prompt

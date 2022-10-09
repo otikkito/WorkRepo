@@ -1,0 +1,31 @@
+Hi,
+
+Everything you’ll be troubleshooting regarding Networking is proprietary to the Data Domain and the deeper knowledge you have of TCP/IP, WAN/LAN. 
+AD/CIFS/NFS the faster you can work cases and eventually advance straight to the NET Pool. You may ask the customer to have their Network team check their 
+switches and router, we’ll troubleshoot up to the switch. We will never touch them. We use a proprietary RPM based OS that’s born off Linux, with all our 
+commands for the DD baked in, which you will learn. We do have the ability to drop into BASH and from there it’s Pure Linux. Most of our Senior members 
+use BASH for in depth troubleshooting. You will have a need to go in to BASH from time to time.
+
+ 
+
+Some Net items you’ll eventually  be Troubleshooting:
+
+Slow transfer speed for backup app to DD
+
+Data Domain replication stuck or not moving
+
+ETH4a showing no link light
+
+Kerberos authentication
+
+Multiple alerts on ETH8d /4a – Something that’s possibly HW related would need to be signed off on by a NET to clear any possibilities of cabling or switches before pushing to HW to troubleshoot the Network Cards/SFP’s and so on.
+
+CIFS share not accessible
+
+Assistance needed creating NFS share
+
+
+-----------------------------------
+
+
+Dell /EMC data domain: https://en.wikipedia.org/wiki/Dell_EMC_Data_Domain

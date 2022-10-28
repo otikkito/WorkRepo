@@ -29,3 +29,6 @@ Assistance needed creating NFS share
 
 
 Dell /EMC data domain: https://en.wikipedia.org/wiki/Dell_EMC_Data_Domain
+
+
+Lenarning for net pod: https://confluence.cec.lab.emc.com/display/DPSWA/DPD+-+%28++DPSW%2C+DDFS%2C+AppEng%2C+IDPA+%29+Ramp+Up+Sessions+for+new+Joiners++-+ICOE

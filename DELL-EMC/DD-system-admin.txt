@@ -1,0 +1,95 @@
+Commands matching "system":
+  system availability reset            Reset the system availability
+                                       information
+  system availability show             Show the system availability
+                                       information
+  system bash enter [timeout <n> {hr | min}]
+                                       Enters Bash
+  system headswap                      Restore system configuration after a
+                                       head unit replacement
+
+  system option reset {login-banner}   Reset (to default) system options
+  system option set console {serial | lan | monitor}
+                                       Set active console option
+  system option set login-banner <file>
+                                       Set login banner file
+  system option show                   Show system options
+  system package del <file>            Delete an uploaded package
+  system package list [<file>]         List uploaded packages
+  system package show installed        List the installed packages on the
+                                       system
+  system passphrase change             Change the system's passphrase
+  system passphrase option reset min-length
+                                       Reset system passphrase min-length
+                                       option to default value
+  system passphrase option set min-length <length>
+                                       Set minimum length policy for system
+                                       passphrase
+  system passphrase option show [min-length]
+                                       Show system passphrase options
+  system passphrase set                Set the system passphrase
+  system poweroff                      Shutdown and turn off the power
+  system reboot                        Shutdown and restart the server
+  system recovery precheck from object-store
+                                       Checks if system recovery from
+                                       object-store can proceed
+  system recovery start from object-store
+                                       Performs system recovery from
+                                       object-store
+  system recovery status               Show the status of system recovery
+  system retention-lock compliance configure
+                                       Configure the system for running
+                                       retention-lock compliance
+  system retention-lock compliance enable
+                                       Enable the system to run retention-lock
+                                       compliance
+  system retention-lock compliance status
+                                       Show status about the system's
+                                       retention-lock compliance feature
+  system sanitize abort                Abort sanitization
+  system sanitize start                Start sanitizing now
+  system sanitize status               Show sanitization status
+  system sanitize watch                Monitor sanitization progress
+  system set date <MMDDhhmm[[CC]YY]>   Set the system clock
+  system show all                      Show all the system information
+  system show date                     Show the system clock
+  system show detailed-version         Show version and release information
+  system show eula                     Show End User License Agreement [EULA]
+  system show hardware                 Show hardware information
+  system show managing-system          Show managing system
+  system show meminfo                  Show memory information
+  system show modelno                  Show the hardware model number
+  system show nvram                    Show system nvram
+  system show oemid [name | value]     Show the system OEM identifier and OEM
+                                       serial number
+  system show performance [fsop |
+                view {legacy|default}
+                custom-view {throughput|iops|protocol-latency|
+                                streams|state|utilization|objectstore|
+                                tier-cloud},...
+                [duration <duration> {hr | min}]
+                [interval <interval> {hr | min}]
+                                       Report system performance summary
+  system show ports                    Show port information
+  system show serialno [detailed]      Show the hardware serial number
+  system show stats
+                [view {protocol-aggregate|cifs|repl|net|iostat|
+                                sysstat|ddboost},...]
+                [custom-view <view-spec>,...]
+                [interval <secs>] [count <count>]
+                                       Report system statistics
+  system show uptime                   Show the time since a reboot
+  system show version                  Show the system version
+  system status                        Show system hardware status
+  system upgrade <file>                Upgrade the software from the specified
+                                       <file> in the /ddvar/releases directory
+  system upgrade history               Report the upgrade history.
+  system upgrade option show [se-software]
+                                       Display the current upgrade options.
+  system upgrade precheck <file>       Run an upgrade precheck.
+  system upgrade start <file>          Start a software upgrade.
+  system upgrade status                Report the current upgrade status.
+  system upgrade uninstall <package>   Uninstall an add-on package.
+  system upgrade watch                 Render the ongoing upgrade process.
+
+lab_user@R2D2#

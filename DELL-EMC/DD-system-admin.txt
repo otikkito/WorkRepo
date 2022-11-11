@@ -92,4 +92,297 @@ Commands matching "system":
   system upgrade uninstall <package>   Uninstall an add-on package.
   system upgrade watch                 Render the ongoing upgrade process.
 
-lab_user@R2D2#
+-----------------------------------------------------------------------------
+
+Commands matching "net":
+  net aggregate add <virtual-ifname> interfaces <physical-ifname-list>
+                [mode {roundrobin |
+                balanced hash {xor-L2 | xor-L3L4 | xor-L2L3} |
+                lacp hash {xor-L2 | xor-L3L4 | xor-L2L3}
+                [rate {fast | slow}]}]
+                [up {<time> | default}]
+                [down {<time> | default}]
+                                       Add slave interfaces to an aggregate
+                                       interface. Mode must be given the first
+                                       time
+  net aggregate del <virtual-ifname> interfaces {<physical-ifname-list> | all}
+                                       Delete network interfaces from an
+                                       aggregate interface
+  net aggregate modify <virtual-ifname>
+                [mode {roundrobin |
+                balanced hash {xor-L2 |xor-L3L4| xor-L2L3} |
+                lacp hash {xor-L2|xor-L3L4|xor-L2L3}
+                [rate {fast | slow}]}]
+                [up {<time> | default}]
+                [down {<time> | default}]
+                                       Modify the configuration of an
+                                       aggregate interface. Mode must be given
+                                       the first time
+  net aggregate reset <virtual-ifname>
+                                       This command is disabled.
+  net aggregate show                   Display all aggregate interfaces
+  net config <ifname> [type {floating | fixed}]
+                {[<ipaddr>] [netmask <mask>] | [<ipv6addr>] |
+                [dhcp {yes [ipversion {ipv4|ipv6}]|no}]}
+                {[autoneg] | [duplex {full | half} speed {10|100|1000|10000}]}
+                [up | down] [mtu {<size> | default}]
+                [txqueuelen <size>]
+                                       Configure an Ethernet interface. Create
+                                       an alias by giving an address to a new
+                                       alias number. Destroy an alias by
+                                       giving an address of zero. "Note:
+                                       Change of link parameters like speed,
+                                       duplex or autoneg on the DD VE is not
+                                       supported."
+  net config addresses [type {floating | fixed}]
+                                       Convert IP addresses to another type.
+  net congestion-check modify
+                [sample-interval <secs>]
+                [capture-window <secs>]
+                [every <mins>]
+                [detailed {on|off}]
+                [logfile <filename>]
+                [logfilev6 <filename>]
+                [iperf-client {none |
+                                {<iperf-server-host>|<iperf-server-ipaddr>}
+                                [nodelay <on | off>]
+                                [port {<port>|default}]
+                                [window-size <bytes>]
+                                [connections <count>]
+                                [data {random|default}]}]
+                                       Modify congestion check parameters
+  net congestion-check run
+                [sample-interval <secs>]
+                [capture-window <secs>]
+                [every <mins>]
+                [detailed {on|off}]
+                [iperf-client {none |
+                                {<iperf-server-host>|<iperf-server-ipaddr>}
+                                [nodelay <on | off>]
+                                [port {<port>|default}]
+                                [window-size <bytes>]
+                                [connections <count>]
+                                [data {random|default}]}]
+                                       Check immediate network conditions
+  net congestion-check start
+                [sample-interval <secs>]
+                [capture-window <secs>]
+                [every <mins>]
+                [detailed {on|off}]
+                [logfile <filename>]
+                [logfilev6 <filename>]
+                [iperf-client {none |
+                                {<iperf-server-host>|<iperf-server-ipaddr>}
+                                [nodelay <on | off>]
+                                [port {<port>|default}]
+                                [window-size <bytes>]
+                                [connections <count>]
+                                [data {random|default}]}]
+                                       Monitor network conditions over time
+  net congestion-check status          Get the status of the congestion check
+                                       processing
+  net congestion-check stop            Stop congestion check background
+                                       processing
+  net create interface {<physical-ifname> | <virtual-ifname>}
+                {vlan <vlan-id> | alias <alias-id>}
+                                       Create a VLAN interface or an IP Alias
+                                       Interface
+  net create virtual veth<id>          Create a virtual interface
+  net ddns add {<ifname-list> | all |
+                <ifname> interface-hostname <hostname>}
+                                       Add interfaces to Dynamic DNS
+                                       registration list
+  net ddns del <ifname-list | all>     Remove interfaces from Dynamic DNS
+                                       registration list
+  net ddns disable                     Disable Dynamic DNS updates
+  net ddns enable [windows | unix [TSIG-key <key>]]
+                                       Enable Dynamic DNS updates
+  net ddns register                    Register configured interfaces with DNS
+  net ddns reset                       In Windows mode: Reset DDNS
+                                       registration list to "auto" and
+                                       disables registration. In Unix mode:
+                                       Clear the DDNS registration list and
+                                       resets any existing TSIG key
+  net ddns reset TSIG-key              Remove DDNS Unix mode TSIG key and
+                                       secret
+  net ddns set TSIG-key <key>          Set DDNS Unix mode TSIG key and
+                                       "secret". Use "" for TSIG-secret in
+                                       case if it contains special characters.
+  net ddns show                        Show interfaces in Dynamic DNS
+                                       registration list
+  net ddns status                      Show whether Dynamic DNS registration
+                                       is enabled
+  net destroy {<virtual-ifname> | <vlan-ifname> | <ipalias-ifname> }
+                                       Destroy a VLAN or IP Alias or Virtual
+                                       interface
+  net disable <ifname>                 Disable an Ethernet interface
+  net enable <ifname>                  Enable an Ethernet interface
+  net failover add <virtual-ifname> interfaces <ifname-list>
+                [primary <ifname>]
+                [up {<time> | default}]
+                [down {<time> | default}]
+                                       Add network interfaces to a failover
+                                       interface
+  net failover del <virtual-ifname> interfaces {<ifname-list> | all}
+                                       Delete network interfaces from a
+                                       failover interface
+  net failover modify <virtual-ifname> [primary {<ifname> | none}]
+                [up {<time> | default}]
+                [down {<time> | default}]
+                                       Modify the primary network interface
+                                       for a failover interface
+  net failover reset <virtual-ifname>
+                                       This command is disabled.
+  net failover show                    Display all failover interfaces
+  net filter add [seq-id <n>]
+                operation {allow | block}
+                [clients {<host-list> | <ipaddr-list>}]
+                [except-clients {<host-list> | <ipaddr-list>}]
+                [interfaces {<ifname-list> | <ipaddr-list>}]
+                [except-interfaces {<ifname-list> | <ipaddr-list>}]
+                [ipversion {ipv4 | ipv6}]
+                                       add a set of rules to the iptables,
+                                       service names are restricted to what is
+                                       supported
+  net filter auto-list add ports {all}
+                                       Enable auto feature for all the ports
+  net filter auto-list delete ports {all}
+                                       Dsiable auto feature for all the ports
+  net filter clear stats               clear all iptables rules statistics
+  net filter config reset [admin-interface]
+                [ipversion {ipv4 | ipv6}]
+                                       Set the net filter configuration option
+                                       to the default, reset all if none given
+  net filter config set admin-interface <ifname>
+                [ipversion {ipv4 | ipv6}]
+                                       Set a net filter option
+  net filter config show [admin-interface]
+                [ipversion {ipv4 | ipv6}]
+                                       Show the net filter configuration
+                                       option, show all options if none given
+  net filter delete {<seq-id> | all}
+                [ipversion {ipv4 | ipv6}]
+                                       Delete one net filter command or all of
+                                       them
+  net filter disable {<seq-id> | all}
+                [ipversion {ipv4 | ipv6}]
+                                       Disable one net filter command or all
+                                       of them
+  net filter enable {<seq-id> | all}
+                [ipversion {ipv4 | ipv6}]
+                                       Enable one net filter command or all of
+                                       them
+  net filter log start [limit <n>] [level <0-7>] [prefix <string>]
+                [ipversion {ipv4 | ipv6}]
+                                       start net filter log
+  net filter log stop                  Stop writing to net filter log
+  net filter move <seq-id> <new-seq-id>
+                [ipversion {ipv4 | ipv6}]
+                                       move command at seq-id to new-seq-id
+  net filter show [seq-id-list {<list> | all} |
+                kernel |
+                map {<list> | all}] [ grep <spec>]
+                [chain <chain-name> | all]
+                [ipversion {ipv4 | ipv6}]
+                                       Show the net filter commands or iptable
+                                       rules configured
+  net filter start                     Load the iptables module and add
+                                       required default commands
+  net hosts add {<ipaddr> | <ipv6addr>} <host-list>
+                                       Add a host list entry
+  net hosts del {<ipaddr> | <ipv6addr>}
+                                       Delete a host list entry
+  net hosts reset                      Clear the hosts list
+  net hosts show                       Display the hosts list
+  net iperf client {<ipaddr> | <ipv6addr> | <hostname>
+                [ipversion {ipv4 | ipv6}]}
+                [port <port>] [window-size <bytes>]
+                [data {random|default}] [interval <secs>]
+                [{transmit-size <bytes> | duration <secs>}]
+                [connections <count>] [nodelay]
+                                       Run iperf in client mode
+  net iperf server [run]
+                [ipversion {ipv4 | ipv6}]
+                [port {<port> | congestion-check-port}]
+                [window-size <bytes>]
+                                       Run iperf in server mode
+  net iperf server start [port {<port> | congestion-check-port}]
+                [ipversion {ipv4 | ipv6}]
+                [window-size <bytes>]
+                                       Run iperf in server mode
+  net iperf server status              Get the status of iperf running as a
+                                       server
+  net iperf server stop                Stop iperf server running in the
+                                       background
+  net lookup {<ipaddr> | <ipv6addr> | <hostname>}
+                                       Lookup DNS entries
+  net modify <virtual-ifname> bonding {aggregate | failover}
+                                       Change the bond mode between failover
+                                       and aggregate
+  net option show                      Display network options
+  net ping {<ipadddr> | <ipv6addr>| <hostname> [ipversion {ipv4 | ipv6}]}
+                [broadcast] [count <n>] [interface <ifname>]
+                [packet-size <bytes>] [path-mtu {do | dont | want}]
+                [pattern <pattern>] [numeric] [verbose]
+                                       Ping a host. Param 'broadcast' is for
+                                       IPv4 only.
+  net reset {domainname | searchdomains}
+                                       Reset (to default) the domainname or
+                                       searchdomains
+  net reset dns                        Reset (to default) the DNS list
+  net reset hostname                   Reset (to default) the hostname
+  net route add [ipversion {ipv4 | ipv6}] [type {fixed | floating}] <route spec>
+                                       Add a routing rule
+  net route add gateway <ipv4addr> [interface <name>]
+                                       Add a default gateway address,
+                                       optionally to a specific interface
+  net route del [ipversion {ipv4 | ipv6}] <route spec>
+                                       Remove a routing rule from the kernel
+                                       IP routing table and/or the route
+                                       config list
+  net route del gateway <ipv4addr> [interface <name>]
+                                       Remove a default gateway based on the
+                                       gateway address or interface name.
+  net route reset gateway [ipversion {ipv4 | ipv6}]
+                                       Reset the default gateway
+  net route set gateway {<ipaddr> | <ipv6addr>}
+                                       Set the default gateway
+  net route show config                Show the route config list, the
+                                       configured static routes
+  net route show gateways [ipversion {ipv4 | ipv6}] [<ipv4addr>] [detailed]
+                                       Show the default gateways
+  net route show tables [<table-name-list> |
+                ipversion {ipv4 | ipv6}
+                                       Show the kernel IP routing tables
+  net route trace <ipv4addr> | <ipv6addr> |
+                {<hostname> [ipversion {ipv4 | ipv6}]}
+                                       Show a traceroute to a host
+  net set {domainname <local-domain-name> | searchdomains <search-domain-list>}
+                                       Set the domainname or searchdomains
+  net set dns <ipv4-ipv6-list>         Set the DNS server list
+  net set hostname <host> [type {local|ha-system}]
+                                       Set the hostname
+  net set portnaming {slot-based | legacy}
+                                       Change the port naming scheme
+  net show {domainname | searchdomains}
+                                       Display the domainname or searchdomain
+  net show all                         Display all networking information
+  net show config [<ifname>]           Display the configuration for the
+                                       Ethernet interface
+  net show dns                         Display the DNS server list
+  net show hardware                    Display Ethernet port information
+  net show hostname [type {local|ha-system}]
+                                       Display the hostname
+  net show settings                    Display Ethernet interface settings
+  net show stats [[ipversion {ipv4 | ipv6}] [all | listening] [detailed] |
+                [ipversion {ipv4 | ipv6}] route | interfaces |
+                [ipversion {ipv4 | ipv6}] statistics]
+                                       Display network statistics
+  net tcpdump capture <filename> [interface <iface>]
+                [{host <host> [ipversion  {ipv4|ipv6}] |
+                                net {<ipaddr> [mask <mask>] |
+                                <ipv6addr>[/<prefixlength>]}}]
+                [port <port>] [snaplen <bytes>]
+                                       Dump traffic on a network
+  net tcpdump del {<filename> | all}   Delete tcpdump output files
+  net troubleshooting duplicate-ip     Detect duplicate IP in network

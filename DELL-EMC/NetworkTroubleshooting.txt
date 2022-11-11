@@ -1,0 +1,44 @@
+Learning network troubleshooting.
+--------------------------------
+*Network Severity Triage: Frequency, Impact, Perrsistence
+
+*Most Common Networking Issues
+      -Partial Loss of Resourcess   --------   Total Loss of Resources
+	  -Malware outbreak on host                -No WI-Fi access
+	  -Lack of access to internal              -IP exhaustion
+	    and external resources
+      -Network slowness                        -No remote access
+	  
+
+*tracert: max of 30 hops and more means possible in a loop or other issues
+***Windows firewall... green check marks indicates its enabled. If no checkbox is therre that means the rule is there but it is not enabled.
+In order for a Windows firewall rule to apply to other subnets, you must define this in the rule properties: "Allow Edge Traversal"
+*winows command "pathping"
+Most common causes of interference:
+	*Non-wireless applieances
+	*proprietary wireless devices
+	*Gamers and cameras
+	*Nearby Wi-Fi networks
+	*Floors and walls (concrete metal and stone are bad)
+	*No line of sight
+*5Gz minimize interference
+*types of vpn
+-Ipsec: Cisco, SonicWall, OpenVPN, and many others
+-SSTP or SSL- Windows, Cisco AnyConnect
+-IKEv2 - Windows
+-L2TP: Windows, Apple, and others
+-Password based or crtificate based
+-PPTP Windows, but mostly retired
+-Direct Access - Windows
+---SSTP or SSL VPN works best and hotels and restaurants
+
+*netstat -i  (tells if we are communicating ok)
+* test havier packet on a route: ping -l   (response in 100 or 1,000 of miliseconds means you have a problem)
+
+*docs.microsft.com
+
+*route add -p <ip> mask <subnetmask> <gateway>
+*switchport access vlan 2
+*telnet <name of the computer or ip address to test> <port>   (black means the port is open otherwise an error)
+Ref.
+https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Flearning-network-troubleshooting-2021%3Ftrk%3Dshare_ent_url%26shareId%3DTFB%252BxiHmRlmoKnYwIYdrDQ%253D%253D

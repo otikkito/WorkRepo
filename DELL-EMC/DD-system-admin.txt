@@ -386,3 +386,45 @@ Commands matching "net":
                                        Dump traffic on a network
   net tcpdump del {<filename> | all}   Delete tcpdump output files
   net troubleshooting duplicate-ip     Detect duplicate IP in network
+  
+  
+  Commands matching "log":
+  log host add <host>                  Add a remote logging host
+  log host del <host>                  Remove a remote logging host
+  log host disable                     Disable logging to remote hosts
+  log host enable                      Enable logging to remote hosts
+  log host reset                       Reset (to default) all remote logging
+                                       hosts
+  log host show                        Show remote logging hosts
+  log list [debug]                     List toplevel log files or all log
+                                       files in the log directory and
+                                       subdirectories
+  log view [<filename>]                View the content of messages log file,
+                                       or another designated log file in log
+                                       directory or subdirectories
+  log view access-info
+                [authentication-failures {all | known-users | unknown-users} |
+                                access-history {all | logins | logouts} |
+                                user-management]
+                [user <user-name>]
+                [last <n> {hours | days | weeks | months} |
+                [start <MMDDhhmm[[CC]YY]> [end <MMDDhhmm[[CC]YY]>]]
+                                       Allows to view parsed contents of
+                                       secure.log files
+  log view audit-info
+                [authorization-errors | all-errors]
+                [user <user-name> | user-role {admin | SE | security |
+                user | backup-operator | limited-admin | none}]
+                [tenant-unit <tenant-unit>]
+                [host <host>]
+                [application {CLI | REST | GUI | VDISK}]
+                [string <str>]
+                [last <n> {hours | days | weeks | months} |
+                start <MMDDhhmm[[CC]YY]> [end <MMDDhhmm[[CC]YY]>]]
+                                       Allows to view parsed contents of
+                                       audit.log files
+  log watch [<filename>]               Watch the scroll of messages log file,
+                                       or another designated log file in log
+                                       directory or subdirectories
+
+

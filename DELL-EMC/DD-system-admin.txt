@@ -427,4 +427,44 @@ Commands matching "net":
                                        or another designated log file in log
                                        directory or subdirectories
 
+Commands matching "autosupport":
+  autosupport add { alert-summary | asup-detailed } emails <email-list>
+                                       Add entries to detailed autosupport
+                                       list or alert summary list
+  autosupport del { alert-summary | asup-detailed } emails <email-list>
+                                       Delete entries from detailed
+                                       autosupport list or alert-summary list
+  autosupport reset { alert-summary | asup-detailed  }
+                                       Reset asup-detailed email list or
+                                       alert-summary email list
+  autosupport reset all                Reset (to default) all parameters
+  autosupport reset schedule [ alert-summary | asup-detailed ]
+                                       Reset (to default) the alert-summary
+                                       and/or asup-detailed schedule
+  autosupport reset subject-tag        Reset autosupport and alert-summary
+                                       subject-tag to default (empty)
+  autosupport send [<email-addr>] [cmd "<cmd>"]
+                                       Send an autosupport
+  autosupport set schedule { alert-summary | asup-detailed }
+                { [ { daily | <day(s)> } <time> ] | never }
+                                       Schedule autosupport or alert-summary
+                                       reports
+  autosupport set subject-tag <tag>    Add autosupport and alert-summary
+                                       subject-tag
+  autosupport show { all | alert-summary | asup-detailed }
+                                       Show autosupport configuration
+  autosupport show history             Show the autosupport history
+  autosupport show report              Generate and show an autosupport report
+  autosupport show schedule [ alert-summary | asup-detailed ]
+                                       Show the alert-summary and/or
+                                       asup-detailed schedule
+  autosupport show subject-tag         Show autosupport and alert-summary
+                                       subject-tag
+  autosupport test { alert-summary | asup-detailed | support-notify }
+                                | email <email-addr>
+                                       Send test email to
+                                       alert-summary/asup-detailed/support-notify
+                                       or to given email address
+
+
 

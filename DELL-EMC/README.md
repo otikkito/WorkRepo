@@ -32,3 +32,6 @@ Dell /EMC data domain: https://en.wikipedia.org/wiki/Dell_EMC_Data_Domain
 
 
 Lenarning for net pod: https://confluence.cec.lab.emc.com/display/DPSWA/DPD+-+%28++DPSW%2C+DDFS%2C+AppEng%2C+IDPA+%29+Ramp+Up+Sessions+for+new+Joiners++-+ICOE
+
+
+TCP/IP troubleshooting: https://www.ibm.com/docs/en/aix/7.1?topic=protocol-tcpip-troubleshooting

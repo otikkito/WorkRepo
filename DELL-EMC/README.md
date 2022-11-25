@@ -35,3 +35,5 @@ Lenarning for net pod: https://confluence.cec.lab.emc.com/display/DPSWA/DPD+-+%2
 
 
 TCP/IP troubleshooting: https://www.ibm.com/docs/en/aix/7.1?topic=protocol-tcpip-troubleshooting
+
+Network troubleshooting: https://access.redhat.com/solutions/518893

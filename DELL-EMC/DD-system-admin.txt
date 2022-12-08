@@ -388,6 +388,9 @@ Commands matching "net":
   net troubleshooting duplicate-ip     Detect duplicate IP in network
   
   
+  -----------------------------------------------------------------------------
+  
+  
   Commands matching "log":
   log host add <host>                  Add a remote logging host
   log host del <host>                  Remove a remote logging host
@@ -426,6 +429,10 @@ Commands matching "net":
   log watch [<filename>]               Watch the scroll of messages log file,
                                        or another designated log file in log
                                        directory or subdirectories
+
+
+-----------------------------------------------------------------------------
+
 
 Commands matching "autosupport":
   autosupport add { alert-summary | asup-detailed } emails <email-list>
@@ -467,4 +474,5 @@ Commands matching "autosupport":
                                        or to given email address
 
 
+-----------------------------------------------------------------------------
 

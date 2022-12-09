@@ -1,0 +1,45 @@
+Dynamic vs Static Modules
+*Static Modules
+	-Linked to kernel image (vmlinuz file)
+	-Loaded as part of the kernel at boot time and available to use during booting
+	-Reconfigure, rebuild kernel, reboot to change
+*Dynamic Modules
+	-Loadable kernel module (LKM) at runtime
+	-File extension of .ko
+*When a module can't be load	
+*/proc/modules and /sys/modules  list of dynamically loaded modules
+Stacked Modules: Some drivers depend on other drivers to be preloaded into the kernel
+#depmod : command to processes dependency information
+*/etc/modules.d : Blackklisting: avaoid autoloading of modules
+*modprobe.d (5) in man page for details
+*Licenseing with modules: GPL, MODULE_LICENSE
+*GNU General Public License, one of many prefered license
+*kernel-headers.x86_64   , /lib/modules/`uname -r`/build, make -C /lib/modules/`uname -r`/build M=$PWD modules
+*The dbug filesystem /sys/kernel/debug  tracing in the kernel /sys/kernel/debug/tracing
+*bpftrace (A trace tool and programming language)
+*crash command (lots of sub-command, derived from GDB) use on crash dumps with /proc/kcore needs vmlinux
+*view !$
+*#crash vmlinux /proc/kcore
+*mknod to make a device file
+*file table and file objects
+*device file , major number usually indicates type (usually up to 4095) or which device driver and the minir number indicating the instance number of that device driver
+*Block devices files (minor number is commonly which device (disk) and which partition) #ls -l /dev/sd* , SCI, RAM disk, RAID
+*Mounting is associating a file system with a directory in the system file  system
+*Mounting with block devices, like disks, associates the file system on a partition with a directory
+*#ls /sys/block/sda/queue
+*Block device operations: open(), release(), ioctl() -ioctl gives  information about a disk ; struct gendisk is the basic structure for block devices
+*The ramfs is a file system existing purely in the disk cache and thus no driver is required
+*to clear buffer and cache #echo 3 > /proc/sys/vm/drop_caches
+
+
+Netowrk Devices
+---------------
+*Does not have device files
+*Handles request from the kernel (transmit), plus the outside world (receive), plus some operations for tools
+*Network device chosen by the kernel based on IP address when doing standard input/output with sockets
+*Network device is specified for a variety of commands
+*interaction from User Space: ifconfig,IP,ethtool, /proc/net, netlink sockets
+*/proc/interrupts
+*net_device_ops structure, ndo_open(),ndo_do_ioctl(),ndo_start_xmit(),ndo_get_stats64()
+*lspci
+

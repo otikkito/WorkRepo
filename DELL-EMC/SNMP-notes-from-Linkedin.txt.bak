@@ -1,0 +1,36 @@
+SNMP ( Simple network managment protocol)
+-----------------------------------------
+*agent: software built into the device that connected to the network. (uDP 161, TLS 10161 listing ports)
+*Managed device:
+*SNMP manager
+*NMS (network management system): he term NMS can be applied either to a dedicated device used for network management or to the applications used on such a device.
+*Managed information base , build in the device sort of like a database
+*"get" ,"get response"
+*Trap is sent when a value is hit which is sent to the snmp man
+*snmpwalk is on big batch of get commands
+*An SNMP community is an organization of managed devices
+*SNMP-managed devices run a agent that talks with a Network Management Station (NMS)
+*SNMPv1 is unencrypted, SNMPv2 added basic encryption, SNMPv3 added TLS
+*SNMP gathers statistical info from network connected devices
+*Object Identifiers (OIDs, dotted notation specifying specific piece of info e.g. 1.3.6.1.2.1.1.1)
+*Management information base (MIB)- map OID to human-readable form
+*uses of SNMP: 
+	-allows for monitoring of managed devices
+	-detect issues and fault early
+	-monitor device throughput
+	-remote configuration and control
+
+SNMP manager polls:
+	-get-request - Requests a specific OID
+	-get-next-request - Request subsequent information after the initial request
+	-get-bulk-request- Requests entire tables from MIB
+	-set-request - Used for remote configuration
+	
+
+
+
+REF:
+https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fcomptia-network-plus-n10-007-cert-prep-9-managing-the-network%3Ftrk%3Dshare_ent_url%26shareId%3DB2RGLeqRT8Wg01eTatjHSQ%253D%253D
+https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html
+https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fnetworking-foundations-protocols-and-cli-tools-14049306%3Ftrk%3Dshare_ent_url%26shareId%3D2xUZAELlSburrUwkBp8Oog%253D%253D
+https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fcisco-ccnp-encor-350-401-cert-prep-2-network-management-security-and-automation%3Ftrk%3Dshare_ent_url%26shareId%3DsmzeiItSQ4ukAmPachf1EQ%253D%253D

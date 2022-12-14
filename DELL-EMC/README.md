@@ -24,6 +24,7 @@ CIFS share not accessible
 
 Assistance needed creating NFS share
 
+Active directory is for permission for the remote share drive that is being backed up to DD?
 
 -----------------------------------
 

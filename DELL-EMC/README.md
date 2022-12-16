@@ -26,7 +26,10 @@ Assistance needed creating NFS share
 
 Active directory is for permission for the remote share drive that is being backed up to DD?
 
-View certs in Data Domain: adminacces certificate show
+View certs in DDOS: adminacces certificate show
+
+Show password requirements in DDOS:  user password strength show
+
 
 -----------------------------------
 

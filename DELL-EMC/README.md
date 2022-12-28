@@ -45,3 +45,5 @@ TCP/IP troubleshooting: https://www.ibm.com/docs/en/aix/7.1?topic=protocol-tcpip
 Network troubleshooting: https://access.redhat.com/solutions/518893
 
 Serial Attached SCSI: https://en.wikipedia.org/wiki/Serial_Attached_SCSI
+
+Data deduplication: https://en.wikipedia.org/wiki/Data_deduplication

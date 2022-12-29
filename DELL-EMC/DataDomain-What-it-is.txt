@@ -1,0 +1,45 @@
+What is Data Domain:
+
+-A "Data Domain" is traditionally a hardware appliance which is just a piece of storage designed to hold backup data
+-What makes a DDR different from other storage is that it performs de-deuplication of the data it receives
+-This means that huge amounts of data can be stored on a system with reasonably small footprint
+-Lets take te following example:
+	-A user creates a mail with a 10 Mb attachment
+	-The mail is sent to 100 recipients (creating 100 copies of the 10 Mb attachment)
+	-When the recipients mail boxes are backed up to traditional storage all 100 copies of the 10Mb attachment are written to disk (using 1000Mb of storage)
+	-If the mail boxes are backed up to a DDR, however, only the first copy of the attachment will consume any space -the remaining 99 copies will deduplicate against the first copy and only 
+		create metadata (using approximately 10Mb of storage)
+	-Scale this example up to an enterprise environment and the advantages of de-dupe become obvious (especially for backups)
+	
+	What differentiates Data Domain?
+	-DD is different from the majority of de-dupe products on the market as they perform inline (i.e. real time) de-duplication of incoming data
+	-Most other products write raw data to a staging area on disk then once the backup has completed 'post process' this data to de-dupe it
+	-This means that:
+		-The staging area needs to be large enough to accommodate all backup data generated in an environment until post processing can take place
+		-The staging area storage needs to be fast (otherwise it could cause backup performance degradation)
+	-Because DD do inline de-duplication the expectation is that only a small proportion of data received physically needs to b written to disk
+	
+What software runs on DDR?
+-DD runs a proprietary operating system (DDOS)
+-DDOS is loosely based on an old version of RedHat Enterprise Linux however:
+	-We apply our own kernel patches
+	-We write our own kernel modules/device drivers
+	-We maintain our own versions of certain critical daemons
+	-We include out own binaries/tools required for a DDR to operate
+-DDOS contains a proprietary file system (DDFS) which does all the de-debplication
+-DDFS is different from normal file systems as it runs in user space (most file systems run in kernel space) meaning that:
+	-We can stop and start DDFS without a system reboot
+	-We can handle a failure of the DDFS process (file system panic) without a kernel panic/system reboot
+	-Performance isn't good as a kernel based file system (although we are not designed for  outright performance)
+-Note that if DDFS stops the system is effectively down (no backups/restores/replication can take place)
+
+How is DDOS versioned?
+-DDOS release are named as A.B.C.D-[build]
+-Note that:
+	- A.B denotes the release family (i.e. 7.1)
+	- C denotes the maintenance level (i.e 0)
+	- D denotes the patch level (i.e 5)
+	- The build number is only used internally to find corresponding source code and so on
+	
+
+	

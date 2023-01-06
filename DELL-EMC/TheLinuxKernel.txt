@@ -1,0 +1,68 @@
+Advanced Linux: The Linux Kernel notes
+
+*The kernel is an API
+	-System calls
+	-Virtual file system entries (their contents are not stored on disk)
+		-proc
+		-sys
+		-debugfs
+	Device files
+	
+*Commandss for hardware information (not all Linux distros have these commands)
+	-lshw and lspci
+	-lsusb and lsbk
+	-lscpu and lsdev
+*Commands for hardware control and config
+	-hdparm
+*printk() is the kernel's function for code to print messages. It is the most common. 
+*dmesg show RAM buffer messages from kernel via printk()
+*Device Files
+	-Character and block drivers use device files
+	-Device files have a major number, minor number and type (c or b).
+
+*Grub comes after POST and tthe BIOS
+	-Grub loads the kernel, initial root filesystem, sets up the kernel command line, and then transfers control to the kernel.
+*man -k grub
+*Kernel source tree : Documentation/kernel-parameters.txt
+*The initrd/initramfs file:
+	-An initrd/initramfs in /boot for each kernel
+	-A gzipped CPIO arcchive when initramfs; a gzipped filesystem image, .gz unzip it, and cpio extract it
+
+*What is a Linux Kernel Module?
+	-An object file with a .ko suffix
+	-Contains code to run in kernel space
+	-Dynamically adds functionality to the running kernel
+	-Should be written in C and compiled for a particular kernel version--not binary compatible with other kernels
+*Advatvantages of modules
+	-Can berelatively minimal kernel file
+	-Add funtionality without rebuilding or rebooting
+	-allows for only the needed functionality to be loaded
+	-Live upddates
+	-Accelerated development
+*Each modules should have a unique name
+*Modules files can be in any directory, but the modprobe utility is designed to look only under /lib/modules/`uname -r`
+*lsmod lists the modules loaded 
+*rmmod this removes a module, module may be in use, so may not be able to remove it.
+*modinfo: module info, author, parameters, aliases, vermagic
+*depmod: generates module config files for modprobe
+*insmod: insert a module, Doesn't return until moduele initialization function returns
+*modprobe is the preferred way to load a module, can remove modules with modprobe -r
+*compiling modules: make -C /lib/modules/$(uname -r)/build M=$PWD modules
+*module_init(init_simple); module_exit(cleanup_simple);
+*#make menuconfig ; #make xconfig; Builds menu structure to build the kernel
+*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

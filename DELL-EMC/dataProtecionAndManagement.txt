@@ -1,0 +1,497 @@
+The main objectives of the course are to:
+Explain data protection architecture and its building blocks.
+Evaluate fault-tolerance techniques in a data center.
+Describe data backup methods and data deduplication.
+Describe data replication, data archiving and data migration methods.
+Describe the data protection process in a software-defined data center.
+Articulate cloud-based data protection techniques.
+Describe various solutions for protecting Big Data, cloud and mobile device data.
+Describe security controls and management processes in a data protection environment.
+
+-Recovery point objective (RPO): This is the point-in-time to which data must be recovered after an outage. It defines the amount of data
+	loss that a business can endure. Based on the RPO, organizations plan for the frequency with which a backup or replica must be made. For example, 
+	if the RPO of a particular business application is 24 hours, then backups are created every midnight. The corresponding recovery strategy is to restore 
+	data from the set of last backups. An organization can plan for an appropriate data protection solution on the basis of the RPO it sets.
+-Recovery Time Objective (RTO): This is the time within which systems and applications must be recovered after an outage. It defines the amount of downtime that a 
+	business can endure and survive. Based on the RTO, an organization can decide which data protection technology is best suited. The more critical the application,
+	the lower the RTO should be. Both RPO and RTO are counted in minutes, hours, or days and are directly related to the criticality of the IT service and data. Usually,
+	the lower the RTO and RPO, the higher is the cost of a data protection solution or technology.
+	
+Data Backup: Data backup is the process of making a copy of primary data for the purpose of restoring the original data in the event of data loss or corruption.
+	The backup data should not be kept in the same storage device where the original data is stored. Otherwise, both the original data and the backup data will be 
+	lost if physical damage occurs to the storage device. Often, data backups are performed both within and between sites or data centers. The local backup within a 
+	site enables easy access to the backup data and quick recovery. The backup data at the remote site (cloud) provides protection against a disaster, which could 
+	damage or destroy the local backup data.
+	
+Data Replication: Data replication is the process of creating an exact copy (replica) of the data so that the data copy may be used to restore the original data in the event of a data loss or corruption, 
+	or to restart business operations in case the primary storage is not operational. A replica can also be used to perform other business operations such as backup, reporting,
+	and testing. Data replication is similar to data backup, but, it provides higher availability because the replica can be made operational immediately after the primary 
+	storage failure. Replication can be performed both within and across data centers or clouds.
+	
+Data Archiving: Data archiving is the process of identifying and moving inactive data from primary storage systems to lower cost storage systems, called data archives, for 
+	long term retention. A data archive stores older but important data that is less likely to be accessed frequently.
+	Data archiving provides the following advantages:
+		Assures data availability on a long-term basis.
+		Meets data retention requirements.
+		Reduces primary storage consumption and related costs.
+		Reduces the amount of data that must be backed up.
+		
+Capacity planning: It involves estimating the amount of IT resources required to support backup, replication, and archiving operations and meet the changing capacity 
+	requirements. It also involves analyzing the capacity consumption trends and forecasting future capacity requirements.
+	
+Data Protection Architecture has three core components:
+	-Data source
+	-Protection application and storage
+	-Data security and management
+
+Application Programming Interface:
+-A set of programmatic instructions and specifications that provides an interface for software components to communicate with each other.
+-Specifies a set of routines or functions that can be called from a software, allowing it to interact with the software providing the API.
+-Enables communication with an application without understanding its underlying architecture.
+	-APIs may be precompiled code that is leveraged in programming languages, and can also be web-based.
+-The image shows an API routine (for instance, API_Routine_SendCopy()) that is called by a backup application. The backup application uses the API routine of the database application to pass a list of data sets to be backed up. The database application begins to send the copy of data sets in sequential order to the backup storage.
+Many modern applications leverage REST APIs
+A REST API is an application program interface (API) that uses HTTP requests to Get, Put, Post, and Delete data. An API for a website is code that allows two software programs to communicate with each other.
+ to allow orchestration and interaction between applications outside of the GUI.
+ 
+Containers:Imagine needing multiple versions of applications for testing or production. IT team would need multiple Virtual Machines which are running multiple iterations of applications with necessary binaries and libraries. This would be challenging as moving around large amounts of data limits VM mobility.
+Containerization is an operating system-level virtualization method that simplifies application deployment and requires fewer resources than virtual machines. Containers are application-centric methods that:
+Delivers microservices by providing portable, isolated virtual environments for applications to run without interference from other running applications.
+Bundles applications with the software libraries that they depend on, allowing developers to create “build once, run anywhere” code making applications very portable.
+Becomes the norm for modern applications and cloud-native applications.
+
+Dell PowerEdge Server family includes various types of servers that include Tower servers
+Tower servers generally contain more disk drives bays and expansion card slots than other server form factors. The advantages of a tower server lie in its compact shape. Tower servers can be used in work areas which are not designed to contain servers. Its simplicity and robustness make the tower server an ideal place for a small company to begin using a server.
+, Rack servers
+A rack server is also called a rack-mounted server. Rack-mount servers are designed to save space when there are several servers in a confined area. Rack servers are generally more expensive. They are better suited to medium-sized businesses or micro-businesses.
+, and Modular Servers
+Modular servers are the latest development in the history of the different server types. Also defined as a server that is hosted with a dedicated chassis, including network and storage components.
+.
+
+Dell EMC PowerStore: A modern storage appliance designed for the data era.
+Dell EMC PowerMax: Dell EMC PowerMax next generation enterprise storage delivers seamless cloud mobility to leverage agility and economics of cloud.
+Dell EMC Unity:Dell EMC Unity XT All-Flash and Hybrid Flash arrays set new standards for storage with compelling simplicity, all-inclusive software, blazing speed, optimized efficiency, multi-cloud enablement.
+Dell EMC PowerScale: Dell EMC PowerScale is the next evolution of the OneFS – the operating system powering the industry’s leading scale-out NAS platform
+VMware vSphere
+VMware vSphere is the industry leading compute virtualization platform. vSphere provides an enterprise platform for both traditional applications as well as modern applications.
+Organizations can deliver a developer-ready infrastructure, scale without compromise and simplify operations.
+vSphere can scale infrastructure to meet the demands of high-performance applications and memory intensive databases.
+It supports industry leading scale through Monster VMs designed for SAP HANA and Epic Cache Operational Database.
+Improve performance and scale for Monster VMs to support your large scale up environments.
+Scale up to 24TB memory and support up to 768 vCPUs through Monster VMs.
+Dell PowerEdge Server
+Dell PowerEdge Server family includes various types of servers that include Tower servers
+Tower servers generally contain more disk drives bays and expansion card slots than other server form factors. The advantages of a tower server lie in its compact shape. Tower servers can be used in work areas which are not designed to contain servers. Its simplicity and robustness make the tower server an ideal place for a small company to begin using a server.
+, Rack servers
+A rack server is also called a rack-mounted server. Rack-mount servers are designed to save space when there are several servers in a confined area. Rack servers are generally more expensive. They are better suited to medium-sized businesses or micro-businesses.
+, and Modular Servers
+Modular servers are the latest development in the history of the different server types. Also defined as a server that is hosted with a dedicated chassis, including network and storage components.
+.
+Dell EMC PowerStore
+A modern storage appliance designed for the data era.
+PowerStore’s single architecture for block, file, and VMware vVols leverages the latest technologies to support an enterprise-class variety of traditional and modern workloads.
+From relational databases, to ERP and EMR apps, cloud native applications, and file-based workloads such as content repositories and home directories.
+Designed to leverage next-gen innovations such as end-to-end NVMe and dual port Intel® Optane™ solid state drives (SSDs) as Storage Class Memory (SCM).
+As capacity and performance may be scaled independently, each active PowerStore appliance can grow over to Petabytes of storage and multiple appliances can be clustered for greater performance.
+Dell EMC PowerMax
+Dell EMC PowerMax next generation enterprise storage delivers seamless cloud mobility to leverage agility and economics of cloud.
+Dell EMC PowerMax is that platform, which offers massive scalability in every possible dimension—performance, capacity, connectivity, LUNs/devices and superior data services.
+All with a future-proof architecture featuring end-to-end non-volatile memory express (NVMe), SCM, built-in machine learning, seamless cloud mobility and deep VMware integration.
+Dell EMC PowerMax delivers extreme efficiency with global inline deduplication and compression, delivering data reduction, space efficient snaps, and thin provisioning.
+Dell EMC Unity
+Dell EMC Unity XT All-Flash and Hybrid Flash arrays set new standards for storage with compelling simplicity, all-inclusive software, blazing speed, optimized efficiency, multi-cloud enablement.
+All in a modern NVMe-ready design – to meet the needs of resource-constrained IT professionals in large or small companies.
+Designed for performance, optimized for efficiency and built for hybrid cloud environments.
+These systems are the perfect fit for supporting demanding virtualized applications, deploying unified storage and addressing Remote-Office-Branch-Office requirements.
+Dell EMC PowerScale
+Dell EMC PowerScale is the next evolution of the OneFS – the operating system powering the industry’s leading scale-out NAS platform.
+The software-defined architecture of OneFS give simplicity at scale, intelligent insights and the ability to have any data anywhere it needs to be.
+Whether it is hosting file shares or home directories or delivering high performance data access for applications like analytics, video rendering and life sciences, PowerScale can seamlessly scale performance, capacity and efficiency to handle any unstructured data workload.
+PowerScale brings a new version of OneFS to our Isilon nodes as well as two new all-flash PowerScale nodes, that delivers application requirements like S3 protocol and performance needs like NVMe, from the edge to the cloud.
+The new PowerScale all flash platforms co-exist seamlessly in the same cluster with existing Isilon nodes to drive your traditional and modern applications.
+Dell EMC ECS: Dell EMC ECS is the leading object storage platform boasts unmatched scalability, performance, resilience, and economics.
+Dell EMC XtremIO: The purpose-built all-flash array is designed for this virtual era.
+VMware vSphere: VMware vSphere is the industry leading compute virtualization platform. vSphere provides an enterprise platform for both traditional applications as well as modern applications.
+
+Fault: Faults can be due to software bug, signal distortion, storage media error, server crash, network error, application time out, operator error, and physical damage to the hardware.
+
+Key Requirements for Fault Tolerance:
+-Elimination of single point of failure (SPOF)
+-Fault isolation
+-Fault recovery
+
+NIC Teaming: 
+-Groups NICs so that they appear as a logical NIC.
+-Provides network traffic failover in the event of a NIC/link failure.
+-Distributes network traffic across NICs.
+
+Switch Aggregation:
+-Combines two physical switches to make them appear as a single logical switch.
+-Distributes network traffic across all links from aggregated switches.
+-Continues network traffic flow through another switch if one switch fails.
+-Provides higher throughput than a single switch could provide.
+	-Improves node performance.
+
+Multipathing:
+-Enables a compute system to use multiple paths for transferring data to a storage device.
+-Enables failover by redirecting I/O from failed path to the available path.
+-Performs load balancing by distributing I/Os across paths.
+
+Fault Detection and Retry Logic
+A key mechanism in a highly available application design is to implement retry logic within a code to handle service that is temporarily down.
+When applications use other services, errors can occur because of temporary conditions such as intermittent service, infrastructure-level faults, or network issues. Very often this form of problem can be solved by retrying the operation a few milliseconds later, and the operation may succeed. The simplest form of transient fault handling is to implement this retry logic in the application itself.
+To implement this retry logic in an application, it is important to detect and identify that particular exception which is likely to be caused by a transient fault condition.
+A retry strategy must also be defined to state how many retries can be attempted before deciding that the fault is not transient and define what the intervals should be between the retries. The logic will typically attempt to execute the action(s) a certain number of times, registering an error, and utilizing a secondary service if the fault continues.    
+
+Backup Multiplexing
+Multiplexing allows backups of multiple client machines to send data to a single tape drive simultaneously. Multiplexing is useful when your tape drive throughput is faster than the rate at which data can be extracted from the source (client).
+Multiplexing may decrease backup time for large numbers of clients over slow networks, but it does so at the cost of recovery time. Restores from multiplexed tapes must pass over all non-applicable data.
+This action increases restore times. When recovery is required, demultiplexing causes delays in the restore. Multiplexing is primarily used in physical tape drives to keep it streaming and avoid the “shoe shining” effect.
+Note: Multistreaming
+Multistreaming is a process that divides the backup jobs into multiple sub-jobs (streams) that run simultaneously and sends data to the destination backup device.
+Multistreaming allows to use all of the available backup devices on the system by splitting the backup jobs into multiple jobs using all available tape devices.
+It will increase the overall backup throughput compared to the sequential method.
+Multistreaming is useful when performing large backup jobs, since it is more efficient to divide multiple jobs between multiple backup devices.
+
+Dell EMC NetWorker is a backup and recovery solution for mission-critical business applications in physical and virtual environments for on-premises and cloud.
+PowerProtect DP series appliances deliver powerful backup and recovery of all organization’s data, wherever it lives, using a single appliance.
+DD series enables organizations to protect, manage and recover data at scale across their diverse environments.
+
+Why do you need data deduplication:
+In a data center environment, a certain percentage of data, which is retained on a backup media is redundant. The typical backup process for most organizations consists of a series of daily incremental backups and weekly full backups. Daily backups are usually retained for a few weeks and weekly full backups are retained for several months. Because of this process, multiple copies of identical or slowly-changing data are retained on backup media, leading to a high level of data redundancy.
+A large number of operating systems, application files and data files are common across multiple systems in a data center environment. Identical files such as Word documents, PowerPoint presentations and Excel spreadsheets, are stored by many users across an environment. Backups of these systems will contain a large number of identical files. Additionally, many users keep multiple versions of files that they are currently working on. Many of these files differ only slightly from other versions, but are seen by backup applications as new data that must be protected.
+Due to this redundant data, the organizations are facing many challenges. Backing up redundant data increases the amount of storage needed to protect the data and subsequently increases the storage infrastructure cost. It is important for organizations to protect the data within the limited budget. Organizations are running out of backup window time and facing difficulties meeting recovery objectives. Backing up large amount of duplicate data at the remote site or cloud for DR purpose is also very cumbersome and requires lots of bandwidth.
+Data deduplication provides a solution for organizations to overcome these challenges in a backup and production environment. Deduplication is the process of detecting and identifying the unique data segments (chunk) within a given set of data to eliminate redundancy. Only one copy of the data is stored; the subsequent copies are replaced with a pointer to the original data.
+
+Key benefits of Data deduplication:
+-Reduces infrastructure costs: By eliminating redundant data from the backup, the infrastructure requirement is minimized. Data deduplication directly results in reduced storage
+ capacities to hold backup images. Smaller capacity requirements mean lower acquisition costs as well as reduced power and cooling costs.
+-enables longer retention periods: As data deduplication reduces the amount of content in the daily backup, users can extend their retention policies. This can have a significant 
+	benefit to users who currently require longer retention.
+-reduces backup window: Data deduplication eliminates redundant content of backup data, which results in backing up less data and reduced backup window.
+-reduces network bandwith requirement: By utilizing data deduplication at the client, redundant data is removed before the data is transferred over the network. This considerably reduces the network bandwidth required for sending backup data to remote site for DR purpose.
+
+
+Types of Replication
+Local replication helps to
+Replicate data within the same storage system (in case of remote replication) or the same data center (in case of local replication).
+Restore the data in the event of data loss or enables restarting the application immediately to ensure business continuity. Local replication can be implemented at compute, storage, and network.
+Remote replication helps to
+Replicate data to remote locations (locations can be geographically dispersed).
+Mitigate the risks associated with regional outages resulting from natural or human-made disasters.
+During disasters, the services can be moved (failover) to a remote location to ensure continuous business operation.
+Replicate the data to the cloud for DR purpose. Remote replication can also be implemented at compute, storage, and network.
+Data can be synchronously or asynchronously replicated.
+
+SnapVX
+TimeFinder SnapVX is a local replication solution with cloud scalable snaps and clones to protect your data. SnapVX solution:
+Dell EMC RecoverPoint provides continuous data protection for comprehensive operational and disaster recovery.
+imeFinder SnapVX is a local replication solution with cloud scalable snaps and clones to protect your data. SnapVX solution:
+
+Why Do We Need Data Archiving?
+What are the challenges of keeping fixed data in primary storage?
+Increasing consumption of expensive primary storage.
+High performance storage for less frequently accessed data.
+Risk of compliance breach.
+Increased data backup window and cost.
+
+Data Archiving and Its Benefits:
+Data archiving moves fixed data
+Data that is no longer actively accessed by users. It still however needs to be stored for business and regulatory requirements.
+ that is no longer actively accessed to a separate low-cost archive storage system for long term retention and future reference:
+Saves primary storage capacity.
+Reduces backup window and backup storage cost.
+Moves less frequently accessed data to lower cost archive storage.
+Preserves data for future reference and adherence to regulatory compliance.
+
+The archiving architecture consists of three key components:
+Archiving agent- It is software installed on the application and file servers. The agent is responsible for scanning the files and archiving them, based on the policy defined on the archive server (policy engine).
+Archive server- It is software installed on a server that enables administrators to configure policies for archiving data. Organizations set their own policies for qualifying data to be moved into archive storage. Policies can be defined based on file size, file type, or creation/modification/access time. Once the files are identified for archiving, the archive server creates an index for the files. By utilizing the index, users may search and retrieve their data.
+Archive storage- It stores the fixed data.
+
+Correlating Storage Tiering and Archive
+Storage tiering is a technique of establishing a hierarchy of storage types (tiers) and identifying the candidate data to relocate to the appropriate storage type to meet service level requirements at a minimal cost. Each storage tier has different levels of protection, performance, and cost.
+As the tier number reduces, the storage performance improves but the cost of storage increases which limits the usage of storage capacity. The higher the tier number, the higher can be the storage capacity due to its cost advantage.
+Archive storage is typically configured as the final tier or highest numbered tier in the storage tiering. Keeping frequently used data in lowered numbered tiers, called performance tiers, improves application performance.
+Moving less-frequently accessed data or fixed data to the highest numbered tier, called the archive tier, can free up storage space in performance tiers and reduce the cost of storage. 
+
+Application migration typically involves moving the application from one data center environment to another. Typically, the organization can move the application from 
+physical to virtual environment. In a virtualized environment, the application can also be moved from one hypervisor to another for various business reasons such as balancing workload for 
+improving performance and availability. In an application migration from a physical to virtual environment, the physical server running the application is converted into a virtual machine. This option usually requires a converter software that clones the data on the hard disk of the physical compute system and migrates the disk content (application, OS, and data) to an empty VM. After this, the VM is configured based on the physical compute system configuration and the VM is booted to run the application. Now-a-days the applications are deployed using containers, and it is easy to migrate the containers from one platform to another
+
+Software-defined Networking:
+A network component such as a switch or a router consists of a data plane
+The function of the data plane is to transfer the network traffic from one physical port to another by following rules that are programmed into the component.
+ and a control plane
+The function of the control plane is to provide the programming logic that the data plane follows for switching or routing of the network traffic.
+. These planes are implemented in the firmware of the network components.
+Software-defined networking (SDN) is the networking approach that enables an SDN software or controller to:
+	-Controls the switching and routing of the network traffic independent of the underlying network.
+	-Abstracts the physical details of the network components and separates the control plane functions from the data plane functions.
+	-Provides instructions for data plane to handle network traffic based on policies.
+	-Provides CLI and GUI for administrators to manage the network infrastructure and configure policies and APIs for external management tools and application to interact with the SDN controller.
+The common functions of SDN controller are:
+	-Discovery
+	-SDN controller interacts with network components to discover information on their configuration, topology, capacity, utilization, and performance.
+	-Network component management
+	-SDN controller configures network components to maintain interconnections among the components and isolate network traffic through virtual networks.
+	-Network flow management
+	
+Virtual Network:
+Virtual networks are software-defined logical networks that are created on a physical network.
+	-Virtual networks can be created by segmenting a single physical network into multiple logical networks.
+	-Multiple physical networks can also be consolidated into a single virtual network
+		A virtual network appears as a physical network to the compute and storage systems (called nodes) connected to it, because the existing network services are reproduced in a virtual network..
+	-Virtual networks are automatically or manually created, provisioned, and managed through the SDN controller.
+	-Virtual networks are isolated and independent of each other. Nodes with a common set of requirements can be functionally grouped in a virtual network.
+	-Organizations may create multiple virtual networks on a common network infrastructure for the use of different user groups or tenants.
+		-Enables isolation of network traffic between various user groups or tenants.
+		-Also span physical boundaries, allowing network extension and optimizing resource utilization across clusters and data centers.
+Common examples of virtual network are virtual LAN (VLAN), virtual extensible LAN (VXLAN), and virtual SAN (VSAN).
+
+A compute-based storage area network (SAN) is a:
+Software-defined SAN created from direct-attached storage.
+Located locally on the compute systems in a cluster.
+Creates a large block-based storage pool.
+A compute system that requires access to the block storage volumes runs a client program.
+The compute systems that contribute their local storage to the shared storage pool within the virtual SAN, run an instance of a server program.
+Owns the local storage and performs I/O operations as requested by a client from a compute system within the cluster.
+
+Orchestration refers to the automated arrangement, coordination, and management of various system or component-related tasks in an IT infrastructure to manage IT resources and provide services.
+Tasks are programmatically integrated and sequenced into orchestration workflows.
+
+What is Cloud Computing
+According to U.S. National Institute of Standards and Technology, Special Publication 800-145, “Cloud computing is a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, applications, and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction.”
+The cloud model is similar to utility services such as electricity, water, and telephone. When consumers use these utilities, they are typically unaware of how the utilities are generated or distributed. The consumers periodically pay for the utilities based on usage. Consumers simply hire IT resources as services from the cloud without the risks and costs associated with owning the resources.
+Cloud services are accessed from different types of client devices over wired and wireless network connections. Consumers pay only for the services that they use, either based on a subscription or based on resource consumption.The figure on the slide illustrates a generic cloud computing environment, wherein various types of cloud services are accessed by consumers from different client devices over different network types.  
+
+Essential Cloud Characteristics:
+-Rapid elasticity
+-On-Demand self-service
+-Resource pooling
+-Measured service
+-Broad network access
+
+
+Cloud Service models:
+Infrastructure as a Service
+	-Provides capability to the consumer to hire infrastructure components such as servers, storage, and network.
+	-Enables consumers to deploy and run software, including OS and applications.
+	-Pays for infrastructure components usage, for example, Storage capacity, CPU usage, etc.
+Platform as a Service (PaaS)
+	-Capability provided to the consumer to deploy consumer-created or acquired applications on the provider’s infrastructure.
+	-Consumer has control over:
+		-Deployed applications.
+		-Possible application hosting environment configurations.
+	-Consumer is billed for platform software components:
+		-OS, Database, Middleware.
+Software as a service:
+	-Capability provided to the consumer to use provider’s applications running in a cloud infrastructure.
+	-ApplicationDatabaseProgramming FrameworkOSComputeStorageProvider's ResourcesNetworkSaaS ExampleSalesforce.comEMC MozyGoogle AppsMicrosoft Office 365
+	-Complete stack including application is provided as a service.
+	-Application is accessible from various client devices, for example, via a thin client interface such as a Web browser
+	-Billing is based on the application usage.
+	
+Cloud Deployment Models:
+Public Cloud:
+-IT resources are made available to the general public or organizations and are owned by the cloud service provider.
+Private Cloud:
+-Cloud infrastructure is operated solely for one organization and is not shared with other  organizations. This cloud model offers the greatest level of security and control.
+Multi Cloud:
+-The multi-cloud approach is taken to meet business demands if no single cloud model can suit the various requirements and workloads.
+	Some application workloads run better on one cloud platform while other workloads achieve higher performance and lower cost on another one.
+	The wide variety of business requirements result in a need for various cloud offerings. For example, one might use Amazon EC2 for computing and Microsoft Azure for data lake storage while leveraging Google Cloud SQL.
+	Cost optimization, availability, and performance requirements are other factors contributing to selection of multiple cloud offerings.
+	Some organizations also pursue multi-cloud strategies for data sovereignty or regulatory reasons. Certain laws, regulations and organization policies require enterprise data to physically reside in certain locations.
+Community cload On-premise:
+-One or more participant organizations provide cloud services that are consumed by the community.
+Community Cloud - Externally Hosted:
+-IT resources are hosted on the premises of the external cloud service provider and not within the premises of any of the participant organizations.
+Hybrid Cloud:
+-IT resources are consumed from two or more distinct cloud infrastructures (private, community, or public).
+
+What is Big Data?
+Big Data represents the information assets whose high volume, high velocity, and high variety require the use of new technical architectures and analytical methods to gain insights and derive business value.
+The definition of Big Data has three principal aspects:
+-Characteristics of Data: Apart from its considerable size (volume), the data is generated rapidly (velocity) and is highly complex as it comes from diverse sources (variety). Nearly 80-90 percent of the data getting generated is unstructured data.
+-Data Processing needs: 
+	-Highly-scalable architecture for efficient storage and new and innovative technologies and methods for programming and processing to realize business benefits.
+	-Use of platforms such as distributed processing, massively-parallel processing, machine learning, and so on.
+	-New analytical and IT skills required along with business and domain knowledge in a complex data-centric business environment.
+Business Value: 
+-Big Data has tremendous business importance to organizations and even to the advancement on society.
+-Proper analysis of big data will help to make better business decisions and add value to business.
+-Big Data analytics has many applications spanning numerous industry sectors and scientific fields.
+
+Characteristics of Big Data:
+-Volume
+	-“Big” in Big Data refers to the massive volumes of data.
+	-Growth in data of all types such as transaction-based data stored over the years, sensor data, and unstructured data streaming in from social media.
+	-Growth in data is reaching Petabyte—and even Exabyte—scales.
+	-Requires substantial cost-effective storage, but also gives rise to challenges in data analysis.
+-Velocity
+	-Refers to the rate at which data is produced and changes, and how fast the data must be processed to meet business requirements.
+	-Real-time or near real-time analysis of the data is a challenge for many organizations.
+		-For example: real-time face recognition for screening passengers at airports.
+-Variety
+	-Variety (also termed as “complexity”) refers to the diversity in the formats and types of data.
+	-Data is generated by numerous sources in various structured and unstructured forms. New insights are found when these various data types are correlated and analyzed.
+	-Pertains to challenge of managing, merging, and analyzing different varieties of data in a cost-effective manner.
+	-The combination of data from a variety of data sources and in a variety of formats is a key requirement in Big Data analytics.
+		-For example: Combining a large number of changing records of a particular patient with various published medical research to find the best treatment.
+-Variability
+	Variability (unlike variety) refers to the constantly changing meaning of data, particularly when data collection and analysis involve Natural Language Processing.
+		-For example, natural language search and analyzing social media posts require interpretation of complex and highly-variable grammar. The inconsistency in the meaning of data gives rise to challenges related to gathering the data and in interpreting its context.
+-Veracity
+	-Refers to the reliability and accuracy of data. Accuracy of analysis depends on the veracity of the source data.
+	-Establishing trust in Big Data presents a major challenge because as the variety and number of sources grow, the likelihood of noise and errors in the data increases.
+	-Significant effort goes into cleaning data to remove noise and errors, and to produce accurate data sets before analysis can begin.
+		-For example, a retail organization may have gathered customer behavior data from across systems to analyze product purchase patterns and predict the purchase intent.
+Value
+	-Refers to both the cost-effectiveness and the business value derived from the use of Big Data analytics technology.
+	-Many organizations have maintained large data repositories such as data warehouses, managed non-structured data, and carried out real-time data analytics for many years.
+
+
+Big Data Protection Challenges
+	-Protecting a big data environment requires new strategies about how to use the existing tools, and adopting new technologies that help in protecting the data more efficiently.
+	-Need to protect massive volumes of data which exceeds the capabilities of traditional data protection solutions.
+	-Hard to determine what data needs to be protected.
+	-More data may affect the service level agreements.
+	-Requires seamless integration of data repository (data lake) with  data protection software.
+	-Difficult to protect the data within budget.
+	
+Data Security:
+Data is an organizations most valuable asset. Organizations data:
+Includes intellectual property, personal identities, and financial transactions.
+Requires protection against the events such as component failures, disaster, and security attacks.
+Requires protection from unauthorized access, unauthorized modification, and unauthorized deletion.
+Data security includes a set of practices that protect data and information systems from unauthorized disclosure, access, use, destruction, deletion, modification, and disruption.
+Involves implementing various kinds of safeguards or controls in order to lessen the risk of an exploitation or a vulnerability in the information system.
+Deploys various tools within their infrastructure to protect the asset such as compute, storage, and network.	
+
+The two key drivers for organization’s data security are Confidentiality, Integrity, and Availability (CIA); and Governance, Risk, and Compliance (GRC) requirements.
+
+Governance:
+Governance determines the purpose, strategy, and operational rules by which companies are directed and managed.
+Based on the company’s business strategy and driven by the Board of Directors.
+Business strategy includes legal, HR, finance, and the office of the CEO.
+IT governance main objective is to determine the results to achieve the IT's strategic goals.
+Leaders monitor, evaluate, and direct IT management to ensure IT effectiveness, accountability, and compliance.
+Roles and responsibilities must be clearly defined such as:
+Who is responsible for directing, controlling, and executing decisions?
+What information is required to make the decisions.
+How exceptions will be handled.
+Defines policy that determines whether the data should be protected either on-premise or on the cloud.
+
+Risk:
+A systematic process of assessing its assets, placing a realistic valuation on each asset, and creating a risk profile that is rationalized for each information asset across the business.
+Involves identification, assessment, and prioritization of risks.
+There are four key steps of risk management that an organization must perform before offering resources or services to the users.
+Steps
+Description
+Risk Identification
+Identifies source of threats that give rise to risk.
+Should be performed before building an IT infrastructure.
+Risk Assessment
+Determines the likelihood of a risk.
+Helps to identify appropriate controls.
+Risk Mitigation
+Involves planning and deploying security mechanisms.
+Helps mitigate risks/minimize impact.
+Monitoring
+Involves continuous observation of existing risks.
+Ensures proper control of security mechanisms.
+
+An act of adhering to, and demonstrating adherence to, external laws and regulations as well as to corporate policies and procedures.
+There are primarily two types of policies controlling IT operations in an enterprise that require compliance: internal policy compliance and external policy compliance.
+Compliance management activities include:
+Periodic reviews of compliance enforcement.
+Identifying deviations and initiating corrective actions
+
+The threats in the data protection environment may exist at data source, protection application and protection storage, and data management domain.
+Security threats at data source involves unauthorized access to primary storage, business application, and hypervisor that impact CIA.
+Threat includes gaining access to primary storage through application, file system, or a database interface, and modifying or deleting the files residing on primary storage.
+Security threats to protection application includes unauthorized access to protection applications such as backup, replication, and archiving.
+Also includes security threats to protection storage which could be on-premise or in the cloud.
+Major threat is that an attacker may gain access to the backup application, and the attacker can recover the data to an unauthorized destination.
+Security threats in management domain involves unauthorized access to management application which can enable an attacker to carry out the attack by modifying the system configurations.
+
+Firewall:
+A firewall is a security control designed to examine data packets traversing a network and compare them to a set of filtering rules
+A rule may use various filtering parameters such as source address, destination address, port numbers, and protocols.
+.
+Rules can be set for both the incoming and the outgoing traffic.
+Effectiveness of a firewall depends on how robustly and extensively the security rules are defined.
+Packets that are not authorized by a filtering rule are dropped and are not allowed to continue to the requested destination.
+Can be deployed at the network, compute system, and hypervisor levels.
+Can be either physical
+A physical firewall is a device that has custom hardware and software on which filtering rules can be configured. Physical firewalls are deployed at the network level.
+ or virtual
+A virtual firewall is a software that runs on a hypervisor to provide traffic filtering service. Virtual firewalls give visibility and control over virtual machine traffic and enforce policies at the virtual machine level.
+.
+A demilitarized zone is a control to secure internal assets while allowing Internet-based access to selected resources.
+In a demilitarized zone environment, servers that need Internet access are placed between two sets of firewall.
+Servers in the demilitarized zone may or may not be allowed to communicate with internal resources.
+Application-specific ports such as those designated for HTTP or FTP traffic are allowed through the firewall to the demilitarized zone servers.
+No Internet-based traffic is allowed to go through the second set of firewall and gain access to the internal network.
+
+Intrusion detection is the process of detecting events that can compromise the confidentiality, integrity, or availability of IT resources.
+Intrusion Detection System (IDS)
+A security tool that automates the detection process. An IDS generates alerts, in case anomalous activity is detected.
+ and Intrusion Prevention System (IPS)
+A tool that has the capability to stop the events after they have been detected by the IDS.
+ are the two controls usually work together and are generally referred to as intrusion detection and prevention system (IDPS).
+The key techniques used by an IDPS to identify intrusion in the environment are:
+Signature-based detection
+IDPS relies on a database that contains known attack patterns or signatures, and scans events against it.
+Anomaly-based detection
+
+Zoning is an Fibre Channel (FC) switch-based security control that:
+Enables node ports connected to an FC SAN to be logically segmented into groups and communicate with each other within the group.
+Provides access control, along with other access control mechanisms such as LUN masking.
+Provides control by restricting the access only to the members in the same zone to establish communication with each other.
+Zoning can be categorized into three types:
+WWN zoning
+Port zoning
+Mixed zoning
+
+Lun Masking:
+LUN masking is the storage system-based security control that is used to:
+Protects against unauthorized access to LUNs of a Storage System.
+Grants LUN access only to the authorized hosts.
+Consider a Storage System with two LUNs that store data of the HR and finance departments as shown in the image.
+Without LUN masking, both the departments can easily see and modify each other’s data, posing a high risk to data integrity and security.
+With LUN masking, LUNs are accessible only to the designated hosts.
+
+
+Best Practice Against Cyber Attacks
+
+Cyber-attacks have become a common occurrence. Reports of companies that have experienced IT infrastructure security breaches are on the rise. There is a growing concern that the cyber attacks can lead to the destruction of mission critical data and held hostage for ransom.
+Backup of data is the most important and effective way of combating ransomware.
+The data protection best practice approach is to:
+Keep the backup copies offline, where cyber attacks cannot access the secure copies.
+Keep security software up to date on latest definitions of virus and malware.
+Keep operating systems and software updated with security patches.
+Educate employees to be aware of links or attachments in suspicious email messages.
+
+Cyber Recovery Architecture
+True data protection emphasizes keeping an isolated copy of your critical data such as essential applications and intellectual property off the network.
+Cyber recovery architecture:
+Maintains critical business data and technology configurations in a secure, air-gapped 'vault' environment that can be used for recovery or analysis.
+Isolates data from an unsecure system or network and ensure an uncompromised copy always exists.
+Creates point-in-time (PIT) retention-locked copies that can be validated and then used for recovery of the production system.
+Policies
+What, where, when and how﻿ data is secured in the vault.
+ and retention locks make part of the architecture.
+The image shows the basic Synch-Copy-Lock operation of data protection and vaulting process.
+
+
+Examples of CI attribute are the CI’s name, manufacturer name, serial number, license status, version, description of modification, location, and 
+inventory status (for example, on order, available, allocated, or retired). The inter-relationships among CIs in a data protection environment commonly 
+include service-to-user, virtual storage pool-to-service, virtual storage system-to-virtual storage pool, physical storage system-to-virtual storage system, 
+and data center-to geographic location. All information about CIs is usually collected and stored by the discovery tools in a single database or in multiple 
+autonomous databases mapped into a federated database called a configuration management system (CMS). Discovery tools also update the CMS when new CIs are 
+deployed or when attributes of CIs change. CMS provides a consolidated view of CI attributes and relationships, which is used by other management processes 
+for their operations. For example, CMS helps the security management process to examine the deployment of a security patch on VMs, the problem management to 
+resolve a remote replication issue, or the capacity management to identify the CIs affected on expansion of a virtual storage pool.
+

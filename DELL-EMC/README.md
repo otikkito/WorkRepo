@@ -30,6 +30,12 @@ View certs in DDOS: adminacces certificate show
 
 Show password requirements in DDOS:  user password strength show
 
+-----------------------------------
+
+There are three interfaces that can be used to administer a PowerProtect DD system:
+-Command Line Interface (CLI)
+-The DD System Manager (DDSM) user interface (web interface)
+-The PowerProtect DD Management Center (DDMC) user interface
 
 -----------------------------------
 

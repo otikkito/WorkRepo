@@ -43,6 +43,30 @@ There are three interfaces that can be used to administer a PowerProtect DD syst
 -----------------------------------
 
 
+#net option show
+
+Currently Set Options:
+
+"ethtool.coalesce.tx-usecs.eth2a" is set to "4".
+
+"ethtool.offload.tso.ethMa" is set to "on".
+
+"net.ipv4.tcp_congestion_control" is set to "bic".
+
+"net.ipv4.tcp_keepalive_intvl" is set to "30 ".
+
+"net.ipv4.tcp_keepalive_probes" is set to "9 ".
+
+"net.ipv4.tcp_keepalive_time" is set to "300 ".
+
+"net.ipv4.tcp_rmem" is set to "4096 (min) 1048576 (default) 16777216 (max) ".
+
+"net.ipv4.tcp_wmem" is set to "4096 (min) 1048576 (default) 16777216 (max) ".
+
+
+-----------------------------------
+
+
 Dell /EMC data domain: https://en.wikipedia.org/wiki/Dell_EMC_Data_Domain
 
 

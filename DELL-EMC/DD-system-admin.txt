@@ -487,4 +487,183 @@ reset             scan_scsi_err     sfs_dump          showmount         slcolor 
 ssh               ssick             ssidb             sumck             sysparam          tcp_connect_info  tcpdump           tdbdump           telnet            tethereal         threshold
 top               tracepath         traceroute        upgrade           view              vtcck             show
 
+---
+SE@DD7200## se help
+Invalid command "se help", showing help:
 
+Commands matching "se":
+  se arp <args>                        Manipulate the system ARP cache
+  se arping <args>                     Check for other systems at the mac
+                                       level
+  se check-ecc                         Check ECC errors now
+  se chmod <permissions> <filename>    Modify the permissions of the specified
+                                       file
+  se chown <ownership> <filename>      Modify the ownership of the specified
+                                       file
+  se cifs net <net-args>               Run net for CIFS
+  se cmc_dump <args>                   CM (Container Management) container
+                                       dump program
+  se cmck <args>                       CM (Container Management) layer check
+                                       program
+  se cmdb <args>                       CM (Container Management) layer debug
+                                       program
+  se cmmap <args>                      CM (Container Management) layer mapping
+                                       container program
+  se cmstat <args>                     CM (Container Management) layer stat
+                                       program
+  se cxgbtool <args>                   Use cxgbtool to control Chelsio's 10GbE
+                                       driver
+  se dd_aclutil [<dd_aclutil-args>]    CIFS ACL Utility
+  se dd_raidtool <args>                Run dd_raidtool
+  se dd_xcacls [<dd_xcacls-args>]      Get/Set CIFS ACL(s)
+  se debug-level set <0-99> module {sms | dd_mdtagd}
+                                       Set debug level for SMS and MDTAG
+                                       logging
+  se dhclient <args>                   Run dhclient6
+  se disk port reset <hba port name>   Reset hba port name
+  se enclosure reset stats <enclosure id> <controller id>
+                                       Reset enclosure's controller statistics
+  se enclosure show {stats <enclosure id> |
+                detailed-status <enclosure id> | detailed-stats <enclosure id>}
+                [and-reset]
+                                       Show enclosure status or stats
+  se ethtool <args>                    Get network driver configuration and
+                                       statistics
+  se fcportdiags <options> <port_index>
+                                       Run fcportdiags
+  se findfp <args>                     Program to find fingerprints
+  se firmware show all                 Display firmware information of all
+                                       devices in the system
+  se fwcheck <hostname | address>      Check for firewall interference
+  se grep <grep-args>                  Run grep
+  se ifstat {-h | -f <k|K|m|M> |
+                -i <list of interfaces in quotes Ex:'ethx,ethy,ethz'>}
+                {interval}{count}
+                                       Get ethernet port stats
+  se indict list                       list the persistent indictment
+  se indict remove <id>                remove the persistent indictment
+  se ip <args>                         Run ip
+  se iperf <args>                      Run iperf
+  se iptables <args>                   run the iptables command with the
+                                       arguments provided
+  se ipv6 <enable|disable|status>      To Enable or Disable the ipv6 addresses
+                                       on all interfaces
+  se lfd show                          Show Latent Fault Detection IP info
+  se lldp show stats [detailed]        Show information gained from LLDP
+                                       packets on all the enabled interfaces
+  se ls <ls-args>                      List directory contents
+  se lspci <args>                      Get ifnormation about all PCI buses and
+                                       devices connected to them
+  se mdtag_tool <args>                 Command for mainpulating MDTAG objects
+  se mtr <args>                        Run mtr, which combines the
+                                       functionality of the traceroute and
+                                       ping
+  se ndisc6 <args>                     Run ndisc6
+  se net filter add [seq-id <n>]
+                operation {allow | block}
+                [protocol {tcp [ports <port>] [except-ports <port>]
+                [src-ports <port>] [except-src-ports <port>]|
+                                udp [ports <port>] [except-ports <port>]
+                                [src-ports <port>] [except-src-ports <port>]|
+                                iana-protocol}]
+                [clients {<host-list> | <ipaddr-list}]
+                [except-clients {<host-list> | <ipaddr-list}]
+                [interfaces {<ifname-list> | <ipaddr-list}]
+                [except-interfaces {<ifname-list> | <ipaddr-list}]
+                [ipversion {ipv4 | ipv6}]
+                                       add a set of rules to the iptables, no
+                                       restriction on ports
+  se net filter delete {<seq-id> | all}
+                [ipversion {ipv4 | ipv6}]
+                                       Delete one net filter command or all of
+                                       them
+  se net filter reset default-inbound
+                                       Set the chain policy to the default:
+                                       Block
+  se net filter set default-inbound {allow | block}
+                                       Set the policy for the INPUT chains
+  se net route show tables [<table-name-list> |
+                ipversion {ipv4 | ipv6}
+                                       Show the kernel IP routing tables using
+                                       SMS
+  se net show resolvconf               Display DNS and searchdomain set in
+                                       /etc/resolv.conf
+  se net show sfp [interface <physical-ifname>]
+                                       Display SFP details of nic interface
+  se nslookup <args>                   Query Internet name servers
+                                       interactively
+  se nvsfile <args>                    NVS (Non Volatile State) magic
+                                       fixer-upper
+  se ps [<ps-args>]                    Report process status
+  se qosstats                          Get QoS statistics
+  se scan_scsi_err <args>              Scan SCSI errors in logs
+  se sfs_dump [-v | -h | -e | -c | -C | -q | [-B | -l] dump-file |
+                -M mask | -s secs] <sfs-file> ...
+                                       dump detailed SEGFS file space
+                                       information
+  se showmount [-adehv] [--all] [--directories] [--exports]
+                [--help] [--version] [<host>]
+                                       Show mount information for an NFS
+                                       server
+  se slcolor <args>                    Storage Layer color report tool
+  se slfsck <args>                     Storage Layer check program
+  se slfsdb <args>                     Storage Layer filesystem debug program
+  se slls <args>                       Storage Layer variant of the ls command
+  se slmap <args>                      Storage Layer file mapping command
+  se sms configuration-block start command-type {all | set}
+  [timeout <mins>] [scope {local | global}]
+                                       Block all or a subset of SMS jobs
+  se sms configuration-block status    Show SMS block status
+  se sms configuration-block stop      Remove the block and start accepting
+                                       SMS jobs
+  se sms remote-access disable         Disable SMS remote access
+  se sms remote-access enable          Enable SMS remote access
+  se sms remote-access status          Show status of SMS remote access
+  se sms restart                       Restart SMS
+  se sms show stats                    Show SMS job statistics
+  se ss_index_scan <args>              SSI (Seg Store Index) layer scan
+                                       program
+  se ssh <args>                        Run ssh
+  se ssick <args>                      SSI (Seg Store Index) layer check
+                                       program
+  se ssidb <args>                      SSI (Seg Store Index) layer debug
+                                       program
+  se sumck <args>                      Summary Vector check program
+  se sysparam reset <param_name>       Reset system parameter to default
+  se sysparam set <param_name=value>   Set system parameter value
+  se sysparam show <param_name | all>
+                                       Show system parameters
+  se tcp_connect_info                  Use tcp_connect_info to get
+                                       /proc/net/ddr_tcp & /proc/net/ddr_tcp6
+                                       external connections
+  se tcpdump <args>                    Run tcpdump
+  se tdbdump <args>                    Run tdbdump
+  se telnet <args>                     Run telnet
+  se tethereal <args>                  Run network capture for CIFS
+                                       translation
+  se threshold reset component <name>
+                                       Reset component correctable error
+                                       threshold
+  se threshold set component <name>
+                { [warning-level <value>] [ critical-level <value> ]
+                [ leak-rate <value> ] | disable}
+                                       Set warning level threshold, critical
+                                       level threshold, leak rate, or disable
+                                       threshold for correctable errors
+  se threshold show [ component <name> ] { setting | status }
+                                       Show correctable error threshold
+                                       setting or status
+  se top <args>                        Display top CPU processes
+  se tracepath <args>                  Run tracepath
+  se traceroute <args>                 Run traceroute
+  se upgrade honor {all|version-check|precheck|rollback|kexec}
+                                       honor upgrade registries
+  se upgrade ignore {version-check|precheck|rollback|kexec}
+                                       ignore upgrade registries
+  se upgrade show                      Show the status of the upgrade
+                                       registries
+  se view <filename>                   View (using less) any file
+  se vtcck [options] <tapename>        Run vtcck
+
+SE@DD7200##
+----

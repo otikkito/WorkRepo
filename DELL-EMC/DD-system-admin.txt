@@ -476,3 +476,15 @@ Commands matching "autosupport":
 
 -----------------------------------------------------------------------------
 
+SE mode commands:
+
+SE@DD7200## se
+arp               arping            check-ecc         chmod             chown             cifs              cmc_dump          cmck              cmdb              cmmap             cmstat
+cxgbtool          dd_aclutil        dd_raidtool       dd_xcacls         debug-level       delete            dhclient          disk              enclosure         ethtool           fcportdiags
+findfp            firmware          fwcheck           grep              ifstat            indict            ip                iperf             iptables          ipv6              lfd
+lldp              ls                lspci             mdtag_tool        mtr               ndisc6            net               nslookup          nvsfile           ps                qosstats
+reset             scan_scsi_err     sfs_dump          showmount         slcolor           slfsck            slfsdb            slls              slmap             sms               ss_index_scan
+ssh               ssick             ssidb             sumck             sysparam          tcp_connect_info  tcpdump           tdbdump           telnet            tethereal         threshold
+top               tracepath         traceroute        upgrade           view              vtcck             show
+
+

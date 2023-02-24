@@ -80,3 +80,5 @@ Network troubleshooting: https://access.redhat.com/solutions/518893
 Serial Attached SCSI: https://en.wikipedia.org/wiki/Serial_Attached_SCSI
 
 Data deduplication: https://en.wikipedia.org/wiki/Data_deduplication
+
+Retention lock: https://www.dell.com/support/kbdoc/en-us/000079803/data-domain-retention-lock-frequently-asked-questions-faq

@@ -82,3 +82,65 @@ Serial Attached SCSI: https://en.wikipedia.org/wiki/Serial_Attached_SCSI
 Data deduplication: https://en.wikipedia.org/wiki/Data_deduplication
 
 Retention lock: https://www.dell.com/support/kbdoc/en-us/000079803/data-domain-retention-lock-frequently-asked-questions-faq
+
+
+===========================================================================================================================
+
+Job Posting
+
+Technical Support Engineer
+
+At Dell Technologies, world-class service doesn’t end when a customer purchases our innovative products. Our Technical Support team is there for them whenever they need help – by phone or email, online and on social media. No matter how complex the challenge, we rise to it. We answer questions about the installation, operation, configuration, customization and use of Dell Technologies products. For critical matters, we use our systems to provide remote diagnostic technical support. If there’s an issue with a customer’s product, we’ll analyze it, identify the cause, recommend a solution and document the problem.
+
+Join us as a Data Domain Technical Support Engineer on our Product Services team in Remote Utah to do the best work of your career and make a profound social impact.
+
+
+What you’ll achieve
+
+You will act as a remote customer advocate to champion specific customer needs in collaboration with field team.
+You will apply technical knowledge to analyze and use highly technical troubleshooting tools and content and analytical practices; uses operational and diagnostic procedures to diagnose and resolve issues in unique and often complex customer environments.
+
+As a 24X7X365 organization, shift work, holidays, weekends and on-call responsibilities may be required.
+You will assess when it is necessary to engage or escalate to more senior resources to resolve more complex issues.
+You will contribute and develop knowledge-based articles; may perform senior or expert level tasks for assigned products and skills; prepares articles for other TSEs and/or customers regarding technical solutions.
+
+You will:
+
+Effectively communicate procedural and technical issues to internal and external customers in a fast paced and customer critical environment.
+Interface directly with customers at different stages of problem resolution process including understanding issues customers are facing, communicating plans for resolution, explaining developments, and conveying resolution.
+Maintain a closed-loop" communication style that ensures proper and consistent documentation in service request case notes; assuring all appropriate individuals are notified of ongoing issues and problem resolution status".
+Manage own schedule of cases, which includes determining priority levels and negotiating and setting expectations with customers.
+Validate technical information and issues early warning and disseminates information as needed.
+
+
+Take the first step towards your dream career
+Every Dell Technologies team member brings something unique to the table. Here’s what we are looking for with this role:
+
+Essential Requirements
+
+Customer focused
+Customer Service skills
+ Ability to work in a high-pressure environment
+Troubleshooting skills
+Understanding of Dell Technology's products and their value added to the customer
+
+
+Desirable Requirements
+
+Typically requires 2+ years of related experience in a professional role with a Bachelor’s degree.
+Advanced degree without experience; or equivalent experience.
+ 
+
+ 
+
+Jessica Hawkins
+
+Senior Recruiter, Talent Acquisition
+
+Dell | Global Talent Acquisition
+
+Mobile: 810-588-3586
+
+Jessica.Hawkins@Dell.com
+
+ 

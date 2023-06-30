@@ -32,6 +32,10 @@ Show password requirements in DDOS:  user password strength show
 
 -----------------------------------
 
+BS Information Technology: https://catalog.purdueglobal.edu/undergraduate/business-information-technology/information-technology-bs/#degreeplantext
+
+-----------------------------------
+
 There are three interfaces that can be used to administer a PowerProtect DD system:
 
 -Command Line Interface (CLI)

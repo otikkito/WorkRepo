@@ -148,3 +148,14 @@ Mobile: 810-588-3586
 Jessica.Hawkins@Dell.com
 
  
+-------------------------------------------------------------------------
+
+Retention lock compliance mode meets regulatory standards:
+The list of regulatory standards that retention lock compliance mode meets includes the following:     
+SEC 17a-4(f)
+CFTC Rule 1.31b
+FDA 21 CFR Part 11
+Sarbanes-Oxley Act
+IRS 98025 and 97-22
+ISO Standard 15489-1
+MoREQ2010

@@ -87,6 +87,7 @@ Data deduplication: https://en.wikipedia.org/wiki/Data_deduplication
 
 Retention lock: https://www.dell.com/support/kbdoc/en-us/000079803/data-domain-retention-lock-frequently-asked-questions-faq
 
+MTU size performance impacts : https://www.ibm.com/docs/en/aix/7.2?topic=tuning-mtu-size-performance-impacts
 
 ===========================================================================================================================
 

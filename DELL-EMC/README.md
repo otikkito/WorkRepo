@@ -168,3 +168,104 @@ IRS 98025 and 97-22
 ISO Standard 15489-1
 
 MoREQ2010
+
+-------------------------------------------------------------------------
+
+NICE KNOWLEDGE, SKILLS, AND ABILITIES
+
+Knowledge of computer networking concepts and protocols, and network security methodologies.
+
+Knowledge of risk management processes (e.g., methods for assessing and mitigating risk).
+
+Knowledge of laws, regulations, policies, and ethics as they relate to cybersecurity and privacy.
+
+Knowledge of cybersecurity and privacy principles.
+
+Knowledge of cyber threats and vulnerabilities.
+
+Knowledge of specific operational impacts of cybersecurity lapses.
+
+Knowledge of information technology (IT) security principles and methods (e.g., firewalls, demilitarized zones, encryption).
+
+Knowledge of local area and wide area networking principles and concepts including bandwidth management.
+
+Knowledge of measures or indicators of system performance and availability.
+
+Knowledge of performance tuning tools and techniques.
+
+Knowledge of server and client operating systems.
+
+Knowledge of systems administration concepts.
+
+Knowledge of the enterprise information technology (IT) architecture.
+
+Knowledge of the type and frequency of routine hardware maintenance.
+
+Knowledge of Virtual Private Network (VPN) security.
+
+Knowledge of file system implementations (e.g., New Technology File System [NTFS], File Allocation Table [FAT], File Extension [EXT]).
+
+Knowledge of virtualization technologies and virtual machine development and maintenance.
+
+Knowledge of organizational information technology (IT) user security policies (e.g., account creation, password rules, access control).
+
+Knowledge of system administration, network, and operating system hardening techniques.
+
+Knowledge of network security architecture concepts including topology, protocols, components, and principles (e.g., application of defense-in-depth).
+
+Knowledge of Personally Identifiable Information (PII) data security standards.
+
+Knowledge of Payment Card Industry (PCI) data security standards.
+
+Knowledge of Personal Health Information (PHI) data security standards.
+
+Knowledge of transmission records (e.g., Bluetooth, Radio Frequency Identification (RFID), Infrared Networking (IR), Wireless Fidelity (Wi-Fi). paging, 
+cellular, satellite dishes, Voice over Internet Protocol (VoIP)), and jamming techniques that enable transmission of undesirable information, or prevent installed systems from operating correctly.
+
+Knowledge of systems engineering theories, concepts, and methods.
+
+Knowledge of system/server diagnostic tools and fault identification techniques.
+
+Knowledge of operating system command-line tools.
+
+Knowledge of network protocols such as TCP/IP, Dynamic Host Configuration, Domain Name System (DNS), and directory services.
+
+Knowledge of principles and methods for integrating system components.
+ 
+NICE FRAMEWORK TASKS
+
+Conduct functional and connectivity testing to ensure continuing operability.
+
+Design group policies and access control lists to ensure compatibility with organizational standards, business rules, and needs.
+
+Develop and document systems administration standard operating procedures.
+
+Maintain baseline system security according to organizational policies.
+
+Manage accounts, network rights, and access to systems and equipment.
+
+Plan, execute, and verify data redundancy and system recovery procedures.
+
+Provide ongoing optimization and problem-solving support.
+
+Install, update, and troubleshoot systems/servers.
+
+Check system hardware availability, functionality, integrity, and efficiency.
+
+Conduct periodic system maintenance including cleaning (both physically and electronically), disk checks, routine reboots, data dumps, and testing.
+
+Comply with organization systems administration standard operating procedures.
+
+Implement and enforce local network usage policies and procedures.
+
+Manage system/server resources including performance, capacity, availability, serviceability, and recoverability.
+
+Monitor and maintain system/server configuration.
+
+Oversee installation, implementation, configuration, and support of system components.
+
+Diagnose faulty system/server hardware.
+
+Perform repairs on faulty system/server hardware.
+
+Troubleshoot hardware/software interface and interoperability problems.

@@ -1,0 +1,152 @@
+If you ever have any questions related to DDVE or just in General "Srihari Selvaraj" is and excellent resource and is always willing to
+ discuss Data Domain. I mentioned you to him and he said give you his name. We just call him Sri
+
+-----------------
+Server work in progress: https://www.dell.com/en-us/shop/cty/pdp/spd/poweredge-t550/pe_t550_15308_vi_vp?cartitemid=d79e5c33-ffff-4904-ba25-5a4fe64fe788&ref=cartconfigedit&configurationid=a349dd39-4ce3-48e4-ab87-14f3372d15de
+Software and tech support: https://www.trustedtechteam.com/
+-----------------
+
+shopping list:
+-server with :idrac, raid, Nvme( novolatile memory),  
+-windows server
+-windows 10 
+-Vmware ESXi
+-FIND OUT ABOUT VIDEO PORT
+-FIND OUT HOW TO GET SERVER ON HOME NETWORK
+-FIND OUT IF MEMORY IS ECC
+-----
+uses of server:
+*home virtual lab
+*host virtual website (Linux and Windows)
+*
+-----
+How to install Vmware vSphere Hypervisor 8.0: https://youtu.be/FlOJh8hesqA
+-----
+@@@Key for vmware homelab: JM284-0TK9L-P83GC-031HM-1J1NL
+
+DDVE Install Guide
+https://www.dell.com/support/manuals/en-us/dd-os-7.7/dd_p_ddos_7.7_admin_guide/logging-in-with-a-user-name-and-password?guid=guid-e1add643-b70a-4d01-83e5-c303797b0055&lang=en-us
+----
+HOW TO CONNECT MULTIPLE INTERNET CONNECTIONS IN HOME LAN
+Force bind IP: https://youtu.be/_Yd-zfIOqVQ
+@@@@@@@Multiple Gateway: https://whatvwant.com/lan-multiple-default-network-gateway/#:~:text=How%20to%20Configure%20LAN%20with%20multiple%20default%20gateways,first%20network%E2%80%99s%20default%20gateway%20IP%20address.%20More%20items
+----
+@@@@@DDVE Download: https://www.dell.com/en-lr/dt/software-downloads/index.htm#collapse=0&tab0=1&tab1=0&tab2=0&tab3=0&tab4=0
+@@@@@DDVE site: https://www.google.com/url?q=https://www.dell.com/en-us/shop/productdetailstxn/dell-emc-ddve-subscription&sa=D&source=calendar&usd=2&usg=AOvVaw1FsrrbbRhqamdOlVkOlwTQ
+@@@@@Install VMWARE baremetal: https://computingforgeeks.com/install-vsphere-esxi-8-on-bare-metal-servers/
+@@@@@ TODO about quoteid: enterprise chat: https://dellicm-dell-na174.secure.force.com/internalsales?Id=0001
+@@@@@ Another site for DDVE download and notes: http://dellemc.com/powerprotectdd
+@@@@@ DDVE download: https://www.dell.com/en-us/dt/software-downloads/forms/powerprotect-dd-virtual-edition-from-google.htm
+@@@@@ release dates ESXi: https://kb.vmware.com/s/article/2143832
+@@@@@ License DDVE: https://re-dur-iweb.cec.lab.emc.com/eweb/ddve_elicense.html
+----
+Install VM DDVE: C:\Users\kito_joseph\OneDrive - Dell Technologies\Documents\PersonalDocs\DellHomeLab\DDVE-install\ddve-vsphere-7.7.4.0-1017976
+----
+====================
+AT&T router: 192.168.2.1 -> DeviceAccessCode: 693<730%3#
+====================
+DFS Dell finance: https://dfs.dell.com/#/?lang=en-us
+username: kitojoseph@gmail.com
+password: l&W@JUGPM2%p9!P
+account# 6879450129081482161
+====================
+
+Word press credentials
+https://www.kjoseph-it.com/wp-admin
+user: kjoseph
+pass: kjoseph@#1511
+====================
+
+Check out :PowerEdge T150 Tower Server, PowerEdge T550 Tower Server
+
+checksume: certutil -hashfile <file> MD5
+
+
+https://www.proxmox.com/en/ 
+Windows server: https://www.trustedtechteam.com/
+Windows Keys: https://www.vip-urcdkey.com/
+License: https://www.vip-urcdkey.com/  --> Search for windows server
+Refurbished Dell Hardware: https://www.dell.com/en-us/dfh/shop/dell-refurbished/cp/outlet
+Dell military discounts: https://www.dell.com/en-us/lp/dellmilitary?ref=cpcl_mpp-module30_cta_tertiary_learnmore
+
+How to install DDVE: https://thevirtualboi.com/2017/10/09/how-to-dell-emc-data-domain-virtual-edition-install-on-esxi/
+DDVE use case: https://youtu.be/t6KZhTntB3g
+-----------------------------------
+Hardware requirements:
+-at least 8 cores
+-at least 8 gig ram
+-at least 2.3 GHz
+-A solid state drive for the operating system (i.e. Hypervisor) vMware and a mechanical drive for guest OS
+-To support 64-bit virtual machines, support for hardware virtualization (Intel VT-x or AMD RVI) must be enabled on x64 CPUs.
+-One or more Gigabit or faster Ethernet controllers. 
+-Uefi
+-idrac
+-Windows 2019 hardware requirements: https://www.gigxp.com/windows-server-2019-system-requirements/
+-----------------------------------
+Dell tested and certified : Dell	PowerEdge T550	Intel Xeon Gold 6300/5300 (Ice-Lake-SP) Series	ESXi 8.0
+MIB overview: https://www.dpstele.com/snmp/management-information-base.php
+Windows snmp: https://youtu.be/Ic-OjYb9Zhk
+-----------------------------------
+
+DDVE notes and requirements:
+-VmwarevSphere
+Install vmware vshpere esxi 8: https://youtu.be/mWZ_g9yXFJg
+
+VMware mouse enable: control+alt
+
+Links:
+https://ark.intel.com/content/www/us/en/ark/products/215282/intel-xeon-gold-6312u-processor-36m-cache-2-40-ghz.html
+https://www.trustedtechteam.com/pages/microsoft-windows-server-licensing-guide?cq_src=bing_ads&cq_cmp=Bing%20Search%20-%20Windows%20Server%20Standard%20%5BCPL%5D%20%5BCONS%5D&cq_con=2019%20-%20WS%20Standard&cq_term=Windows%20Server%202019&cq_med=&cq_net=o&cq_plt=bp&msclkid=df93c20db19a111a57a6a1efe1d990d7&utm_source=bing&utm_medium=cpc&utm_campaign=Bing%20Search%20-%20Windows%20Server%20Standard%20%5BCPL%5D%20%5BCONS%5D&utm_term=Windows%20Server%202019&utm_content=2019%20-%20WS%20Standard&h_campaign_id=422351296&bng_id=1166582790551771&h_ad_id=72911615284158&msclkid=df93c20db19a111a57a6a1efe1d990d7&utm_source=bing&utm_medium=cpc&utm_campaign=Bing%20Search%20-%20Windows%20Server%20Standard%20%5BCPL%5D%20%5BCONS%5D&utm_term=Windows%20Server%202019&utm_content=2019%20-%20WS%20Standard
+PC liquidation: https://www.pcliquidations.com/
+LogMX: https://www.logmx.com/
+
+
+-------------------------------------------------------------------------------------------------------------
+VMware virtual machines and credentials:(network: 192.168.2.X/24)
+30: WS2022  (hostname:Win2022KJDC)
+	user: kitosdomain\Administrator password: #3Free...  notes: Administrator account.
+	user: kitosdomain\kitostestaccount  password: $passw0rd  notes:
+	user: kitosdomain\kitos-ad-account  password: $passw0rd  notes: Active Directory DDVE test account
+31: DDVE kitosTestDDVE
+    bonded NICs 192.168.2.61, 192.168.2.62 (I need to verify that bonded interfaces are possible in Virtual edition)
+	user: sysadmin password: #3Free...
+	user: secuser  password: Abcd.1234
+32: DDVE
+33: Window10PRO
+	user: otikkito password: #3Free...    pin:
+34: RHEL9-1
+	user: root password: redhat
+35: Window10Home
+36: WS2016
+37: FreeBSD
+	user:root password: #3Free...
+38: Dell DDMC
+	user: sysadmin password: #3Freethrow
+39: ESRS-Gateway-Dell
+	user: root password: #3Free...
+40: DDVE: ddve-test-replication
+	bonded NICs 192.168.2.65, 192.168.2.66 (I need to verify that bonded interfaces are possible in Virtual edition)
+    user: sysadmin passowrd:#3Free..
+	user: secuser password: Abcd.1234
+41: DDVE: ddve-test-replication
+VyOS router: username: vyos password: vyos
+
+-------------------------------------------------------------------------------------------------------------
+@*Add DDVE to Active Directory Domain
+*@Enable autosupport upload to the Connect EMC email ( mail.datadomain.com  Needs a relay)
+*Enable SNMP for the T550 to some SNMP manager (Avamar, possible DDMC)
+*Create CIFS share and authenticate to Active Directory 
+*Create a  new certificate on DDVE if possible following KB: https://www.dell.com/support/kbdoc/en-us/000064872 / (self signed certificate KB)
+*Enable NFS on the data domain 
+*ftp /file directory structure (Core files, autosupport, support bundle, path to ddr/var)
+*Bonded network(DDVE) is it possible onf DDVE (Add NIC)
+*HA configuration ON DDVE (not possible)
+*Setting up replication on both DDVE (Setup File system no mtree on the destination)
+*setting default gateway and other essential network configuration (DDVE)
+*ESRS Gateway setup if possible in my setup
+*Any advice on DDBOOST and if possible in my setup
+*BoostFS (windows machine)
+*Active Tier what it is how to use it (cloud tier, cache tier,)
+*CloudIQ configuration and availability/usage on DDVE
+--------------------------------------------------------------------------------------------------------------
+License Features pg 17 of "Dell EMC DDOS Administration Guide 7.7" 

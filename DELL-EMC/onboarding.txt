@@ -1,0 +1,93 @@
+ Info needed to activate your token: https://ctkip.us.dell.com/ctkip/services/CtkipService
+activation code: 56655033
+RSA pin: 564890
+inside.dell.com
+
+swag store: hhttps://www.delleventshop.com/Main/Default
+
+-Create a work google account
+------
+Both in ADP and Benefits - and there is a Single Sign On option when you are connected to VPN you don't need to use a USERNAME and PW
+just now
+KM
+Try to enroll in benefits on Friday and if it doesn't work, it should by next Tuesday! Same with ADP!
+And this will help you register in ADP! https://dell.service-now.com/kb_view.do?sysparm_article=KB0965846
+
+benefits link: https://leplb0050.upoint.alight.com/web/dell/prenewhire?linkId=L_IST_PRENEWHIRE&technicalNameForLink=L_IST_PRENEWHIRE&userFriendlyNameForLink=null&domain=Consumer%20Experience&baseClientIndicator=Client&ref=fa9f5857_eae0_4704_885a_48b40ccf06f4sptr4b0c42aa_1e3a_4203_b73a_12b7e8281eeb&nav_item=fa9f5857_eae0_4704_885a_48b40ccf06f4sptr4b0c42aa_1e3a_4203_b73a_12b7e8281eeb&languageId=en_US
+-----
+ #Iwork4Dell 
+ https://dell.sharepoint.com/sites/Ethics-Compliance/SitePages/Speak-UP--Report-Ethics-Concerns.aspx
+ List based sanctions: WW_Export_Compliance@dell.com
+------
+
+My orginazation: Infrastructre Solutions ,ISG, DPD(Data protection Division)
+------
+New to Dell: benefits
+username: otikkito 
+password: #3Free...
+phone pin: 523089
+------
+username:sysadmin
+password:abc123
+------
+Software list:
+-hypervisor
+-greenshot
+
+------
+Labs for DDos /read the banner
+
+ssh into: http://ddtse-c7-e102.cec.lab.emc.com/
+login with Laptop credentials, then type "lab" to view list of lab ddos device either ssh into the device or use web interface
+
+credentials
+username:sysadmin
+password:abc123
+------
+group legal: 1800-821-6400
+www.members.legalplans.com
+----
+reporting security breaches: Security@Dell.com
+what to report can be found in my documents
+------
+
+
+Benefits ( virgin pulse Dell wellness): https://leplb0050.upoint.alight.com/web/dell/contentPage?articleId=E26F33FE-59FC-47F9-BFC7-9422FAEE8378&linkId=CE_DELL_Health_Rewards&tileid=Lower___your_2021_medical_premiums_7ce24255296c&tileTechnicalName=Lower___your_2021_medical_premiums_7ce24255296c&baseClntInd=Client&technicalNameForLink=CE_DELL_Health_Rewards&userFriendlyNameForLink=CE_Health%20Rewards&domain=Consumer%20Experience&baseClientIndicator=Client&isUCCELink=true
+
+-------
+for time off global time on global scheduler then send email Fred for approval if approve request time off via workday
+
+
+-----
+https://dell.service-now.com/sp?sys_id=a41aa5b21b62d19419ebeb1dbc4bcbf4&id=sc_request&table=sc_req_item
+I tried to install the free online version but I am not sure if it allows me to edit the file. Also attachments are the screenshoots of opening 
+the app that I thought was the free version which still wanted account approval.
+
+
+-----
+Here are a few important highlights of what you'll get:
+
+A choice of medical plan options: PPO or Health Fund with a Health Savings Account (HSA). Offering a choice of these medical plans is right for our team members and for our business – that's why it's a key piece of our benefits strategy.
+Dell contributes to your HSA each year: $750 if you cover yourself and $1,500 if you cover yourself and dependents.
+The Dell 401(k) plan. Dell matches dollar for dollar on the first 6 percent of your eligible pay that you contribute on a before-tax or Roth 401(k) basis up to $7,500 annually.
+The Dell Wellness Hub which offers incentives for taking part in wellness activities tailored to you.
+Health Rewards medical premium discount: The opportunity to earn up to a $700 discount on your medical premiums (or $1,400 if your spouse or domestic partner participates)
+Activity Rewards: The opportunity to earn up to $300 throughout the year when you complete healthy activities through the Dell Wellness Hub.
+An award-winning financial wellness program that helps you strengthen your overall financial health.
+A fitness reimbursement of up to $500 per year for your family's fitness expenses, along with virtual fitness options and discounted fitness memberships and classes.
+Mental and emotional health benefits and support, including Lyra Health (a new kind of Employee Assistance Program) resiliency and mindfulness programs, health coaching and more.
+Family-building benefits for all paths to parenthood including support for fertility, pregnancy, parenting and more
+Strong prescription drug coverage through CVS Caremark.
+Competitive dental and vision benefits.
+Basic life insurance and short-term disability benefits offered at no cost to you.
+Paid leave of absence benefits such as parental and caregiver leaves when you need to take time away from work for certain circumstances.
+Tuition assistance
+Family and caregiving benefits to help you support your loved ones (even your pets!).
+But there's a lot more to your benefits! Explore this site to see the entire package.
+
+-----------
+does VMware something that I need to review for? Is it used in any configuration with the DDOS?
+->For Vmware stuff, the DDVE can be installed "On prem" using VMware/Vcenter. so knowing how to configure that should be a plus.
+https://dl.dell.com/content/docu106554_PowerProtect%20DD%20Virtual%20Edition%207.7%20on%20Premise%20Installation%20and%20Administration%20Guide.pdf?language=en_us
+there is also the DDVE in VMware cloud deployment too
+https://dl.dell.com/content/docu106328_powerprotect-dd-virtual-edition-7-7-in-vmware-cloud-installation-and-administration-guide.pdf?language=en_us

@@ -1,0 +1,14 @@
+Work notes:
+-----------
+
+Password
+sysadmin - if lost or forgotten, you use another admin user to reach bash and reset it there
+security- these users can only modify themselves BUT if you can reach bash mode you can still change this password.  
+admin and other users- sysadmin user can modify all other users but security. so if you can login as sysadmin you change can any admin user password usually with user change password <username>
+and if you can login, any user can modify itself
+-I have a locked security office  and have several working admin, can I login as admin drop to bash and reset security officer?
+	-if it's expired it will prompt for a new password (super common)
+     but yes, if they can't login as the security user
+	 try with an admin user to get into bash
+     very often bash shell is restricted by the security user, but it's always good to try
+	 if we can't get into bash shell, the next step is single user mode password reset

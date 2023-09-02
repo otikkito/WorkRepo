@@ -1,0 +1,11 @@
+#Python
+UXSPxmlcheck
+Created by Wil Coulbourn
+
+This script checks the main uxsp xml file and compares the files listed there with the files in the uxsp directory.
+
+Any discrepancies are notes and printed to a log file and to the Qtester log.
+the local log file is written to the uxsp directory and named the same as the UXSP release with "_file_discrepancies.txt" on the end.
+
+Prerequisites:
+UXSPEnvironmentsetup.py should be run prior to executing this script.

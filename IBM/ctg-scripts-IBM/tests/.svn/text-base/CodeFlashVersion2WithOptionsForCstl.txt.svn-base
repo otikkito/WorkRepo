@@ -1,0 +1,20 @@
+! timeout 720hours
+
+This will flash the codes provided in an endless loop with
+a restart of the OS after each loop
+options:
+multinode: this will tell script if it running against a multinode, this will define a url list for ffdcdata collection
+multinode='yes' or 'no'
+    multinode=yes
+
+stoploop: this will tell the script how many loops to run for, a loop is defined as all code flashes and a system restart
+stoploop = 'number of loops to run'
+    stoploop=5
+
+fromscratch: this will tell the script to start all counters from '0' the script will attempt to move the flashproject folder to a network share, if that fails it will delete or rename the folder
+fromscratch='yes' or 'no'
+    fromscratch=yes
+
+
+in order to stop the script you must add a 'stop.now' file to the remotely mounted stop share
+

@@ -1,0 +1,18 @@
+#Python
+APR (Automatic Power Recovery)
+THIS WORKS FOR UEFI SYSTEMS (will add legacy support)
+Created by J. Marcom
+
+
+
+This test is a remote test that tests the Power Restore Policy of designated system.
+Accepted Arguments: 1, 2, or 3
+
+1. Perform "Always on" test
+2. "Always off"
+3. "Restore"  (test runs twice...the first time it tests the previous on functionality.
+               second time tests the previous off)
+
+
+Enjoy :)
+

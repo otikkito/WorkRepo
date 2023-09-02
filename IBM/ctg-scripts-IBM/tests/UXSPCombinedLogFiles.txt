@@ -1,0 +1,28 @@
+#Python
+CombinedLogFiles
+Created by Wil Coulbourn
+
+This script moves local log files contained in C:\IBM_Support (Windows) or /var/log/IBM_Support (Linux) to a shared drive for ease of access and collection.  
+Share drive directory tree is as follows:
+<mountpoint>/log_files/<tester>/<date>/<machine_type/IBM_Support-<n>
+
+<mountpoint> = location of the mounted share drive. On Windows this is L: for Linux it is /opt/remotelogs
+<tester> = name of person running the tests
+<date> = date test is run in YYYYMMDD format
+<machine_type> = code name for system e.g. HammerHead, Ghidora
+IBM_Support-<n> = <n> is the number of the run starting with 1.  If 8 test executions had already happened on a particular date the next time CombinedLogFiles is executed the IBM_Support directory created will be IBM_Support-9
+
+Script execution require two arguments to be entered in QTester for proper function.  Those are "tester" and "machine_type".  they are entered as a comma separated values in the arguments field within QTester with *no spaces*. 
+
+The arguements need to formatted in the following manner:
+tester=<tester>,machine_type=<machine codename>
+
+Example:
+Testing person:  WilC
+Machine Type: HammerHead
+
+argument would be entered as:
+tester=wilc,machine_type=HammerHead
+
+
+NOTE: Files are moved during script execution and as such will only be found in the share drive directory post-execution.

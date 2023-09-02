@@ -1,0 +1,20 @@
+#Python
+CORE CHECK
+Created by J. Marcom
+
+
+
+This script is really simple just put in the arguement
+
+cores=[number]
+
+Just put in the total number of logical cpus you think the OS should see.
+
+example: 4 cpus each with 6 cores should give you a total of 24 logical cpus without hyperthreading.
+so the arguement would look like:
+
+cores=24
+
+
+Enjoy :)
+

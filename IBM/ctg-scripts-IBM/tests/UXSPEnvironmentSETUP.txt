@@ -1,0 +1,44 @@
+#Python
+CombinedLogFiles
+Created by Wil Coulbourn
+
+Syntax of arguments:
+machine_type=<machine_type>[use_archive=Y][,uxlite_ver=<version>]
+
+This script does the following:
+1. setup 2 environment variables:
+	DSA_LOGLEVEL=4
+	UXSPI_CLEAN_INVFILE=1
+2. mount the uxsp share drive permanently to:
+	U: (windows)
+	/opt/uxsp (linux/vmware)
+3. copy the latest verson of the uxsplite executable for the current operating system to:
+	C:\UXSP_files (windows)
+	/root/UXSP_files (linux/vmware)
+4. copy the contents of the uxsp folder for machine type and OS type to:
+	c:\UXSP_files (windows)
+	/root/UXSP_files (linux/vmware)
+
+Script has one require argument and two optional arguments:
+    Required Argument:
+	machine_type=<machine_type>
+	    <machine_type> = code name for system e.g. hammerHead, ghidora
+    Optional Arguments:
+	use_archive=Y
+	uxlite_ver=<version>
+	    <version> is JUST the numbers for the uslite version you wish to use rather than the most current version.
+
+
+
+Example:
+Machine Type: hammerhead
+
+Argument would be entered as:
+machine_type=hammerhead
+
+Example:
+Machine Type: hammerhead
+Use the archive version of UXSP
+use version 4.00 of uxlite rather than the most current
+
+machine_type=hammerhead,use_archive=Y,uslite_ver=4.00

@@ -1,0 +1,7 @@
+2011/02/21 14:48:05_399 ATrace::Init: Trace Starting
+2011/02/21 14:48:05_399 AVMPSession::stopSession **************
+2011/02/21 14:48:05_399 AVMPSession::stopSession Waiting for receive thread to end.
+2011/02/21 14:48:05_399 AVMPSession::stopSession Waiting for send thread to end.
+2011/02/21 14:48:05_399 AVMPSession::stopSession Waiting for heartbeat thread to end.
+2011/02/21 14:48:05_399 RequestProcessor:: freeBuffer called
+2011/02/21 14:48:05_399 AVMPSession::stopSession Socket Closed and Threads Stopped.

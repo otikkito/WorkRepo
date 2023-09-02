@@ -1,0 +1,31 @@
+! timeout 720hours
+
+
+########################################################################
+########################################################################
+#########Please read the data below carefully major
+#########changes have been made!!!!!
+########################################################################
+########################################################################
+
+
+This will flash code levels provided in the order that they are provided
+once a restart of the OS and an attempt to check/verify VPD.
+
+Code levels:
+    code levels should be provided to the script in the following manner:
+        if the levels you want to flash are:  imm: AAA uefi: BBB fpga: CCC dsa: DDD
+        then arguments must be formatted as:
+            imm=AAA uefi=BBB fpga=CCC dsa=DDD
+
+
+Options:
+systemstate: this will tell script if it is running against a single, multinode
+             or mechaking/thresher this will define a url list for ffdcdata 
+             collection as well as enable checks in the script for hardware
+             Example:  systemstate=multinode
+                       systemstate=singlenode
+                       systemstate=mechaking
+
+vmcheck:  this will tell the script to pause for 5 minutes after starting to give
+          vmware additional time to finish it's startup... THIS IS NOT CURRENTLY ACTIVE

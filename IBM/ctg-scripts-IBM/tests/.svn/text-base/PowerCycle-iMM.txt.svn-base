@@ -1,0 +1,30 @@
+#! timeout 50hours
+######################
+
+
+
+---------------------------------------------------------------
+
+BIOS Lab AC Power Cycle Script for iMM Based Systems
+
+---------------------------------------------------------------
+
+This script requires your server to be plugged into a switched APC
+This APC doesn't need to be setup in Qtester, the user submits this info
+
+
+
+==================================
+Script requires 3 arguments:
+
+apc
+port
+duration (duration is in hours, use only the number: i/e: 6, 12 ,48 etc...)
+
+
+example:   apc=10.10.201.189 port=12 duration=6
+
+
+
+
+If you experience any issues please contact Chris Haakinson

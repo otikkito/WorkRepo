@@ -1,0 +1,26 @@
+#! timeout 30minutes
+
+#Python
+BIOS/UEFI Flash V.2.0
+THIS WORKS FOR UEFI AND LEGACY SYSTEMS
+Created by J. Marcom
+
+
+
+This is a simple script that extracts the contents of a flash package and reports back:
+	1. The extracted files
+        2. whether the extract was successful
+	3. Prints the readme for viewing
+       *4. working on spell check for Readme
+
+The only arguements that you have to specify are the code level and flash type:
+
+Example: If you want to run the extract to HD test for an imm flash package you would pass:
+	imm=yuoo40a
+
+
+
+This works for all common flash package types, IMM, DSA, UEFI, BIOS, SP, BMC.
+
+
+enjoy!

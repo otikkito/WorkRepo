@@ -1,0 +1,28 @@
+#! timeout 49hours
+
+
+#Python
+WarmBoot Linux/Windows
+THIS WORKS FOR BOTH UEFI AND LEGACY SYSTEMS!
+Created by J. Marcom
+PLEASE CHECK THE STATUS LOG WHEN THE TEST IS COMPLETE. There may be warnings!
+
+
+NOTE: This scripts works with Windows 2008 and 2003. However in Windows 2003
+       there is no check for Imm usb interface(s).
+
+IMPORTANT: This script requires one argument; the duration in hours as a positive integer up to 48.
+
+
+ex. duration=6  --> This gives you a 6 hour warmboot.
+
+Test: This particular script checks for the following changes every boot:
+
+DMI, CPU, DIMM, Drive, Imm usb interface(s),if local and remote Imm telnet and web ports are open,
+ABR,
+
+
+
+
+
+

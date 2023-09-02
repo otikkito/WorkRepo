@@ -1,0 +1,46 @@
+#Python
+IMM Flash
+THIS WORKS FOR UEFI SYSTEMS
+Created by J. Marcom
+
+
+This script flashes the machine to a specified code level. The code level is supplied as part of an arguement string.
+
+Example:
+
+The arguements need to formatted in the following manner:
+
+imm=[]
+
+To be more clear, if you wanted to flash a Victory server to code level 123t the string would look like:
+
+imm=33a
+
+
+
+IMPORTANT: you must format the string properly and it must resemble the example above.
+
+WARNING: Please be aware of the current UEFI level of the machine i.e.(If you try to flash the same code, or choose to flash an older code level then the test may still say passed based on the return code of the flash utility itself. Be mindful of your choice and be sure to double check the logs folder if you are ever in question.
+
+
+DO NOT TRY TO RUN THE SAME TEST IN A QUE TWICE THIS MAY RESULT IN A FAILURE I.E:
+
+Correct QUE:											
+
+os install: win2k3_64bit
+	bios-FlashDown.py
+	bios-FlashUp.py
+	dsa-FlashDown.py
+	bios-FlashXML.py
+	win-warmboot.bat
+
+Incorrect QUE:
+
+os install: win2k3_64bit
+	bios-FlashDown.py
+	bios-FlashUp.py
+	bios-FlashDown.py
+	bios-FlashXML.py
+	win-warmboot.bat
+
+

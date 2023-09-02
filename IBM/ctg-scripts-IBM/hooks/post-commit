@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# POST-COMMIT HOOK
+
+REPOS="$1"
+REV="$2"
+AUTHOR=`/usr/bin/svnlook author -r $REV $REPOS`
+MSG=`/usr/bin/svnlook log -r $REV $REPOS`
+PROJ=`/usr/bin/svnlook changed -r $REV $REPOS`
+val1=`/usr/bin/svnlook dirs-changed -r $REV $REPOS | tr -d "/"`
+
+echo "----------------------------------------> New SVN UPdate" >> /var/log/svn.log
+echo "Updating $val1 with rev $REV from user:$AUTHOR with msg: $MSG" >> /var/log/svn.log
+svn_cmd=`cd /var/www/html/$val1 && svn update`
+echo "Result:" >> /var/log/svn.log
+echo " $svn_cmd" >> /var/log/svn.log
+echo "<---------------------------------------- End SVN UPdate" >> /var/log/svn.log
+
+## Put email command below

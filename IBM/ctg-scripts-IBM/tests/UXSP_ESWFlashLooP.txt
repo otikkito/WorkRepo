@@ -1,0 +1,36 @@
+#! timeout 400minutes
+
+#Python
+UXSP_ESWFlashLooP
+Created by Wil Coulbourn
+
+This script continuously flashes ESW updates to a particular machine, records the log and copies the full log plus an abbreviated log to the mounted UXSP drive.
+
+There are two options:
+machine_name:  Name that you would like to use for storing the logs. It is appended to the name of the configuration file and the log directory for ease of use. As such, it can only contain a-z, A-Z, 0-9, and _ in the name.  No spaces. This is a required field
+loopmax:  Number of iterations to perform.  If not given the script will continue to flash the ESW components and reboot indefinitely.  This is an optional field.
+
+Also note that in using the indefinite iterations option, this script is flashing parts of the system and should be exited gracefully.  This is handled easily by editing the configuration file during a reboot.
+To do so, open the pertinent configuration file contained in the UXSP share drive under log_files/conf/<config_filename> when the system starts it's reboot process.  Change the value for loopmax from -1 to one less than the value of loopcount.  Save the file and when the system completes its reboot and reads the configuration file the script will exit gracefully.
+
+Examples:
+
+Example 1:
+use only machine_name:
+Machine name is:  test1
+
+arguments line in Qtester:
+machine_name=test1
+
+Example2:
+use machine_name and loopmax:
+Machine name is: test1
+perform 10 iterations
+
+machine_name=test1,loopmax=10
+
+
+
+
+
+

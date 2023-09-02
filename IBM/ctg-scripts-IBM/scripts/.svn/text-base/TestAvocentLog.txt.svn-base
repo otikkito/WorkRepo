@@ -1,0 +1,115 @@
+2011/02/21 14:47:31_220 ATrace::Init: Trace Starting
+2011/02/21 14:47:31_220 AVMPSession::connect started
+2011/02/21 14:47:31_220 AVMPSession::connect Connecting to: 10.10.253.89 at port 3900
+2011/02/21 14:47:31_220 ProtocolAPCP::getSocket called
+2011/02/21 14:47:31_221 ProtocolAPCP::getSocket returned from new Asocket
+2011/02/21 14:47:31_221 ProtocolAPCP::sendSessionRequest called
+2011/02/21 14:47:31_221 ProtocolAPCP::receiveSessionSetup called
+2011/02/21 14:47:31_313 ProtocolAPCP::receiveSessionSetup capabilities=1
+2011/02/21 14:47:31_313 ProtocolAPCP::receiveSessionSetup session setup complete.
+2011/02/21 14:47:31_313 AVMPSession::connect Starting send and recv threads
+2011/02/21 14:47:31_313 ProtocolAPCP: Destructor called
+2011/02/21 14:47:31_313 AVMPSession::sendLogin Sending login request for user:[0x6B8B4567]
+2011/02/21 14:47:31_313 AVMPSession::sendLogin Sending request to sendThread
+2011/02/21 14:47:31_313 run called.
+2011/02/21 14:47:31_313 run called: queue (b1ac718), size(1)
+2011/02/21 14:47:31_313 run called: queue (b1ac8d0), size(0)
+2011/02/21 14:47:31_326 process  Received packet: type=8100, name=Login Response
+2011/02/21 14:47:31_326 process status = 0 
+2011/02/21 14:47:31_326 process  Received packet: type=8200, name=VDisk Info
+2011/02/21 14:47:31_327 process for 16 remote devices.
+2011/02/21 14:47:31_327 process vdisk: 0 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 1 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 2 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 3 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 4 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 5 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 6 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 7 Type: 2
+2011/02/21 14:47:31_327 process vdisk: 8 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 9 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 10 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 11 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 12 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 13 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 14 Type: 1
+2011/02/21 14:47:31_327 process vdisk: 15 Type: 1
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 0 of type CD/DVD (0)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 1 of type CD/DVD (1)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 2 of type CD/DVD (2)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 3 of type CD/DVD (3)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 4 of type CD/DVD (4)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 5 of type CD/DVD (5)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 6 of type CD/DVD (6)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 7 of type CD/DVD (7)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 8 of type Generic Block Device (0)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 9 of type Generic Block Device (1)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 10 of type Generic Block Device (2)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 11 of type Generic Block Device (3)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 12 of type Generic Block Device (4)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 13 of type Generic Block Device (5)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 14 of type Generic Block Device (6)
+2011/02/21 14:47:31_327 DeviceManager::updateRemoteDeviceList Adding vdisk 15 of type Generic Block Device (7)
+2011/02/21 14:47:36_314 AVMPSession::sendSetDeviceCount Sending SetDeviceCount request with numFloppy = 0 numCd = 1 
+2011/02/21 14:47:36_315 process  Received packet: type=8200, name=VDisk Info
+2011/02/21 14:47:36_315 process for 16 remote devices.
+2011/02/21 14:47:36_315 process vdisk: 0 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 1 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 2 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 3 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 4 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 5 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 6 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 7 Type: 2
+2011/02/21 14:47:36_315 process vdisk: 8 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 9 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 10 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 11 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 12 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 13 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 14 Type: 1
+2011/02/21 14:47:36_315 process vdisk: 15 Type: 1
+2011/02/21 14:47:36_315 process  Received packet: type=8241, name=SetDeviceCountResponse
+2011/02/21 14:47:36_315 process 
+2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices
+2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [0] CD/DVD (0)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [1] CD/DVD (1)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [2] CD/DVD (2)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [3] CD/DVD (3)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [4] CD/DVD (4)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [5] CD/DVD (5)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [6] CD/DVD (6)2011/02/21 14:47:41_315 DeviceManager::getMatchingRemoteDevices 
+ Adding: [7] CD/DVD (7)2011/02/21 14:47:41_356 process  Received packet: type=8200, name=VDisk Info
+2011/02/21 14:47:41_356 process for 16 remote devices.
+2011/02/21 14:47:41_356 process vdisk: 0 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 1 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 2 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 3 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 4 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 5 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 6 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 7 Type: 2
+2011/02/21 14:47:41_356 process vdisk: 8 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 9 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 10 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 11 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 12 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 13 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 14 Type: 1
+2011/02/21 14:47:41_356 process vdisk: 15 Type: 1
+2011/02/21 14:47:41_356 process  Received packet: type=8410, name=Device Status
+2011/02/21 14:47:41_356 process VDisk status OK for id=0
+2011/02/21 14:47:58_698 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_698 RequestProcessor:: freeBuffer called
+2011/02/21 14:47:58_703 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_713 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_713 RequestProcessor:: freeBuffer called
+2011/02/21 14:47:58_719 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_723 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_726 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_726 RequestProcessor:: freeBuffer called
+2011/02/21 14:47:58_757 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:47:58_766 process  Received packet: type=8300, name=Read Request
+2011/02/21 14:48:05_399 SendThread Created
+2011/02/21 14:48:05_399 HeartBeatThread Created

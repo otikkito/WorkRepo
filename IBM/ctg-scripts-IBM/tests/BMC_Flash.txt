@@ -1,0 +1,21 @@
+#Python
+BMC Flash
+THIS WORKS FOR Legacy SYSTEMS!
+Created by J. Marcom
+
+This will not work in Windows 2003 without user interaction. For this script to work in a Windows 2003 environment you must enable the ipmi mapping layer by hand first.
+
+This script flashes the machine to a specified code level. The code level is supplied as part of an arguement string.
+
+Example:
+
+The arguements need to formatted in the following manner:
+bmc=[]
+
+To be more clear, if you wanted to flash a defiant server to code level 60a the string would look like:
+bmc=ggbt60a
+
+
+IMPORTANT: you must format the string properly and it must resemble the example above.
+
+

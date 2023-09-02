@@ -1,0 +1,13 @@
+spName :10.10.253.72
+drivePath:/web/R2_EFI.iso
+loginName:USERID
+password :PASSW0RD
+No existing remote disk used on the target IMM.
+-s is not an sg device, or old sg driver
+Is an ISO file.
+child ppid:28000
+child pid:28015
+ip in CreateSocket:10.10.253.72
+we have connect to IMM rdport
+Error returned from RDCLI:
+Could not reach Service Processor IMM authentication site-check hostname/IP/ports/the installation of IMM remotedisk key

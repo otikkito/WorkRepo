@@ -1,0 +1,12 @@
+#########################################################
+
+
+Readme for BoMC Flashing
+
+BoMC Cannot be run as a normal test. You must click the link named "Add BoMC
+Flash" or use Group Launcher. 
+If using Group Launcher, here are the vars to pass:
+
+uxsp=<uxsp_version>  (Do not include a file extension on the end)
+
+BoMC flash utilizes UXSPi and whatever version of UXSP you choose/create.

@@ -1,0 +1,10 @@
+#! timeout 30minutes
+
+######################################
+
+#	Quick Flash for iMM	     #
+
+######################################
+
+
+This test does not work just yet

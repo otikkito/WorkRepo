@@ -1,0 +1,23 @@
+spName :10.10.253.89
+drivePath:/var/www/html/R2_EFI.iso
+loginName:USERID
+password :PASSW0RD
+we have connect to IMM at 10.10.253.71
+Is an ISO file.
+we have connect to IMM rdport
+ISO selected
+The device will be mounted in writeable mode.
+filetype:CI
+ Connecting to: 10.10.253.89 at port 3900
+       connecting to 10.10.253.89
+  Connected
+Sending login: 0x6B8B4567 
+Login success
+ Remote device list updated.
+ Remote device list updated.
+notfify Device Count Changed
+
+Mapping /var/www/html/R2_EFI.iso to Remote Device[0] as Read Only. Success.
+ Remote device list updated.
+The virtual disk drive 0 is mounting /var/www/html/R2_EFI.iso
+Mapping success and ready to read files.

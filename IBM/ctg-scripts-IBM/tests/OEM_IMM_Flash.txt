@@ -1,0 +1,20 @@
+#Python
+IMM Flash V.2.0
+THIS WORKS FOR UEFI SYSTEMS
+Created by J. Marcom
+
+
+This script flashes the machine to a specified code level. The code level is supplied as part of an arguement string.
+
+Example:
+
+The arguements need to formatted in the following manner:
+
+uefi=[]
+
+To be more clear, if you wanted to flash a Victory server to code level 123t the string would look like:
+
+imm=l5i275
+
+
+Enjoy :)

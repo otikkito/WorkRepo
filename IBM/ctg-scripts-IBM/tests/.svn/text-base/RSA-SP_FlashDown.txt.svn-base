@@ -1,0 +1,33 @@
+#Python
+BIOS Flash V.2.0
+THIS WORKS LEGACY SYSTEMS
+Created by J. Marcom
+
+
+Arguement needed: 
+
+type of flash: this would be rsa
+code level: this would look like, gfep34a
+
+
+example: rsa=gfep34a
+
+
+NOTE: VERY IMPORTANT!
+
+Make sure before you run the test that the ASM information setting HOSTOS is set correctly.
+
+for windows it would be: Other
+linux: linux
+
+Directions:
+
+1. log into rsa
+2. navigate to system settings menu under ASM control
+3. Choose the correct setting from the drop down menu.
+
+
+
+TODO: Automate RSA HOST OS switching
+
+

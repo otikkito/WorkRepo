@@ -1,0 +1,10 @@
+#Python
+UXSP_Flash_D_option
+Created by Wil Coulbourn
+
+This script runs a sequence of 3 uxspi commands.
+
+the loop runs three times.
+1. a compare function to see which drivers need to be updated
+2. an update function to update the drivers
+3. after a system reboot another compare function is run to ensure that the driverupgrades are kept.

@@ -1,0 +1,35 @@
+#! timeout 10minutes
+
+#Python
+bios Flash
+THIS WORKS FOR BOTH UEFI and Legacy SYSTEMS!
+Created by J. Marcom
+
+This script attempts to flash a uefi/bios code level that is not meant for the current machine.
+
+Script does not require an arguement to be passed
+
+
+
+WARNING: Please be aware that if the machine type is incorrect on the current machine that there may be a possibility of it flashing the correct code level.
+
+DO NOT TRY TO RUN THE SAME TEST IN A QUE TWICE THIS MAY RESULT IN A FAILURE I.E:
+
+Correct QUE:											
+
+os install: win2k3_64bit
+	bios-FlashDown.py
+	bios-FlashUp.py
+	dsa-FlashDown.py
+	bios-FlashXML.py
+	win-warmboot.bat
+
+Incorrect QUE:
+
+os install: win2k3_64bit
+	bios-FlashDown.py
+	bios-FlashUp.py
+	bios-FlashDown.py
+	bios-FlashXML.py
+	win-warmboot.bat
+

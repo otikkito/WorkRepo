@@ -1,0 +1,33 @@
+#! timeout 50hours
+######################
+
+
+
+-------------------------------------------------------------
+
+BIOS Lab AC Power Cycle Script for iMM-Based Systems
+
+-------------------------------------------------------------
+
+NOTE: This is a special AC cycle that flashes code on every boot
+WARNING!!  THIS SCRIPT COULD HOSE YOUR MECHAKING!!!!
+
+This script requires your server to be plugged into a switched APC
+This APC doesn't need to be setup in Qtester, the user submits this info
+
+
+
+==================================
+Script requires 4 arguments:
+
+apc
+port
+duration (duration is in hours, use only the number: i/e: 6, 12 ,48 etc...)
+code
+
+example:   apc=10.10.201.189 port=12 duration=6 code=ibm_fw_uefi_g0e131t_linux_32-64.bin
+
+
+
+
+If you experience any issues please contact Chris Haakinson

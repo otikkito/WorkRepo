@@ -1,0 +1,5 @@
+#!/bin/sh
+
+svn up /home/kito/sandbox/hooks
+svn up /home/kito/sandbox/scripts
+svn up /home/kito/sandbox/tests

@@ -1,0 +1,37 @@
+************************
+**                    ** 
+**  AMM FLASH README  **
+**                    **
+************************
+
+INTRODUCTION
+
+This code is used to flash Blade Center Management Modules.
+
+Update Express is used to flash the code.
+
+INPUTS
+mm=MM IP address
+version=Version of MM firmware(all caps)
+
+ex. mm=10.10.221.70 version=BPET51G
+
+HOW IT WORKS
+The script runs in an OS on a blade.
+
+The script first establishes a connection with a code server.
+
+Once a connection has been established, the script checks to see what if any codes are needed.
+This includes the firmware files and files for Update Express.
+
+Once the files have been copied, the script unzips the firmware file and updates the management module.
+
+After waiting to insure code had time to flash, the script makes sure the code flashed sucessfully and exits.
+
+LIMITATIONS
+
+There are no limitations at this time.
+
+FUTURE IMPROVEMENTS
+
+If time permits I might try to allow the script to flash mulitple MMs at once.

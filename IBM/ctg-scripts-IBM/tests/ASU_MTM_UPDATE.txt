@@ -1,0 +1,26 @@
+#! timeout 60minutes
+
+#Python
+asu-MTM V2
+THIS ONLY WORKS FOR UEFI SYSTEMS
+Created by J. Marcom
+
+This script attempts to change all of the fields with the prefix SYSTEM_PROD_DATA using the specified asu code level
+UPDATE: THIS NOW RESETS THE VALUES BACK TO WHAT THEY ONCE WERE
+Example:
+
+The arguements need to formatted in the following manner:
+asu_lvl=[]
+
+To be more clear 
+asu_lvl=71b
+
+enjoy ;)
+
+
+asu_lvl is the code level of asu that you want to use.
+
+IMPORTANT: you must format the string properly and it must resemble the example above.
+
+
+

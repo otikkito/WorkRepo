@@ -1,0 +1,7 @@
+10:31:45  Log(0) asu.C::void copyright_notice()::[898] | IBM Advanced Settings Utility version 3.60.69J
+10:31:45  Log(0) asu.C::void copyright_notice()::[899] | Licensed Materials - Property of IBM
+10:31:45  Log(0) asu.C::void copyright_notice()::[900] | (C) Copyright IBM Corp. 2007-2010 All Rights Reserved
+10:31:45  Log(0) asuCmdLine.C::int parseArgs(int, char**, CMOSMap*)::[502] | 10:31:46  Log(0) iBMC_Storage.C::int iBMC_Storage::establishConnection()::[183] | Connected to IMM at IP address 10.10.253.71
+10:31:53  Log(0) asuCmdLine.C::int parseArgs(int, char**, CMOSMap*)::[508] | SYSTEM_PROD_DATA.SysInfoSerialNum=1234567
+10:31:53  Log(0) iBMC_Manager.C::int iBMC_Manager::flushChanges()::[1017] | Waiting for command completion status.
+10:31:59  Log(0) iBMC_Manager.C::int iBMC_Manager::flushChanges()::[1071] | Command completed successfully.

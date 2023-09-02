@@ -1,0 +1,76 @@
+******************************
+*				     *
+*  README FOR PORTABLE DSA   *
+*				     *
+******************************
+
+INTRODUCTION:
+
+Portable DSA script will run the portable version of online DSA.  The script will take the inputs given at runttime and will determine the correct file and will copy it from a remote server to be run on the system in test.  
+Once DSA completes successfully, the script will check the IBM_Support folder for the correct collection files.  
+
+RUNNING DSA:
+
+Log into Qtester fill out the information for your system.  Inputs for the program are as follows:
+
+	Version=dsa version number.  ex. 2.30.35a
+
+	DSA inputs:  -v -text -x -diags -update and -ux are supported.
+
+	OS:  All OSs are supported except VMWare and Windows PE.  Program does not care about XEN kernel.
+	     32bit or 64bit doesn't matter for Windows since there is only one file for Windows.
+
+How it works:
+
+Once the script is executed, the blade mounts the remote code server.  
+
+Based on the version given, the script will build the correct file name to pull from the server and check to make sure the OS types match.  
+
+If everything matches up to this point, the file will be copied to the server under test, the IBM_Support directory will be deleted to make the output checking more accurate.  
+
+Once all of that is completed, portable DSA will run.
+
+Once DSA completes succesfully, the output files listed in the IBM_Support directory will be checked against the input flags and copied to the log directory on Qtester.
+	 
+TEST RESULTS:
+
+Pass:
+
+Test will only pass once DSA has completed sucessfully and all outputs match.
+
+Fail:
+
+There are several points of failure in which the script will fail but DSA may not:
+	File not on server.  Reason:  version number may have been wrong, or version has not been released yet. File may not be cached on server.
+	
+	File could not copy to server in test.  
+
+	File version does not match OS version.  Reason:  Input says 32-bit but system is 64-bit.
+
+Reasons DSA will fail:
+
+	DSA file failed to complete correctly.
+
+	Outputs don't match input flags.
+
+	-update or -ux flag was used.  DSA will not complete due to connection errors. Only for use in bad connection tests.
+
+LOGS:
+
+Qtester will record the status of the script as it runs and outputs a log of what the script did.  The log will list the output of the portable DSA file (what you would see if you ran it yourself).  If DSA fails to complete succesfully, check the log file to see where it hung up.
+
+Result files will also be available with DSA output log. 
+
+Acessing Logs:
+
+Create a drive or a mount point to 10.10.201.110/web.  Logs are listed under logs/<osname><ip>/.
+
+LIMITATIONS:
+
+PortableDSA.py will only work with files cached on the preBVT server.  You can cache files by downloading them.
+
+-diags, -update, and -uxflags are not checked with outputs.  To check to make sure these flags worked correctly you will have to check the collection files.
+
+Script will fail if DSA is asked to run in compatible mode.
+
+

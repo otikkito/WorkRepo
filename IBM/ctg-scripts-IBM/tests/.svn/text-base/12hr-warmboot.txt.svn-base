@@ -1,0 +1,22 @@
+#! timeout 800minutes
+
+#Python
+warmboot Linux/Windows
+THIS WORKS FOR BOTH UEFI AND LEGACY SYSTEMS!
+Created by J. Marcom
+
+PLEASE CHECK THE STATUS LOG WHEN THE TEST IS COMPLETE. There may be warnings!
+
+NOTE: As of now this only works for Windows 2008, in the future we will have 2003 support
+
+IMPORTANT: This script requires no arguements
+
+Test: This particular script checks for the following changes every boot:
+
+DMI, CPU, DIMM, Drive
+
+
+
+
+
+

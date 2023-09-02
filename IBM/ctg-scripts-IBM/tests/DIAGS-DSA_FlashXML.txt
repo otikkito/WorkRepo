@@ -1,0 +1,31 @@
+#Python
+DIAG/DSA Flash V.2.0
+THIS WORKS FOR UEFI AND LEGACY SYSTEMS
+Created by J. Marcom
+
+
+This script flashes the machine to a specified code level. The code level is supplied as part of an arguement string.
+
+Example:
+
+The arguements need to formatted in the following manner:
+
+diag=[] or dsa=[]
+
+To be more clear, if you wanted to flash a Victory server to code level 123t the string would look like:
+
+dsa=d6yt30a
+
+A flash for Valiant would look like:
+
+diag=gfyt38a
+
+The next arguement should be to describe the uxlite tool version you'd like to use:
+
+example: tool=301
+
+
+
+
+
+Enjoy :)

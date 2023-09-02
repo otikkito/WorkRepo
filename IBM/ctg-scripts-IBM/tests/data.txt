@@ -1,0 +1,112 @@
+IBM Command Line IMM Flash Update Utility v1.05.03
+Licensed Materials - Property of IBM
+(C) Copyright IBM Corp. 2009,2010  All Rights Reserved.
+
+Connected to IMM at IP address 169.254.95.118.
+Update package firmware type: IMM
+Update package build level:   YUOO56L
+Target's current build level: YUOO56L
+
+The IMM is preparing to receive the update.
+
+
+Transferring image: 0%
+Transferring image: 1%
+Transferring image: 2%
+Transferring image: 3%
+Transferring image: 4%
+Transferring image: 8%
+Transferring image: 9%
+Transferring image: 10%
+Transferring image: 11%
+Transferring image: 12%
+Transferring image: 60%
+Transferring image: 100%
+Transfer complete.
+Validating image.
+
+Updating firmware:  0%
+Updating firmware:  1%
+Updating firmware:  4%
+Updating firmware:  5%
+Updating firmware:  8%
+Updating firmware:  10%
+Updating firmware:  11%
+Updating firmware:  13%
+Updating firmware:  15%
+Updating firmware:  17%
+Updating firmware:  18%
+Updating firmware:  20%
+Updating firmware:  21%
+Updating firmware:  23%
+Updating firmware:  24%
+Updating firmware:  26%
+Updating firmware:  27%
+Updating firmware:  29%
+Updating firmware:  30%
+Updating firmware:  31%
+Updating firmware:  32%
+Updating firmware:  33%
+Updating firmware:  34%
+Updating firmware:  35%
+Updating firmware:  36%
+Updating firmware:  38%
+Updating firmware:  39%
+Updating firmware:  40%
+Updating firmware:  41%
+Updating firmware:  42%
+Updating firmware:  43%
+Updating firmware:  45%
+Updating firmware:  46%
+Updating firmware:  47%
+Updating firmware:  48%
+Updating firmware:  49%
+Updating firmware:  50%
+Updating firmware:  51%
+Updating firmware:  52%
+Updating firmware:  53%
+Updating firmware:  54%
+Updating firmware:  56%
+Updating firmware:  57%
+Updating firmware:  58%
+Updating firmware:  60%
+Updating firmware:  61%
+Updating firmware:  62%
+Updating firmware:  63%
+Updating firmware:  64%
+Updating firmware:  66%
+Updating firmware:  68%
+Updating firmware:  69%
+Updating firmware:  70%
+Updating firmware:  72%
+Updating firmware:  74%
+Updating firmware:  75%
+Updating firmware:  76%
+Updating firmware:  78%
+Updating firmware:  79%
+Updating firmware:  80%
+Updating firmware:  81%
+Updating firmware:  83%
+Updating firmware:  85%
+Updating firmware:  86%
+Updating firmware:  87%
+Updating firmware:  89%
+Updating firmware:  90%
+Updating firmware:  92%
+Updating firmware:  93%
+Updating firmware:  95%
+Updating firmware:  96%
+Updating firmware:  97%
+Updating firmware:  100%
+Update complete.
+
+Performing activation of the firmware:
+..........
+Waiting up to 240 seconds for the activation to complete:
+............................................................
+............................................................
+............................................................
+........................................
+Waiting up to 240 seconds for the IMM to answer to build id requests:
+....
+The new version of the targeted firmware is YUOO56L.

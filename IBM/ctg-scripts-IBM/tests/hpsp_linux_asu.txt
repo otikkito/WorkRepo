@@ -1,0 +1,28 @@
+#! timeout 10hours
+
+########################################
+This scripts relies on hpsp_linux_code.py
+and will fail if it has not been ran 
+previously.
+
+Readme for hpsp_linux_asu, this script
+attempt to run the following asu related
+test's.
+rebootbmc
+rebootrsa
+resetrsa
+asutestsp automated
+asutestbmc automated
+
+After the completion of the tests the script 
+will attempt to restore the values for userid,
+password, and network IP information for both
+bmc and rsa.  This does not work with the IMM
+this will hopefully be added later.
+
+This script requires the following options:
+1 : this will all tests except asu_automated
+2 : this will run all asu_automated tests only
+3 : this will run all asu tests listed
+
+Enjoy!

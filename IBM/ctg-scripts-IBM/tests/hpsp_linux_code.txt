@@ -1,0 +1,12 @@
+#! timeout 60minutes
+
+########################################
+
+Readme for hpsp_linux_code this script will
+connect to a server in hp/hv sp and download
+a tar.gz file with test utilities and then 
+attempt to install them in linux.  There is
+currently no windows version.
+
+There are no additional options for the script
+Enjoy!

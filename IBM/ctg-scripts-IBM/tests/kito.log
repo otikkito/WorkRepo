@@ -1,0 +1,8 @@
+
+Starting IPMI drivers...
+failed to start ipmi...
+REASON:/bin/sh: /etc/init.d/ipmi: not found
+
+ islinux: True  is64bit: True imm address: 10.10.253.71 
+ipmitool: ipmitool isWindows2003: False 
+root directory: /root/ code directory: 

@@ -1,3 +1,9 @@
+----
+What do you do if you want to optimize your workflow as a computer engineer using automation and technology?: 
+
+https://www.linkedin.com/advice/0/what-do-you-want-optimize-your-workflow-computer-gip0c?contributionUrn=urn%3Ali%3Acomment%3A%28articleSegment%3A%28urn%3Ali%3AlinkedInArticle%3A7174468488009326593%2C7174468489523470336%29%2C7182398535496040448%29&trk=cbyn
+----
+
 Hi,
 
 Everything you’ll be troubleshooting regarding Networking is proprietary to the Data Domain and the deeper knowledge you have of TCP/IP, WAN/LAN. 

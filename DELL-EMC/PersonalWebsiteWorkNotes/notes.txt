@@ -1,0 +1,229 @@
+https://mariadb.org/    
+Lamp stack: https://www.tecmint.com/install-lamp-in-centos-7/
+Connecting to database: https://codingbee.net/rhce/mariadb-install-and-configure-a-mariadb-server-on-centos-rhel-7-2
+Fetching rows: https://stackoverflow.com/questions/12647154/mysqli-query-results-to-show-all-rows
+*one root, one dbadmin, and then one user for the programs.
+
+php mysqli:
+*https://codular.com/php-mysqli
+
+
+
+TODO:
+*Installation insturction (setup, password)
+*create a databases steps
+*query the database from the command line (remote or local)
+
+source:
+Create user commands: http://www.daniloaz.com/en/how-to-create-a-user-in-mysql-mariadb-and-grant-permissions-on-a-specific-database/
+
+Reset the root password: https://robbinespu.github.io/eng/2018/03/29/Reset_mariadb_root_password.html
+Forgotten user password: https://websiteforstudents.com/how-to-change-mysql-mariadb-user-passwords-on-ubuntu-16-04-18-04/
+
+Installing mariadb: https://www.linode.com/docs/databases/mariadb/how-to-install-mariadb-on-centos-7/
+
+Remote database access
+mariadb root password: redhat: https://websiteforstudents.com/configure-remote-access-mysql-mariadb-databases/
+permissions: https://chartio.com/resources/tutorials/how-to-grant-all-privileges-on-a-database-in-mysql/
+grant privileges on databases: https://mariadb.com/kb/en/grant/
+user:  dbadmin , password: redhat
+user: kito, password: redhat
+
+Initial install:
+1) create user: CREATE USER 'myuser' IDENTIFIED BY 'mypassword';
+2) allow access from localhost:  GRANT USAGE ON *.* TO 'myuser'@localhost IDENTIFIED BY 'mypassword';
+3) to allow access from any computer on the network:  GRANT USAGE ON *.* TO 'myuser'@localhost IDENTIFIED BY 'mypassword';
+4) apply changes made: FLUSH PRIVILEGES;
+5) Verify user has the right permissions: SHOW GRANTS FOR 'myuser'@localhost;
+6) Create a super user: GRANT ALL PRIVILEGES ON *.* TO 'username'@'%';
+7) List all mysql users on: SELECT User,Host FROM mysql.user;
+8) List grants for user: SHOW GRANTS FOR 'bloguser'@'localhost';
+9) Revoke grants for all users: REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'bloguser'@'localhost';
+10) Remove user from a table: DROP USER 'bloguser'@'localhost';
+11) user privileges: GRANT SELECT, INSERT, DELETE ON database.* TO 'user'@'localhost';
+12) renmote access: https://mariadb.com/kb/en/configuring-mariadb-for-remote-client-access/
+13)remote mysql client for windows: https://www.heidisql.com/
+
+1) createdatabase: "CREATE DATABASES <dataBaseName>"
+ex. "CREATE DATABASE kitosdb;"
+2) switch to database: "USE <dataBaseName>"
+ex. "USE kitosdb;"
+3) create table: "CREATE TABLE <tableName> (columnName1 dataType,columName2 dataType,...)
+ex. "create table personlist (name varchar(50), ssn varchar(9));"
+ex. "create table personlist (personid int auto_increment primary key, fname varchar(50), lname varchar(50));"
+4) show tables: "SHOW TABLES;"
+5) View columns in a table: "SHOW COLUMNS FROM mytable FROM mydb;"
+ex. "SHOW COLUMNS FROM personlist"
+6) adding and changing data in a table: "INSERT <tableName> VALUES ('text1','text2','text3');"
+ex. "INSERT personlist values('Kito Joseph', '333333333');"
+ex."insert into personlist (fname,lname) values('John','Doe');"
+*to update use the "UPDATE" command
+ex. "UPDATE table_name
+SET column1 = value1, column2 = value2, ...
+WHERE condition;"
+7) adding columns to table:"ALTER TABLE table
+ADD [COLUMN] column_name column_definition [FIRST|AFTER existing_column];"
+8) to remove a column: "ALTER TABLE "table_name" DROP "column_name";"
+9)install client on remote system:"mariadb-client"
+ex. "sudo apt-get install mariadb-client" or "yum install 
+10) get the number of records:  select count(*) from tablename;
+11) delete all records from table and leaving the schema: delete from tablename;
+12) list all records from table where columns start withs or contains a character/string:
+    select * from personlist where lname like 'a%';
+13)...
+----
+running remote commands:
+The syntax is as follows for both MariaDB and MySQL client:
+
+mysql -u user -p -e 'Your SQL Query Here' database-name
+
+OR
+
+mysql -u USER -p PASSWORD -h MYSQLSERVERNAME -e 'select * from foo...' database-name
+
+Where,
+
+-u : Specify mysql database user name
+-p : Prompt for password
+-e : Execute sql query
+database : Specify database name
+source: https://www.cyberciti.biz/faq/run-sql-query-directly-on-the-command-line/
+----
+Install Mariadb client: https://mariadb.com/kb/en/library/yum/
+
+The mariadb connector: https://mariadb.com/kb/en/mariadb/mariadb-connector-c/
+
+The database that comes in RHEL/CENTOS 7 is Mariadb
+mysql_config --libs
+-L/usr/lib64/mysql -lmysqlclient -lpthread -lz -lm -lssl -lcrypto -ldl
+
+Known good compile option:
+/*To compile: 
+ * gcc -g -Wall -pedantic dataaccess.c -L/usr/lib64/mysql -lmysqlclient -lpthread -lz -lm -lssl -lcrypto -ldl  -I/usr/include/mysql
+*/
+
+sqlite: http://wiki.juneday.se/mediawiki/index.php/Database:Exercise_-_Getting_started_with_SQLite
+
+Maria database:
+user:root
+password:redhat
+
+user: testuser
+password: redhat
+
+root login
+mysql -u root -p
+
+TODO
+1)Summary of key mysql command
+2)Summary of data types in mysql
+
+To remove multiple whitespaces to one whitespce between words:
+sed 's/ \+/ /g' census-dist-male-first.txt > census-dist-male-first-new.txt 
+
+
+http://www.tutorialspoint.com/mariadb/
+https://www.linode.com/docs/databases/mariadb/how-to-install-mariadb-on-centos-7
+http://www.htmlgoodies.com/primers/database/article.php/3478121/To-Use-or-Not-to-Use-a-Database-That-is-the-Question.htm
+
+To create and populate a database:
+http://www.techrepublic.com/article/how-to-create-and-populate-a-database-in-mysql/
+
+Data types in mariadb:
+https://mariadb.com/kb/en/mariadb/data-types/
+
+LOAD DATA LOCAL INFILE
+
+How to move white space to one white space.
+https://stackoverflow.com/questions/156532/how-do-i-import-a-whitespace-delimited-text-file-into-mysql
+
+How to populate the database with data:
+LOAD DATA INFILE 'filename' INTO TABLE mytable FIELDS TERMINATED BY ' ';
+
+LOAD DATA LOCAL INFILE '/home/otikkito/sandbox/cWorld/text-data-files/namedatabase/personlist.txt' into table personlist  fields terminated by ' ' lines terminated by '\n' (fname,lname) ;
+
+CREATE TABLE requests( requestdate DATETIME NOT NULL, id INT NOT NULL, ip VARCHAR(255) NOT NULL, information VARCHAR(255) NOT NULL, PRIMARY KEY(requestdate, id));
+
+---
+-ability to scroll records from tables:
+mysql> pager less -SFX
+mysql> SELECT * FROM sometable;
+----
+To list users logged in to Mariadb:
+SELECT SUBSTRING_INDEX(host, ':', 1) AS host_short,
+       GROUP_CONCAT(DISTINCT user) AS users,
+       COUNT(*) AS threads
+FROM information_schema.processlist
+GROUP BY host_short
+ORDER BY COUNT(*), host_short;
+---
+mariabdb - list open sessions: https://dataedo.com/kb/query/mariadb/list-database-sessions
+---
+
+The mariadb api is the same in c as with mysql
+
+Questions:
+1)What is the difference between mariadb and other open/closed source databases? https://blog.panoply.io/a-comparative-vmariadb-vs-mysql
+...
+
+
+
+=======================================================================
+yum install php-mysqlnd php-pdo
+<html>
+<!-- https://codular.com/php-mysqli -->
+<!-- https://www.w3schools.com/php/php_ref_mysqli.asp -->
+
+	<h1>Welcome to Kito's website</h1>
+	<p>Please build out this site</p>
+	<?php
+
+	$db = new mysqli('localhost', 'root', 'redhat', 'kitosdb');
+
+	if($db->connect_errno > 0){
+    		die('Unable to connect to database [' . $db->connect_error . ']');
+	}
+
+	$sql = "SELECT * from personlist where lname like 'ra%';";	
+	
+	if(!$result = $db->query($sql)){
+	    die('There was an error running the query [' . $db->error . ']');
+	}
+	
+	while($row = $result->fetch_assoc()){
+		printf ("%s %s\n", $row["fname"], $row["lname"]);
+	echo '<br>';
+	}
+	
+	$result->free();
+
+	phpinfo();
+	?>
+</html>
+
+==========================================================
+
+Source: "https://softwareengineering.stackexchange.com/questions/190482/why-use-a-database-instead-of-just-saving-your-data-to-disk/190483#:~:text=A%20database%20is%20needed%20if,data%20is%20larger%20than%20memory."
+
+"Why use a database instead of just saving your data to disk"
+
+when to use a file:
+You have unstructured data in reasonable amounts that the file system can handle
+You don't care about structure, relationships
+You don't care about scalability or reliability (although these can be done, depending on the file system)
+You don't want or can't deal with the overhead a database will add
+You are dealing with structured binary data that belongs in the file system, for example: images, PDFs, documents, etc.
+--
+-A database is needed if you have multiple processes (users/servers) modifying the data. Then the database serves to prevent them from overwriting each others changes.
+-You also need a database when your data is larger than memory. Nowadays with the memory we have available, this does indeed makes the use of databases in many applications obsolete.
+-Your approach is definitely better than the nonsense of "in-memory databases". Which are essentially your approach, but with a lot of overhead added.
+---------------------
+
+Why use a database: https://www.linkedin.com/learning/programming-foundations-databases-2/why-use-a-database
+
+--------------------
+Advantage and Disadvantage of normalizing a database: https://www.techwalla.com/articles/advantages-disadvantages-of-normalizing-a-database
+--------------------
+
+How databases are used in the real world: https://www.techwalla.com/articles/how-are-databases-used-in-the-real-world
+---------------------

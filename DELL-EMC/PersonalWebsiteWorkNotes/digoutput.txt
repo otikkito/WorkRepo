@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.16.23-RH <<>> @8.8.8.8 kitojoseph.dyndns.org
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43022
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;kitojoseph.dyndns.org.		IN	A
+
+;; ANSWER SECTION:
+kitojoseph.dyndns.org.	27	IN	A	107.15.202.151
+
+;; Query time: 23 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8)
+;; WHEN: Mon Dec 26 09:47:26 EST 2022
+;; MSG SIZE  rcvd: 66
+

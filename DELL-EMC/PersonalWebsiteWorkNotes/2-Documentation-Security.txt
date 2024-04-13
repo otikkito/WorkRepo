@@ -1,0 +1,28 @@
+Security Documentation:
+----------------------
+*Top 14 Data Security Best Practice: https://www.netwrix.com/data_security_best_practices.html
+*What is Data Classification? : https://www.packetlabs.net/posts/data-classification/
+	Public: This information is public information, and can be openly shared on your website, discussed in public and with anyone. Public information as the name implies, is public,and does not require any additional controls when used.
+	
+	Internal: Internal information is company-wide and should be protected with limited controls. Internal information may include the employee handbook, various policies and company-wide memos. If disclosed, Internal information has a minimal impact to the business.
+
+	Confidential: Confidential information is team-wide and its use should be contained within the business. This information may include pricing, marketing materials, or contact information. If disclosed, Confidential information could negatively affect your business and ultimately your brand.
+
+	Restricted: Restricted information is highly sensitive and its use should be limited on a need-to-know basis. Restricted information is typically protected with a Non-disclosure Agreement (NDA) to minimize legal risk. Restricted information includes trade secrets, potentially identifiable information (PII), cardholder data (credit cards), or health information. If disclosed, there would be a significant financial or legal impact to the business.
+	
+*Computer Security Act of 1987: https://en.wikipedia.org/wiki/Computer_Security_Act_of_1987
+*Zero Trust
+*How SELinux improves Red Hat Enterprise Linux security: https://developers.redhat.com/articles/2023/09/21/how-selinux-improves-red-hat-enterprise-linux-security?sc_cid=7013a000003SuBuAAK
+*Advance Cybersecurity and Zero Trust Maturity: https://www.linkedin.com/events/advancecybersecurityandzerotrus7116095815844040705/theater/
+*What is Data In Transit vs. Data At Rest? : https://www.digitalguardian.com/blog/data-protection-data-in-transit-vs-data-at-rest
+*Crowdstrike: https://www.crowdstrike.com/
+
+SSL:
+----
+*Creating a Certificate Signing Request: https://access.redhat.com/solutions/221013
+	-> You must include the header and footer (-----BEGIN NEW CERTIFICATE REQUEST-----) when pasting the CSR.
+	->Certificate signing request: https://en.wikipedia.org/wiki/Certificate_signing_request
+*How to obtain a SSL certificate from Let’s Encrypt with a CSR: https://community.letsencrypt.org/t/how-to-obtain-a-ssl-certificate-from-lets-encrypt-with-a-csr/15942/1
+*Let's encrypt How it works: https://letsencrypt.org/how-it-works/
+*GoDaddy SSL: https://www.godaddy.com/web-security/ssl-certificate
+*What is Transport Layer Security (TLS)?: https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/

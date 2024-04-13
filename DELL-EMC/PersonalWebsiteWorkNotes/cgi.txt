@@ -1,0 +1,47 @@
+PHP learing: https://www.youtube.com/@ProgramWithGio
+
+@@@How the web works: HTTP and CGI explained: https://www.garshol.priv.no/download/text/http-tut.html
+@@@Output from the Common Gateway Interface: https://www.oreilly.com/library/view/cgi-programming-on/9781565921689/06_chapter-03.html
+@@@Apache httpd : Use CGI Scripts: https://www.server-world.info/en/note?os=CentOS_Stream_9&p=httpd&f=5
+# website
+Repo about website and cgi scripting
+
+I will be trying to create a website that access a database and uses cgi scripts. I will document my work here.
+
+
+*"CGI is protocol, it is most basic and most standard way to create dynamic pages."[1]
+
+*What is a dynamic web page" -> "A dynamic web page is a web page that displays different content each time it's viewed. For example, the page may change with the time of day, the user that accesses the webpage, or the type of user interaction. There are two types of dynamic web pages.
+
+CLIENT-SIDE SCRIPTING
+Web pages that change in response to an action within that web page, such as a mouse or a keyboard action, use client-side scripting.
+
+Client-side scripts generate client-side content. Client-side content is content that's generated on the user's computer rather than the server. In these cases, the user's web browser would download the web page content from the server, process the code that's embedded in the web page, and then display the updated content to the user.
+
+Scripting languages such as JavaScript and Flash allow a web page to respond to client-side events.
+
+SERVER-SIDE SCRIPTING
+Web pages that change when a web page is loaded or visited use server-side scripting. Server-side content is content that's generated when a web page is loaded. For example, login pages, forums, submission forms, and shopping carts, all use server-side scripting since those web pages change according to what is submitted to it.
+
+Scripting languages such as PHP, ASP, ASP.NET, JSP, ColdFusion and Perl allow a web page to respond to submission events."[2]
+
+"CGI (Common Gateway Interface) is language-agnostic.   You can write CGI in any language that can read from SDTDIN, access environment variables, and write to STDOUT. 
+
+From a practical standpoint, because all of the inputs and outputs are in the form of strings, it is generally preferable to write the CGI program in an language that has strong support for string processing.   Perl is the classic choice because of it's extremely flexible string handling characteristics, as well as having an extensive collection of libraries for facilitating CGI programming.   PHP is another popular choice.
+
+While CGI is unpopular and has a bad reputation, it is still used extensively, especially in shared hosting environments.   A great number of "modern" PHP and Rails programs are being transparently invoked via CGI in many deployments.   Most modern web programming frameworks abstract away the invocation mechanism, so the programmer neither knows nor cares if their code is being invoked by CGI or something more "advanced".
+
+Even if your code is being invoked via CGI it's generally preferable to use a framework versus dealing with the CGI interface yourself." [4]
+
+reference:
+
+[1] https://stackoverflow.com/questions/1162029/what-are-cgi-scripts-used-for-these-days
+
+[2] https://www.doteasy.com/web-hosting-articles/what-is-a-dynamic-web-page.cfm
+
+[3] http://www.ffnn.nl/pages/articles/linux/cgi-scripting-tips-for-bash-or-sh.php
+
+[4] https://www.quora.com/What-programming-language-do-we-need-to-learn-for-CGI-scripting-Why
+
+[5] http://www.yolinux.com/TUTORIALS/BashShellCgi.html
+

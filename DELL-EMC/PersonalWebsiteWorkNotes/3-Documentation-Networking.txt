@@ -1,0 +1,102 @@
+Networking Documentation:
+----------------------
+*Networking Learning: https://github.com/jonam/learning/tree/main/networking
+-Introduction to Linux IP Routing Fundamentals (Part 1): https://www.thegeekstuff.com/2012/04/ip-routing-intro/
+	-->7 Linux Route Command Examples (How to Add Route in Linux): https://www.thegeekstuff.com/2012/04/route-examples/
+	-->IP Routing: Linux Route Flags (U – Up, G – Gateway, H – Host): https://www.thegeekstuff.com/2012/05/route-flags/
+-2.5GBASE-T and 5GBASE-T: https://en.wikipedia.org/wiki/2.5GBASE-T_and_5GBASE-T
+===============================================
+@Switching is the process of moving data within networks. Switches are devices whose primary purpose is Switching. Devices communicating through a switch belong to the same IP network.
+	--->Switches perform three actions: 
+		Learn: Update MAC Address Table with mapping of Switch Port to Source MAC
+		Flood: Duplicate and send frame out all switch ports (except receiving port)
+		Forward: Use MAC Address Table to deliver Frame to appropriate switch port
+	--->Everything Switches do: https://youtu.be/AhOU2eOpmX0?si=kzRX0tSeXYkVW-UE
+-@Routers: 
+	-Network- logical grouping of hosts
+	-Routing is the process of moving data between networks
+	-Routers forward packet not destined to themselves
+	-Routers have and IP & MAC address for each Network they are connected to
+	-Routing Table ( Map of every network it knows about)
+		-Routing Table can be populated via three methods:
+			1)Direct Connected: Routes for the Networks which are attached
+			2)Static Routes: Routes manually provided by an Administrator
+			3)Dynamic Routes: Routes learned automatically from other Routers (Dynamic Routing Protocols: RIP, OSPF, BGP, EIGRP, IS-IS)
+		-*When Routers receive packets with an unknown Destination IP, the packet is dropped
+		-Routers also have ARP Tables- mapping L3 to L2 address
+			-Everything with an IP address has an ARP Table
+				-ARP Tables Start Empty- populated as needed with network traffic unlike Routing tables which have to be populated ahead of time
+		-Each Router:
+			*Looks up Destination IP in Routing Table to determine Next-Hop IP
+			*Adds a L2 header with Destination MAC next Router's MAC
+				*Performs ARP as necessary
+REF:Part 1: https://youtu.be/AzXys5kxpAM?si=EYszqDMwwdfQIq3H
+REF:Part 2: https://youtu.be/Ep-x_6kggKA?si=iZmTKNImMuJZYnEW
+===============================================
+-Practical Networking: https://www.youtube.com/@PracticalNetworking/featured
+-Gateway: https://www.techtarget.com/iotagenda/definition/gateway
+-What are Network Performance Metrics?: https://www.solarwinds.com/resources/it-glossary/network-metricshttps://www.solarwinds.com/resources/it-glossary/network-metrics
+-What Is Packet Loss? How to Fix It: https://www.solarwinds.com/resources/it-glossary/packet-loss
+	-->(# packets lost)/(# packet sent) X 100 = (percent packet loss)  | should be less than 1%
+	-->Frame errors reported via ifconfig: https://access.redhat.com/solutions/1189773
+	-->Exact meaning of RX 'errors' and 'frame' in ifconfig output?: https://serverfault.com/questions/185331/exact-meaning-of-rx-errors-and-frame-in-ifconfig-output
+	-->Fluke Networks LinkIQ Cable + Network Tester: https://www.fluke.com/en-us/product/network-cable-testers/copper/linkiq-100
+-What is "reverse DNS" and do I need it?: https://simpledns.plus/kb/153-what-is-reverse-dns-and-do-i-need-it
+	--->Forward vs Reverse DNS Lookup Zones: Do You Need Both?: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both
+	---> Reverse DNS lookups query DNS servers for a PTR (pointer) record; if the server does not have a PTR record, it cannot resolve a reverse lookup. PTR records store IP addresses with their segments reversed, and they append ".in-addr.arpa" to that.
+-Can multiple DNS names be used for the same IP? ( yes) : https://www.quora.com/Can-multiple-DNS-names-be-used-for-the-same-IP
+-101 Labs – CompTIA Network+: https://www.101labs.net/courses/101-labs-comptia-network/
+-In networking, when do I need to add a route according to ChatGPT?: https://chat.openai.com/share/c9358289-5d09-48fc-b522-5989705df2a1
+-VLAN Tagged vs Untagged – What is the difference?: https://afrozahmad.com/blog/vlan-tagged-vs-untagged/
+-Introduction To Networking Training - United States: https://www.theknowledgeacademy.com/us/courses/it-support-and-solution-courses/introduction-to-networking-training/
+-Network Troublshooting: https://www.comptia.org/content/guides/a-guide-to-network-troubleshooting
+-@@@IP Routing Explained: https://networklessons.com/cisco/ccna-routing-switching-icnd1-100-105/ip-routing-explained
+-@@@@:A-Packets: Unleash the Power of PCAP Analysis: https://apackets.com/
+Terms:
+-Bandwidth(network bandwidth): Network bandwidth is a measurement indicating the maximum capacity of a wired or wireless communications link to transmit data over a network connection in a given amount of time. Typically, bandwidth is represented in the number of bits, kilobits, megabits or gigabits that can be transmitted in 1 second. Synonymous with capacity, bandwidth describes data transfer rate. Bandwidth is not a measure of network speed -- a common misconception.
+Essentially, speed refers to the rate at which data can be transmitted, while the definition of bandwidth is the capacity for that speed.
+-Throughput: Throughput is a measure of how many units of information a system can process in a given amount of time. It is applied broadly to systems ranging from various aspects of computer and network systems to organizations.Historically, throughput has been a measure of the comparative effectiveness of large commercial computers that run many programs concurrently. Throughput metrics have adapted with the evolution of computing, using various benchmarks to measure throughput in different use cases.Several related terms -- throughput, bandwidth and latency -- are sometimes mistakenly interchanged. Network…
+-FQDN : A fully qualified domain name (FQDN) is the complete domain name for a specific computer, or host, on the internet. The FQDN consists of two parts: the hostname and the domain name. 
+
+Troubleshooting tools:
+@ping — A TCP/IP utility that transmits a datagram to another host, specified in the command. If the network is functioning properly, the receiving host returns the datagram.
+@tracert/traceroute —A TCP/IP utility that determines the route data takes to get to a particular destination. This tool can help you to determine where you are losing packets in the network, helping to identify problems.
+@nslookup — A DNS utility that displays the IP address of a hostname or vice versa. This tool is useful for identifying problems involving DNS name resolution.
+@ipconfig — A Windows TCP/IP utility that verifies network settings and connections. It can tell you a host’s IP address, subnet mask and default gateway, alongside other important network information.
+@ifconfig — A Linux or UNIX TCP/IP utility that displays the current network interface configuration and enables you to assign an IP address to a network interface. Like ipconfig on Windows, this command will tell you vital information about the network and its status.
+@iptables — A Linux firewall program that protects a network. You can use this tool if you suspect that your firewall may be too restrictive or too lenient.
+@netstat — A utility that shows the status of each active network connection. This tool is useful for finding out what services are running on a particular system.
+@tcpdump — A utility that is used to obtain packet information from a query string sent to the network interface. It’s available for free on Linux but can be downloaded as a command for Windows.
+@pathping — A TCP/IP command that provides information about latency and packet loss on a network. It can help you troubleshoot issues related to network packet loss.
+@nmap — A utility that can scan the entire network for various ports and the services that are running on them. You can use it to monitor remote network connections and get specific information about the network.
+@route — A command that enables manual updating of the routing table. It can be used to troubleshoot static routing problems in a network.
+@arp — A utility that supports the Address Resolution Protocol (ARP) service of the TCP/IP protocol suite. It lets the network admin view the ARP cache and add or delete cache entries. It can be used to address problems having to do with specific connections between a workstation and a host.
+@dig — A Linux or UNIX command-line tool that will display name server information. It can be used to troubleshoot problems in DNS name resolution.
+
+---
+There are three types of IPv6 addresses:
+-Global unicast addresses: They are routable on the internet and start with 2001:. The prefix for international unicast addresses comes from what routers convey in their network announcements. They are the same thing as the IPv4 public addresses. SLAAC, which stands for “stateless address autoconfiguration,” needs a block of 64 addresses. Internet authorities give address blocks to Internet service providers (ISPs) so that they can give them to their customers. Currently, the advice is to provide home sites with more than one 64. 
+-Unique local addresses: These addresses are meant to be used inside an internal network like a local area network. They are routable on the internal network but not on the internet. The address allocation space is segmented into two /8 spaces – fd00::/8 for those globally assigned and fd00::/8 for locally assigned addresses. Organizations can manually set addresses using the prefix fd00.
+-Link-local addresses: These addresses are meant to be used as an internal network. They are routable on the internal network but not on the internet. Further, they are analogous to the IPv4 address 169.254.0.0/16, allocated on the IPv4 network without a DHCP server. The link-local addresses start with the prefix fe80. Even if there is no routing, each IPv6 interface has to have a link-local address configured. This is essential.
+REF: https://www.spiceworks.com/tech/networking/articles/what-is-ipv6/#:~:text=There%20are%20three%20types%20of%20IPv6%20addresses%3A%201,to%20be%20used%20as%20an%20internal%20network.%20
+RFC 2460: IPv6 specification
+---
+What you need to know about IPv6: https://www.redhat.com/sysadmin/what-you-need-know-about-ipv6
+Reserved IP addresses (IPv4 and IPv6): https://en.wikipedia.org/wiki/Reserved_IP_addresses
+---
+
+
+---=
+Network training
+-Lecture Troubleshooting Network Connections: https://youtu.be/MVvgRXZRbCI?si=GzLOpVUubOT5WDno
+---=
+Configuring Routing on Linux (RHEL/CentOS): https://woshub.com/configuring-routing-linux-rhel-centos/
+---=
+
+REF:
+*https://www.techtarget.com/searchnetworking/definition/bandwidth#:~:text=Network%20bandwidth%20is%20a%20measurement,be%20transmitted%20in%201%20second.
+*https://www.techtarget.com/searchnetworking/definition/throughput?Offer=abMeterCharCount_var1
+*Configuring and managing networking:RED HAT ENTERPRISE LINUX 9:Managing network interfaces and advanced networking features: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_and_managing_networking/index
+Chapter 13. Changing a hostname (fqdn): https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_and_managing_networking/assembly_changing-a-hostname_configuring-and-managing-networking
+*https://kb.iu.edu/d/aiuv#:~:text=A%20fully%20qualified%20domain%20name,be%20mymail.somecollege.edu%20.
+*www.cloudflare.com/learning/dns/glossary/reverse-dns/

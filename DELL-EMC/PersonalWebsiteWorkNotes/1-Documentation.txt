@@ -1,0 +1,227 @@
+-RHEL 9 Documentation: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9
+-Customer Portal: https://access.redhat.com/
+-Product Downloads: https://access.redhat.com/downloads/
+-Red Hat Certifications: https://www.redhat.com/en/services/certifications
+-Red Hat Customer Service: https://access.redhat.com/support/contact/customerService/
+-Red Hat best practices for patch management: https://www.redhat.com/en/blog/best-practices-patch-management
+-Red Hat certified hardware: https://catalog.redhat.com/hardware
+-Red Hat Virtualization: https://www.redhat.com/en/technologies/virtualization/enterprise-virtualization
+-Red Hat OpenShift: https://www.redhat.com/en/technologies/cloud-computing/openshift
+-Red Hat OpenStack Platform: https://www.redhat.com/en/technologies/linux-platforms/openstack-platform
+-What is an sos report and how to create one in Red Hat Enterprise Linux? : https://access.redhat.com/solutions/3592
+-Chapter 12. Auditing the system: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/auditing-the-system_security-hardening
+-Chapter 15. Understanding control groups: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/setting-limits-for-applications_managing-monitoring-and-updating-the-kernel
+-Chapter 18. Installing kdump: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/installing-kdump_managing-monitoring-and-updating-the-kernel
+-Chapter 23. Analyzing a core dump: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/analyzing-a-core-dump_managing-monitoring-and-updating-the-kernel
+-Configure Linux system auditing with auditd: https://www.redhat.com/sysadmin/configure-linux-auditing-auditd
+-How to install EPEL on RHEL and CentOS Stream: https://www.redhat.com/sysadmin/install-epel-linux
+-As teaming is deprecated in RHEL 9, what is a suitable replacement?: https://access.redhat.com/solutions/6509691
+-How to configure an NTP server in RHEL 9: https://www.linkedin.com/pulse/how-configure-ntp-server-linux-meher-askri/
+-Red Hat Developer, Site used to register yearly : https://developers.redhat.com/
+-What's New in RHEL 9: https://www.unixsysadmin.com/rhel-9-resources/
+-Where is ABRT package in RHEL 9 ?: https://access.redhat.com/solutions/6765051
+	--> Recording application crashes with core dumps : https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/developing_c_and_cpp_applications_in_rhel_9/debugging-applications_developing-applications#recording-application-crashes-with-core-dumps_debugging-a-crashed-application
+-How To Install and Configure OpenSSL Certificate for Apache on REDHAT 8.5: https://youtu.be/YDcTA48rP7c
+-Integrating RHEL systems directly with Windows Active Directory: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/integrating_rhel_systems_directly_with_windows_active_directory/index
+-Favicon: https://en.wikipedia.org/wiki/Favicon
+	-What Is a Favicon and How to Make One for Your Website: https://www.wix.com/blog/2019/07/what-is-favicon-how-to-make/
+	-How to create favicon: https://www.digitalocean.com/community/tutorials/how-to-add-a-favicon-to-your-website-with-html
+	-How to create and install a favicon.ico: https://www.winterdrache.de/freeware/png2ico/favicon.html
+-Networking Sequence Diagrams: https://www.eventhelix.com/networking/
+-RHEL 9 networking: https://www.redhat.com/en/blog/rhel-9-networking-say-goodbye-ifcfg-files-and-hello-keyfiles/ncsu
+-C programming language standard: https://www.open-std.org/jtc1/sc22/wg14/
+-Data encapsulation: https://subscription.packtpub.com/book/cloud-and-networking/9781789349863/1/ch01lvl1sec14/data-encapsulation
+-Network Programming in C: https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fnetwork-programming-in-c%3Ftrk%3Dshare_ent_url%26shareId%3DSzkyr4kCQwC3fQAa6Sr%252Fzw%253D%253D
+-How to code raw sockets in C on Linux: https://www.binarytides.com/raw-sockets-c-code-linux/
+-Beej's Guide to Netork Programming: https://beej.us/guide/
+-How to Find All IP Addresses on a Network: https://www.makeuseof.com/find-all-ip-addresses-on-network/
+-6 tcpdump network traffic filter options: https://www.redhat.com/sysadmin/tcpdump-part-one
+-How to Read an RFC: https://www.ietf.org/blog/how-read-rfc/
+-Implementing an RFC: https://www.quora.com/What-are-the-ways-to-implement-a-RFC?fbclid=IwAR2sCqjdt8XKHCsOCj8r9RWlhw4jXI4PgxX0UWM42hpTt_Jnbcm7CS4Tcnw
+-Transmission Control Protocol (TCP) RFC 9293: https://www.rfc-editor.org/rfc/rfc9293
+-DNS related RFCs An up to date list of Domain Name System RFCs: https://www.statdns.com/rfc/
+-Uniform Resource Locators (URL): https://www.rfc-editor.org/rfc/rfc1738.html
+-Internet control message protocol: https://www.rfc-editor.org/rfc/rfc792
+-TCP/IP keepalive: https://www.youtube.com/watch?v=j8lgFaIajko  , RFC:https://www.rfc-editor.org/rfc/rfc1122#page-101
+-TCP Issues and Alternatives: https://intronetworks.cs.luc.edu/current/html/tcpB.html
+-TCP server-client implementation in c: https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/
+-How to check if port is in use on Linux or Unix : https://www.cyberciti.biz/faq/unix-linux-check-if-port-is-in-use-command/
+-TCPDump: Capture and Record Specific Protocols / Port : https://www.cyberciti.biz/faq/tcpdump-capture-record-protocols-port/
+-12 Best SNMP Monitoring Tools + Complete SNMP Guide : https://www.dnsstuff.com/snmp-monitoring-tools
+-Computer Network – Cheat Sheet : https://www.geeksforgeeks.org/computer-network-cheat-sheet/
+-RPC: https://en.wikipedia.org/wiki/Remote_procedure_call
+-Setting up a web server: https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Flearning-centos-linux-2%3Ftrk%3Dshare_ent_url%26shareId%3DceXl9uYqTYa%252BiSVOI7JzcQ%253D%253D
+-CGI application with Apache: https://www.rootusers.com/deploy-a-basic-cgi-application-with-apache/
+-Search engine optimization (SEO): https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fseo-foundations-14828080%3Ftrk%3Dshare_ent_url%26shareId%3DkhKU%252Fzr%252FQQ2x%252FJCqxiyi0A%253D%253D
+-Google Adsense: https://adsense.google.com/start/
+-Google Analytics: https://analytics.withgoogle.com/
+-National Vulnerability Database: https://nvd.nist.gov/
+-How to Secure Apache with Let’s Encrypt SSL Certificate on CentOS 8: https://www.tecmint.com/secure-apache-with-lets-encrypt-ssl-certificate-on-centos-8/
+-OpenSSL (Cryptography and SSL/TLS Toolkit): https://www.openssl.org/
+-Cybersecurity Framework:https://www.nist.gov/cyberframework
+-What is a CVE: https://www.redhat.com/en/topics/security/what-is-cve
+-CVE Details: https://www.cvedetails.com/
+-What's a CVE and how it affects you, how to search for one: https://www.youtube.com/watch?v=mNPuGhie6B4
+-To get network interrupts data and IRQ(Interrupt Request): [#watch -n 0.2 cat /proc/interrupts] use lspci -v to get IRQ : https://serverfault.com/questions/80542/alternative-to-proc-interrupts
+-Host multiple websites with ssl encryption in RHEL 8: https://youtu.be/ARa3_RkCsaE
+-Introduction to firewalld: https://www.liquidweb.com/kb/an-introduction-to-firewalld/
+-Network programming in c: https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fnetwork-programming-in-c%3Ftrk%3Dshare_ent_url%26shareId%3Df4h9OwzkTa6dgk7GyypXtA%253D%253D
+-Flush dns cache: https://devconnected.com/how-to-flush-dns-cache-on-linux/
+-Secure Shell (ssh): https://en.wikipedia.org/wiki/Secure_Shell
+-Wireshark Tutorial for BEGINNERS: https://youtu.be/OU-A2EmVrKQ
+-VisualEther: https://www.eventhelix.com/
+-Angry IP Scanner: https://angryip.org/
+-How to find third-party vulnerabilities in your Python code: https://www.redhat.com/sysadmin/find-python-vulnerabilities
+-Web-Based Enterprise Management: https://en.wikipedia.org/wiki/Web-Based_Enterprise_Management
+-How do I accept donations with PayPal: https://www.paypal.com/us/smarthelp/article/HELP200
+-Networking classes at North Carolina State Univeristy: https://www.networking.ncsu.edu/courses/?fbclid=IwAR2drITV3bNDZ3-uC1kjmy2V6Hb50_m9pTmZBMO3tfJDkiGl6_LCbcc2iCY
+-Digital Skills Bootcamps : https://digitalskills.continuingeducation.ncsu.edu/
+-Linux training and certification: https://training.linuxfoundation.org/
+-pam_tally - The login counter (tallying) module: https://linux.die.net/man/8/pam_tally
+-iPerf: https://openmaniak.com/iperf.php
+-iPerf3 to test network bandwidth: https://www.techtarget.com/searchnetworking/tip/How-to-use-iPerf-to-measure-throughput
+-How to disable laptop sleep/suspend when the lid is closed: https://access.redhat.com/solutions/3742121
+-Customizing GNOME desktop features: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/using_the_desktop_environment_in_rhel_8/customizing-gnome-desktop-features_using-the-desktop-environment-in-rhel-8
+-ASCII Art: http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20
+-Server world: https://www.server-world.info/en/
+-Introducing Cockpit: https://cockpit-project.org/
+-How to install Cockpit on RHEL 8 and RHEL 9: https://access.redhat.com/solutions/4386921
+-IP scanner: wget https://github.com/angryip/ipscan/releases/download/3.9.1/ipscan-3.9.1-1.x86_64.rp
+-How to find out which httpd.conf apache is using at runtime: https://serverfault.com/questions/12968/how-to-find-out-which-httpd-conf-apache-is-using-at-runtime
+-Core dump KB: https://access.redhat.com/solutions/56021 
+-Network File System (NFS) Version 4 Protocol: https://datatracker.ietf.org/doc/html/rfc7530
+-How SNMP works: https://youtu.be/vWZefoGNk5g?si=Uq8YGlDkbmFHCGxz
+-The best SNMP monitoring tools currently available: https://network-king.net/the-best-snmp-monitoring-tools-currently-available/
+-How to configure SNMP trap server RHEL: https://access.redhat.com/solutions/3848721
+-SNMP Traps: Definition, Types, Examples, Best Practices: https://www.netreo.com/blog/snmp-traps-definition-types-examples-best-practices/
+-Chapter 13. Configuring time synchronization: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/configuring-time-synchronization_configuring-basic-system-settings
+-Attack vector:  https://www.fortinet.com/resources/cyberglossary/attack-vector
+-Down for Everyone or Just Me: https://downforeveryoneorjustme.com/
+
+
+All things Microsoft Windows Website: Broadband IPv4 Address: 104.2.179.89 --> http://win2022kjdc.kitosdomain.com/
+DOD 8570 Certifications: https://resources.infosecinstitute.com/topic/the-ultimate-guide-to-dod-8570/
+
+A Beginner’s Introduction to Best Python Web Frameworks in 2022: https://www.stxnext.com/blog/beginners-introduction-python-frameworks/?utm_feeditemid=&utm_device=c&utm_term=&utm_source=google&utm_medium=cpc&utm_campaign=&hsa_cam=16072179998&hsa_grp=131605472086&hsa_mt=&hsa_src=g&hsa_ad=583381226355&hsa_acc=4807594886&hsa_net=adwords&hsa_kw=&hsa_tgt=dsa-1656043149832&hsa_ver=3&gad=1&gclid=CjwKCAjwjaWoBhAmEiwAXz8DBTGy4BYiU1JWAnoCeieb8zk_gu6ygabr0rJaTRY1Wa_ZPEy1yt-QTBoCph4QAvD_BwE
+
+
+
+
+miscellaneous notes:
+--------------------------
+-Route print Windows expalined: https://youtu.be/IiAzEtF9r0A
+-Addig Route in Windows machine: https://youtu.be/oywqJPkVziU
+-How to use the Windows route utility: https://youtu.be/2L8oPYkw26M
+-How to Add a Static TCP/IP Route to the Windows Routing Table: https://www.howtogeek.com/22/adding-a-tcpip-route-to-the-windows-routing-table/
+-How to Use Ethernet and WiFi at same time in Windows 10 [Tutorial]: https://www.youtube.com/watch?v=01yuzf578Yc
+-Introduction to network routing : https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fintroduction-to-network-routing%3Ftrk%3Dshare_ent_url%26shareId%3DrD4CFa8sSVGMp3TnZGIrWg%253D%253D
+-How to change network priority of connection on Windows 10: https://youtu.be/ig6gtgIW6As
+-How can I set the metric of a manually added route on Windows?: https://serverfault.com/questions/238695/how-can-i-set-the-metric-of-a-manually-added-route-on-windows
+-How to use iDRAC virtual console: https://youtu.be/N5pndMKDlnE
+-Initial installation – iDRAC Service Module: https://youtu.be/SAZfwi8hyOA
+-Trusted Platform Module TPM DELL (Official Dell Tech Support)-> What can verify that the server has been started with legitimate code?: -https://youtu.be/Romf6JZ_D6w
+-Integrating RHEL systems directly with Windows Active Directory: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/pdf/integrating_rhel_systems_directly_with_windows_active_directory/red_hat_enterprise_linux-9-integrating_rhel_systems_directly_with_windows_active_directory-en-us.pdf
+-Basic Prechecks Steps: RHEL Join With Active Directory using 'adcli', 'realm' and 'net' commands: https://access.redhat.com/solutions/5444941
+-How to join a Linux system to an Active Directory domain: https://www.redhat.com/sysadmin/linux-active-directory
+-How to setup Roaming User Profiles in Active Directory (AD) - Windows Server 2022: https://www.youtube.com/watch?v=E3bFMTlyBEk
+-What is NIC Teaming (Network Bonding) Or Link Aggregation? | Configure NIC Teaming in Linux: https://youtu.be/1S5uunc6pDY?si=PbvX69mRRRDQyzpw
+-VMware ESXi 7 server world: https://www.server-world.info/en/note?os=ESXi_7&p=download
+-Where are IIS log files located: https://stackify.com/where-are-iis-log-files-located/
+-Understanding Site Analysis Reports: https://learn.microsoft.com/en-us/iis/extensions/iis-search-engine-optimization-toolkit/understanding-site-analysis-reports
+-Dell PowerEdge: How to update the firmware via HTTPS: https://www.dell.com/support/kbdoc/en-us/000130533/dell-poweredge-how-to-update-the-firmware-via-https-connection-to-idrac
+-Machine Identity Management Explained in Plain English: https://www.strongdm.com/blog/machine-identity-management
+-FIPS 140-2 : https://en.wikipedia.org/wiki/FIPS_140-2
+-Wake-on-LAN: https://en.wikipedia.org/wiki/Wake-on-LAN
+-Packet Tracer - Troubleshoot Default Gateway Issues : https://youtu.be/f-IP5_stg3Q
+	-->Tech Acad https://www.youtube.com/@TechAcad
+$$$-How can I determine which network adapter my browser is using? How can I change it? : https://superuser.com/questions/160637/how-can-i-determine-which-network-adapter-my-browser-is-using-how-can-i-change
+	-->ForceBindIP: https://r1ch.net/projects/forcebindip 
+	-->How to force traffic on specific network adapter: https://stackoverflow.com/questions/26615677/how-to-force-traffic-on-specific-network-adapter
+	-->How does a socket know which network interface controller to use: https://stackoverflow.com/questions/4297356/how-does-a-socket-know-which-network-interface-controller-to-use
+	-->https://watch.spectrum.net/
+		--->https://www.spectrum.net/support
+What are the specific names for the various username formats in Windows?: https://superuser.com/questions/631963/what-are-the-specific-names-for-the-various-username-formats-in-windows#:~:text=When%20windows%20users%20are%20prompted%20to%20enter%20their,of%20formats%3A%201%20username%202%20username%40activedirectorydomain.example%203%20addomain%5Cusername
+	--> User Name Formats: https://learn.microsoft.com/en-us/windows/win32/secauthn/user-name-formats?redirectedfrom=MSDN
+	--> Any difference between DOMAIN\username and username@domain.local?: https://serverfault.com/questions/371150/any-difference-between-domain-username-and-usernamedomain-local
+		*username
+		*User Principal Name: username@activedirectorydomain.example
+		*Down-Level Logon Name: addomain\username
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Set up a Windows 2022 as a Domain Controller
+https://youtu.be/XFvFcsnhTSw
+-----------------
+Windows Server 2022 Essential Training:
+https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fwindows-server-2022-essential-training%3Ftrk%3Dshare_ent_url%26shareId%3DFXCPsg%252BwQgyrgwU6UEsxcg%253D%253D
+-----------------
+Windows server2022 DNS server: https://youtu.be/awRgw9ehmBI
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+-----------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	
+How to migrate to a new Domain Controller: https://www.experts-exchange.com/articles/35714/How-to-migrate-to-new-Domain-Controllers-a-Step-by-Step-guide.html
+Notable Windows Commands:
+-net view \\kitosdomain.com
+	C:\Users\Administrator>net view \\kitosdomain.com
+	Shared resources at \\kitosdomain.com
+	Share name  Type  Used as  Comment
+	
+	-------------------------------------------------------------------------------
+	NETLOGON    Disk           Logon server share
+	SYSVOL      Disk           Logon server share
+	The command completed successfully.
+-set user
+	C:\Users\Administrator>set user
+	USERDNSDOMAIN=KITOSDOMAIN.COM
+	USERDOMAIN=KITOSDOMAIN
+	USERDOMAIN_ROAMINGPROFILE=KITOSDOMAIN
+	USERNAME=Administrator
+	USERPROFILE=C:\Users\Administrator
+-ping -a <IP ADDRESS>
+-arp -a | more
+-route -p add 192.168.2.0 mask 255.255.255.0 192.168.3.1
+-net use Z: \\192.168.2.31\KJTestShare /PERSISTENT:YES
+	-->net use  Z: /delete
+-certutil -hashfile C:\file\path\my_file.exe SHA256
+-netplwiz
+-net group "<group>" /domain
+-net group "Domain Admins" /domain
+-net user  <userID> /domain
+-C:\Users\Administrator>w32tm /stripchart /computer:Win2022KJDC /dataonly /samples:10
+-ipconfig /flushdns
+-setspn -F -X
+-net statistics workstation
+-icacls
+-Hosts file windows location: C:\Windows\System32\drivers\etc\hosts
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	
+Notable Linux Commands:
+-nmap -sn 192.168.2.0/24	
+-dnf repoquery --requires --resolve <your package name>
+-dnf deplist <your package name>
+-rpm -qi DDBoostFS-7.9.0.10-1012346.rhel.x86_64.rpm
+-https://linuxize.com/post/how-to-mount-an-nfs-share-in-linux/
+	-->showmount --exports <my-server>
+	-->mount -t nfs 192.168.2.31:/data/col1 /root/mountpointnfs/
+-#watch -n 0.2 cat /proc/interrupts
+-snmpwalk -v 2c -c kitos-snmp-v2c kitostestddve.kitosdomain.com
+-#apachectl configtest
+-#git reset --hard origin/master
+-sha256sum <FiletToCheck>
+-md5sum <FiletToCheck>
+-sha1sum <FiletToCheck>
+-#nm-connection-editor
+-#timedatectl set-ntp false
+-#timedatectl set-time hh:mm:ss
+-sysctl -w net.ipv6.conf.all.disable_ipv6=1
+-hostnamectl set-hostname <fqdn>
+-#needs-restarting (yum-utils.noarch  --needs to be installed)
+-#getconf HOST_NAME_MAX , --> How many bits or bytes are there in a character? : https://stackoverflow.com/questions/4850241/how-many-bits-or-bytes-are-there-in-a-character
+-#netstat -tuln    ---> list open ports  or #lsof -i    or  #firewall-cmd --list-ports
+-#ethtool -S {device}  : man ethtool
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

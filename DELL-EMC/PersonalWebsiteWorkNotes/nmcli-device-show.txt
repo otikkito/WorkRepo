@@ -1,0 +1,55 @@
+GENERAL.DEVICE:                         wlp3s0
+GENERAL.TYPE:                           wifi
+GENERAL.HWADDR:                         40:9F:38:55:CC:B6
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     KitoJosephWirelessHome
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/ActiveConnection/5
+IP4.ADDRESS[1]:                         192.168.1.90/24
+IP4.GATEWAY:                            192.168.1.1
+IP4.ROUTE[1]:                           dst = 0.0.0.0/0, nh = 192.168.1.1, mt = 600
+IP4.ROUTE[2]:                           dst = 192.168.1.0/24, nh = 0.0.0.0, mt = 600
+IP4.DNS[1]:                             192.168.1.1
+IP4.DOMAIN[1]:                          lan
+IP6.ADDRESS[1]:                         2603:6080:a40:570::1921/128
+IP6.ADDRESS[2]:                         2603:6080:a40:570:bf11:df71:25e8:2fdd/64
+IP6.ADDRESS[3]:                         fe80::ad94:5d15:c339:528d/64
+IP6.GATEWAY:                            fe80::f669:42ff:fe6d:7eec
+IP6.ROUTE[1]:                           dst = 2603:6080:a40:570::1921/128, nh = ::, mt = 600
+IP6.ROUTE[2]:                           dst = 2603:6080:a40:570::/64, nh = fe80::f669:42ff:fe6d:7eec, mt = 600
+IP6.ROUTE[3]:                           dst = fe80::/64, nh = ::, mt = 1024
+IP6.ROUTE[4]:                           dst = ::/0, nh = fe80::f669:42ff:fe6d:7eec, mt = 600
+IP6.DNS[1]:                             2603:6080:a40:570::1
+IP6.SEARCHES[1]:                        lan
+
+GENERAL.DEVICE:                         enp2s0
+GENERAL.TYPE:                           ethernet
+GENERAL.HWADDR:                         AC:E2:D3:3B:E9:B2
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          30 (disconnected)
+GENERAL.CONNECTION:                     --
+GENERAL.CON-PATH:                       --
+WIRED-PROPERTIES.CARRIER:               off
+IP4.GATEWAY:                            --
+IP6.GATEWAY:                            --
+
+GENERAL.DEVICE:                         p2p-dev-wlp3s0
+GENERAL.TYPE:                           wifi-p2p
+GENERAL.HWADDR:                         (unknown)
+GENERAL.MTU:                            0
+GENERAL.STATE:                          30 (disconnected)
+GENERAL.CONNECTION:                     --
+GENERAL.CON-PATH:                       --
+
+GENERAL.DEVICE:                         lo
+GENERAL.TYPE:                           loopback
+GENERAL.HWADDR:                         00:00:00:00:00:00
+GENERAL.MTU:                            65536
+GENERAL.STATE:                          10 (unmanaged)
+GENERAL.CONNECTION:                     --
+GENERAL.CON-PATH:                       --
+IP4.ADDRESS[1]:                         127.0.0.1/8
+IP4.GATEWAY:                            --
+IP6.ADDRESS[1]:                         ::1/128
+IP6.GATEWAY:                            --
+IP6.ROUTE[1]:                           dst = ::1/128, nh = ::, mt = 256

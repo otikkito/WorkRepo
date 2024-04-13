@@ -1,0 +1,39 @@
+What is HTTPS? : https://www.cloudflare.com/learning/ssl/what-is-https/
+
+prerequisites
+-you need to trust the public key cryptography and signature works
+-Public key, private key
+
+
+
+
+
+		          protocol
+				-->Give me youtube.com
+Your browser	<--Sure, here's my certificate, containing my public key. It was signed by Google CA              https://youtube.com
+				-->I trust Google CA, so looks like you are indeed who you say you are
+				    I have created a new secret key and encrypted it with your public key
+				<--> we are the only two machine on the entire internet who know this new secret key   
+				     From now on let's encrypt all of our communication with this key!
+   
+   
+Certificate Authority
+-certificate signing request
+-key pair
+-automation of certificates with Kubernetes
+
+Further reasearch areas:
+-Communication behavior of no or expired certificates on a website  
+
+REF:
+-Automatic Certificate Management Environment (ACME): https://datatracker.ietf.org/doc/html/rfc8555
+-Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile: https://datatracker.ietf.org/doc/html/rfc5280
+-How quantum computing will change SSL as we know it: https://www.ssls.com/blog/how-quantum-computing-will-change-ssl-as-we-know-it/
+	--> Keeping secrets in a quantum world: https://www.nature.com/articles/d41586-023-03336-4
+-Redirect HTTP to HTTPS in Apache: https://linuxize.com/post/redirect-http-to-https-in-apache/
+-How to redirect HTTP traffic to HTTPS in Apache HTTPD: https://access.redhat.com/solutions/542183
+-Host Multiple Websites With SSL Encryption in RHEL 8 | Configure HTTPS Apache Server | Nehra Classes: https://youtu.be/ARa3_RkCsaE
+-Apache redirect from http to https not working: https://serverfault.com/questions/420272/apache-redirect-from-http-to-https-not-working
+-SSL, TLS, HTTPS Explained: https://youtu.be/j9QmMEWmcfo
+-Why are self signed certificates not trusted and is there a way to make them trusted?: https://security.stackexchange.com/questions/112768/why-are-self-signed-certificates-not-trusted-and-is-there-a-way-to-make-them-tru
+

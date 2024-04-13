@@ -1,0 +1,33 @@
+Do you know these 5 Linux IPC mechanisms?
+
+Inter-process communication (IPC) is a fundamental concept in UNIX-like operating systems like Linux that enables processes to exchange data. Here's an overview of the key IPC mechanisms.
+
+1. Pipe
+
+A pipe is a mechanism for inter-process communication that uses a shared file descriptor, allowing one process to write data that another process can read.
+
+For example, in a shell script, a pipe can be used to filter log files for errors using a series of commands:
+
+cat /var/log/syslog | grep 'error' | less
+
+2. Message Queue
+
+Message queues allow processes to exchange messages in a FIFO (first-in, first-out) manner. They are useful in scenarios where asynchronous communication is needed.
+
+For instance, a server process might send jobs to a queue, which multiple worker processes can read and process whenever they are ready.
+
+3. Signal
+
+A signal is used to notify a process that a specific event has occurred. For example, the SIGKILL signal can be sent to a process to immediately terminate it, which is particularly useful when a process becomes unresponsive.
+
+4. Semaphore
+
+Semaphores are used to control access to a common resource by multiple processes. They can be used to avoid race conditions, like when two processes need to write to a shared file.
+
+5. Shared Memory
+
+Shared memory allows multiple processes to access the same memory space. It is fast because data does not need to be copied between the client and server.
+
+A use case is a program that manipulates a large image or video frame, where multiple processes can access and process different parts of the image simultaneously.
+
+These IPC mechanisms are sometimes combined to enable efficient process communication. Have you seen examples of these being used together in an application?

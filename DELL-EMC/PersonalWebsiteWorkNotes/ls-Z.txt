@@ -1,0 +1,8 @@
+unconfined_u:object_r:httpd_sys_content_t:s0 biltmore-estate
+unconfined_u:object_r:httpd_sys_content_t:s0 botanicgarden
+unconfined_u:object_r:httpd_sys_content_t:s0 charleston-trip
+unconfined_u:object_r:httpd_sys_content_t:s0 codeForThisPage
+unconfined_u:object_r:httpd_sys_content_t:s0 Docs
+unconfined_u:object_r:httpd_sys_content_t:s0 index.html_b
+unconfined_u:object_r:httpd_sys_content_t:s0 index.php
+unconfined_u:object_r:httpd_sys_content_t:s0 workpics

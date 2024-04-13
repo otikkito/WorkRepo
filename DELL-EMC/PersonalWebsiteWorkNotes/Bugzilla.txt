@@ -1,0 +1,184 @@
+Bugzilla: https://www.bugzilla.org/
+Bugzilla Install: https://bugzilla.readthedocs.io/en/latest/installing/linux.html
+
+TODO
+*$$$Create a installation guide if possible without using epel and just using bugzilla source code and RHEL core repos then build a bugzilla rpm package for RHEL 9
+	-->How to install Bugzilla in Red Hat Enterprise Linux  9 without using EPEL according to ChatGPT: https://chat.openai.com/share/8e22fb06-283b-44b0-9c82-4bddb010a302
+
+Bugzilla Linux install: https://bugzilla.readthedocs.io/en/latest/installing/linux.html
+=====================================================================================================================================================
+Bugzilla Installation in Linux | Install & Configure Bugzilla 5 in RHEL 7 (CentOS7) | Nehra Classes: https://youtu.be/DBjymRifjHk?si=V92KhY0sHdpAe9DQ
+Bugzilla Installation in Linux | Install & Configure Bugzilla 5 in RHEL 7 (CentOS7) | Nehra Classes 
+*****
+Bugzilla is a free and open source bug following and programming testing tool which is written in perl and use mysql as a backend database.
+It is very useful tool to track the bug and change code of the application.
+
+# yum update -y
+
+# yum install epel-release yum-utils -y
+
+# yum install httpd mariadb mariadb-server httpd-devel mod_ssl mod_ssl mod_perl mod_perl-devel mariadb-devel php-mysql gcc gcc-c++ graphviz graphviz-devel patchutils gd gd-devel wget perl* -y
+
+# systemctl start httpd
+# systemctl enable httpd
+# systemctl start mariadb
+# systemctl enable mariadb
+
+# mysql_secure_installation
+
+# systemctl restart mariadb
+
+# mysql -u root -p
+
+create database bugzilladb;
+CREATE USER bug@localhost IDENTIFIED BY "bug";
+GRANT ALL ON bugzilladb.* TO bug@localhost;
+FLUSH PRIVILEGES;
+exit
+
+# wget http://ftp.mozilla.org/pub/webtools/b...
+
+# tar -xvzf bugzilla-5.0.tar.gz
+
+# mv bugzilla-5.0 /var/www/html/bugzilla
+
+# chown -R apache:apache /var/www/html/bugzilla
+
+# cd /var/www/html/bugzilla/
+
+# /usr/bin/perl install-module.pl --all
+
+# vi /var/www/html/bugzilla/localconfig
+
+$db_host = 'localhost';
+$db_name = 'bugzilladb';
+$db_user = 'bug';
+$db_pass = 'bug';
+
+Save and close the file.
+
+# cd /var/www/html/bugzilla/
+
+# ./checksetup.pl
+
+# vi /etc/httpd/conf.d/bugzilla.conf
+
+# systemctl restart httpd.service
+
+# sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
+# sudo firewall-cmd --reload
+
+# setenforce 0
+
+Test and access the installation of Bugzilla
+
+# /var/www/html/bugzilla/testserver.pl http://192.168.1.136
+
+The output will resemble the following:
+TEST-OK Webserver is running under group id in $webservergroup.
+TEST-OK Got padlock picture.
+TEST-OK Webserver is executing CGIs via mod_cgi.
+TEST-OK Webserver is preventing fetch of http://192.168.1.136/localconfig.
+TEST-OK GD version 2.68, libgd version 2.0.34; Major versions match.
+TEST-OK GD library generated a good PNG image.
+TEST-OK Chart library generated a good PNG image.
+TEST-OK Template::Plugin::GD is installed.
+
+Finally, point your favorite web browser to http://192.168.1.136 to access your Bugzilla site.
+
+#NehraClasses #Bugzilla #LinuxTraining
+=====================================================================================================================================================
+Consultants for bugzilla: https://www.bugzilla.org/support/consulting.html 
+Name: LinuxCertified, Inc.
+Website: http://www.linuxcertified.com/
+Services: Bugzilla consulting, developing, customizing. Other Open-Source based development tools supported as well.
+Primary Location: Sunnyvale, CA, USA
+Will Work: World Wide, Can Work Remotely
+Contact: info@linuxcertified.com
+Comment: We are a open-source expertise company - with extensive experience in installing, customizing and maintaining development tools including Bugzilla.
+
+
+Installation: https://bugzilla.readthedocs.io/en/5.0/installing/linux.html#linux-config-database
+database setup: https://bugzilla.readthedocs.io/en/5.0/installing/mysql.html#mysql
+HowTo: https://www.guru99.com/bugzilla-tutorial-for-beginners.html
+Configuration: https://techrideradmin.blogspot.com/2019/01/how-to-install-and-configure-bugzilla-on-centos-7-step-by-step-guide.html
+Buzilla Tutorial: https://www.tutorialspoint.com/bugzilla/index.htm
+Bugzilla Installation: https://www.howtoforge.com/tutorial/install-bugzilla-50-on-centos-7/
+Building a rpm package: https://opensource.com/article/18/9/how-build-rpm-packages
+
+Bugzilla leanring objectives:
+1. Time management
+2. Creating new products and/or feature enhancements
+3. Bug tracking
+
+To subscribe a machine:
+*ensure the system has a good hostname
+#hostnamectl set-hostname <hostname>
+#reboot   (To have new hostname take effect)
+From the gnome desktop use network manager to setup network
+#subscription-manager register 
+#subscription-manager attach --auto
+
+
+
+Install guest additions on the guest operating system via Virtualbox:
+#su
+#dnf update -y
+#dnf groupinstall "Development Tools"
+#dnf install elfutils-libelf-devel 
+#reboot
+#run VBoxLinuxAdditions.run 
+#reboot
+
+Install guide: Attempt made with (Rhel 8.1 server with GUI); First subscribe the system and install Guest Additions.
+1. enable epel :#dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm  -> not sure if needed 
+2. #dnf update -y
+3. #dnf install -y mariadb-server.x86_64 httpd php-mysqlnd.x86_64 php perl-Memoize.noarch perl-autodie perl-CPAN.noarch
+4. #systemctl enable mariadb
+5. #systemctl start mariadb 
+6. #systemctl start httpd
+7. #systemctl enable httpd
+8. #mysql_secure_installation
+9. #mysql -u root -p
+MariaDB [(none)]> create database bugzilladb;
+MariaDB [(none)]> CREATE USER bug@localhost IDENTIFIED BY "bug";
+MariaDB [(none)]> GRANT ALL ON bugzilladb.* TO bug@localhost;
+MariaDB [(none)]> FLUSH PRIVILEGES;
+MariaDB [(none)]> exit
+10. download in /var/www/html/: #wget https://ftp.mozilla.org/pub/mozilla.org/webtools/bugzilla-5.0.6.tar.gz
+11. tar -xvf bugzilla-5.0.6.tar.gz
+12. mv /var/www/html/bugzilla-5.0.6 /var/www/html/bugzilla
+13. #cd /var/www/html/bugzilla/
+14. from the /var/www/html/bugzilla directory run:#perl install-module.pl --all
+15. from the /var/www/html/bugzilla directory run:# ./checksetup.pl
+16. vim /var/www/html/bugzilla/localconfig 
+Change the database parameter as shown below
+$db_host = 'localhost';
+$db_name = 'bugzilladb';
+$db_user = 'bug';
+$db_pass = 'bug';
+Save and close the file.
+16. enable cgi scipts in apache /etc/httpd/conf/httpd.conf
+in the <Directory "/var/ww/html">
+...
+Options Indexes FollowSymLinks ExecCGI
+</Directory>
+<IfModule mime_module>
+...
+AddHandler cgi-script .cgi
+</IfModule>
+<IfModule dir_module>
+    DirectoryIndex index.html index.cgi
+</IfModule>
+
+17. # systemctl restart httpd
+18.<Need to configure selinux> I disabled it for testing purposes (#setenforce 0)  //NSA //https://en.wikipedia.org/wiki/Security-Enhanced_Linux
+19. #./checksetup.pl
+20. #./testserver.pl http://127.0.0.1/bugzilla
+=====================================================================================================================================================
+
+--------------------------------------------------------------
+notes
+-Bugzilla guide: https://www.guru99.com/bugzilla-tutorial-for-beginners.html
+-Bugzilla tutorial: https://www.tutorialspoint.com/bugzilla/index.htm
+--dnf repoquery --requires --resolve <your package name>

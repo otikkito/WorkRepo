@@ -1,0 +1,28 @@
+Backup and Archive Documentation:
+---------------------------------
+*RHEL Chapter 9. Recovering and restoring a system: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_recovering-and-restoring-a-system_configuring-basic-system-settings
+*Backup and Restore: https://docs.rockylinux.org/books/admin_guide/09-backups/
+*How to use tar to backup and restore folders and servers: https://snapshooter.com/learn/linux/tar-backup-server
+*Should You Use DVDs for Data Storage?: https://www.howtogeek.com/should-you-use-dvds-for-data-storage/
+*How to schedule jobs using the Linux 'cron' utility: https://www.redhat.com/sysadmin/linux-cron-command
+
+@@@Units of information(i.e. kilo,kibi,etc) : https://en.wikipedia.org/wiki/Units_of_information
+	---> Dimensional analysis: https://en.wikipedia.org/wiki/Dimensional_analysis
+	---> Capacity planning: https://en.wikipedia.org/wiki/Capacity_planning
+		-->Optimize IT Resources with IT Capacity Management: https://www.smartsheet.com/content/it-capacity-management
+
+
+
+Notable Commands:
+----------------
+*#rsync
+*#tar
+*#cpio
+*#wget
+*#wget --recursive --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-check-certificate http://kitojoseph.dyndns.org
+*tar -czvf archive.tar.gz /path/to/directory
+*#tar -cvzfr compressedTarBackupWebsite.tar www/
+*tar xvzf tarfile.tar.gz
+*#tar cvfz backWebsite.tar.gz /var/www
+#tar cvfz backWebsite-4-1-2024.tar.gz /var/www/
+

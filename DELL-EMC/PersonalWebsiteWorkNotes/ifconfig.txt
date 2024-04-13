@@ -1,0 +1,27 @@
+enp2s0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether ac:e2:d3:3b:e9:b2  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 2421460  bytes 83753437272 (78.0 GiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2421460  bytes 83753437272 (78.0 GiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlp3s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500    (The Wireless NIC that I use to host the webserver.)
+        inet 192.168.1.90  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 2603:6080:a40:570::1921  prefixlen 128  scopeid 0x0<global>
+        inet6 fe80::ad94:5d15:c339:528d  prefixlen 64  scopeid 0x20<link>
+        inet6 2603:6080:a40:570:bf11:df71:25e8:2fdd  prefixlen 64  scopeid 0x0<global>
+        ether 40:9f:38:55:cc:b6  txqueuelen 1000  (Ethernet)
+        RX packets 2755285  bytes 543689477 (518.5 MiB)
+        RX errors 0  dropped 1286  overruns 0  frame 0
+        TX packets 6992875  bytes 4321443200 (4.0 GiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+

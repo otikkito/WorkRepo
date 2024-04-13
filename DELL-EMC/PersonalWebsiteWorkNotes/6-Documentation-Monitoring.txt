@@ -1,0 +1,163 @@
+Monitoring and Management:
+-------------------------
+*Out-of-band management: https://en.wikipedia.org/wiki/Out-of-band_management
+	-->Integrated Dell Remote Access Controller (iDRAC): https://www.dell.com/en-us/lp/dt/open-manage-idrac
+	-->Dell DRAC: https://en.wikipedia.org/wiki/Dell_DRAC
+*Chapter 2. Nagios Core installation and configuration: https://access.redhat.com/documentation/en-us/red_hat_ceph_storage/4/html/monitoring_ceph_with_nagios_guide/nagios-core-installation-and-configuration
+*Chapter 7. Monitoring performance with Performance Co-Pilot: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/monitoring_and_managing_system_status_and_performance/monitoring-performance-with-performance-co-pilot_monitoring-and-managing-system-status-and-performance
+*Managing systems using the RHEL 9 web console: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/managing_systems_using_the_rhel_9_web_console/index
+*Monitoring and managing system status and performance: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/monitoring_and_managing_system_status_and_performance/index
+*How to install Nagios on RHEL 9  according to ChatGPT: https://chat.openai.com/share/ac79ccc3-76f5-4b9e-9b25-ac1012f88ebf
+*Splunk: https://www.splunk.com/
+*What is a free SNMP manager that can receive traps and take in an MIB file for monitoring in Red Hat Enterprise Linux 9 according to ChatGPT: https://chat.openai.com/share/65eea370-2dae-4ac0-b8ca-b0e420f83bfa
+*ManageEngine Free SNMP MIB Browser: https://www.manageengine.com/products/mibbrowser-free-tool/
+*MIB browser: https://ireasoning.com/mibbrowser.shtml
+*ireasoning networks: https://ireasoning.com/
+*@SNMP, MIBs and OIDs – an overview: https://www.paessler.com/info/snmp_mibs_and_oids_an_overview
+*insights-client.noarch: https://console.redhat.com/insights
+*SNMP RFCs: https://snmp.com/protocol/snmp_rfcs.shtml
+What is SNMP?: https://www.site24x7.com/network/what-is-snmp.html
+*What is SNMP? Basic Tutorial on NMS, MIBs, OIDs, Traps & Agents: https://www.pcwdld.com/what-is-snmp-and-tutorial/
+*SNMP Traps: Definition, Types, Examples, Best Practices: https://www.netreo.com/blog/snmp-traps-definition-types-examples-best-practices/
+*The SNMP Monitoring Ultimate Guide: Components, Versions & Best Tools To Use Today: https://www.splunk.com/en_us/blog/learn/snmp-monitoring.html
+*@@@@The SNMP Management Information Base (MIB): https://learn.microsoft.com/en-us/windows/win32/snmp/the-snmp-management-information-base-mib-
+*@@@@SNMP Utilities: https://learn.microsoft.com/en-us/windows/win32/snmp/snmp-utilities
+*APC UPS Network Management Card 3 with Environmental Monitoring: https://www.apc.com/us/en/product/AP9641/apc-ups-network-management-card-3-with-environmental-monitoring/
+	-->Smart Connect: https://smartconnect.apc.com/
+*OpenBMC: https://github.com/openbmc/openbmc
+-----
+iDRAC
+-----
+racadm>>racadm get iDRAC.SNMPAlert.1
+racadm>>help
+
+ help                 -- Display list of RACADM sub commands with help string
+ help [subcommand]    -- display usage summary for a subcommand
+ arp                  -- display the networking ARP table
+ autoupdatescheduler  -- Automatic Platform Update of the devices on the server.
+ bezelfilter          -- perform a Bezel Filter Life reset operation
+ bioscert             -- Secure Boot Certificate Management operations
+ biosscan             -- Performs BIOS live scanning or creates a recurrent job for live scanning.
+ clearasrscreen       -- clear the last ASR (crash) screen
+ clearpending         -- clear pending attribute(s) value of a Device Class
+ closessn             -- close a session
+ clrsel               -- clear the System Event Log (SEL)
+ cmreset              -- perform a Chassis Manager reset operation
+ coredump             -- display the RAC coredump files
+ coredumpexport       -- Export the RAC coredump files
+ coredumpdelete       -- Deletes the core files
+ driverpack           -- display driverpack info
+ debug                -- Field Service Debug Authorization facility commands
+ eventfilters         -- Alerts configuration commands
+ exposeisminstallertohost -- Support Assist operations.
+ fwupdate             -- update the RAC firmware
+ get                  -- display RAC configuration properties
+ gethostnetworkinterfaces -- Display host network interface details
+ getled               -- Get the state of the LED on a module.
+ getniccfg            -- display current network settings
+ getraclog            -- display the RAC log
+ getractime           -- display the current RAC time
+ getremoteservicesstatus -- display remote services status
+ getsel               -- display records from the System Event Log (SEL)
+ getsensorinfo        -- display system sensors
+ getssninfo           -- display session information
+ getsvctag            -- display service tag information
+ getsysinfo           -- display general RAC and system information
+ gettracelog          -- display the RAC diagnostic trace log
+ getuscversion        -- Deprecated: display the current USC version details
+ getversion           -- display the current version details
+ groupmanager         -- Groupmanager commands
+ heatermanager        -- Display Heater Manager information
+ httpsbootcert        -- Bios HTTPS Boot Certificate Management operations
+ ifconfig             -- display network interface information
+ ilkm                 -- Commands for LKM support in iDRAC(iLKM).
+ inlettemphistory     -- inlet temperature history operations
+ idmconfig            -- modify RAC configuration properties through IDM
+ license              -- License Manager commands
+ lclog                -- LCLog operations
+ frontpanelerror      -- hide LCD errors - color amber to blue
+ netstat              -- display routing table and network statistics
+ pcieslotview         -- Displays PCIe Slot details
+ ping                 -- send ICMP echo packets on the network
+ ping6                -- send ICMP echo packets on the network
+ plugin               -- Plugin operations
+ racdump              -- display RAC diagnostic information
+ racreset             -- perform a RAC reset operation
+ racresetcfg          -- restore the RAC configuration to factory defaults
+ recover              -- Recover firmware to its previous version.
+ remoteimage          -- make a remote ISO image available to the server
+ remoteimage2         -- make a remote ISO image available to the server
+ rollback             -- Rollback firmware to its previous version.
+ sekm                 -- SEKM commands
+ serialcapture        -- Serial Data Capture Commands
+ serveraction         -- perform system power management operations
+ set                  -- modify RAC configuration properties
+ setgpu               -- GPU baseboard management
+ setled               -- Set the state of the LED on a module.
+ setniccfg            -- modify network configuration properties
+ sshpkauth            -- manage SSH PK authentication keys on the RAC
+ sslcertdelete        -- delete an SSL certificate on the iDRAC
+ sslcertview          -- view SSL certificate information
+ sslcsrgen            -- generate a certificate CSR from the RAC
+ sslencryptionstrength -- Deprecated: Display or modify the SSL Encryption strength.
+ sslresetcfg          -- Restores the web-server certificate to factory defaults.
+ supportassist        -- Support Assist operations.
+ swinventory          -- Display the list of S/W Installed on the server.
+ switchconnection     -- Display physical mapping of switch ports
+ to server ports and iDRAC dedicated port
+ systemerase          -- Performs system erase on a selected component.
+ testemail            -- test RAC e-mail notifications
+ testtrap             -- test RAC SNMP trap notifications
+ testalert            -- test RAC SNMP - FQDN trap notifications
+ traceroute           -- print the route packets trace to network host
+ traceroute6          -- print the route packets trace to network host
+ techsupreport        -- Tech Support Report operations.
+ usercertview         -- view user certificate information
+ vflashpartition      -- manage partitions on the vFlash SD card
+ vflashsd             -- perform vFlash SD Card initialization
+ vmdisconnect         -- disconnect Virtual Media connections
+ raid                 -- Monitoring and Inventory of H/W RAID connected to the server.
+ storage              -- Monitoring and Inventory of H/W RAID connected to the server.
+ hwinventory          -- Monitoring and Inventory of H/W NICs connected to the server.
+ nicstatistics        -- Statistics for NICs connected to the server.
+ infinibandstatistics -- Statistics for InfiniBand Devices connected to the server.
+ fcstatistics         -- Statistics for FCs connected to the server.
+ networktransceiverstatistics -- Statistics for NicTransceivers connected to the server.
+ update               -- Platform Update of the devices on the server
+ jobqueue             -- Jobqueue of of the jobs currently scheduled
+ sensorsettings       -- Set the sensor threshold levels.
+ diagnostics          -- Remote Diagnostic commands
+ systemperfstatistics -- Display or Modify System Performance Statistics
+ ackdriveremoval      -- Acknowledge the intentional drive removal and clear the amber state of chassis LED to healthy state
+ witnessnodepoweraction -- perform witness node power management operations
+
+ Groups
+
+ BIOS                -- Configuration of BIOS attributes
+ iDRAC               -- Configuration of iDRAC attributes
+ LifecycleController -- Configuration of LifecycleController attributes
+ Nic                 -- Configuration of NIC attributes
+ Storage             -- Configuration of Storage attributes
+ System              -- Configuration of System attributes
+ FC                  -- Configuration of Fiber Channel attributes
+ InfiniBand          -- Configuration of InfiniBand attributes
+
+For Help on configuring the properties of a group - racadm help set
+
+-----------------------------------------------------------------------
+
+To configure SNMP destination:
+	Set the SNMP trap destination for SNMPv3: racadm set idrac.SNMP.Alert.<index>.DestAddr <IP address>
+	Set SNMPv3 users for trap destinations: racadm set idrac.SNMP.Alert.<index>.SNMPv3Username <user_name>
+	Enable SNMPv3 for a user: racadm set idrac.users.<index>.SNMPv3Enable Enabled
+	To test the trap, if required: racadm testtrap -i <index> 
+
+Commands:
+---------
+root@rhel-9-X ~]# rpm -qa | grep net-snmp
+net-snmp-libs-5.9.1-11.el9_2.x86_64
+net-snmp-utils-5.9.1-11.el9_2.x86_64
+net-snmp-agent-libs-5.9.1-11.el9_2.x86_64
+net-snmp-5.9.1-11.el9_2.x86_64
+#snmpwalk -v 2c -c kitos-snmp-v2c kitostestddve.kitosdomain.com
+

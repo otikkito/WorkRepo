@@ -1,0 +1,39 @@
+-Basic Features For Apache HTTP Server: https://www.xsofthost.com/help/basic-features-for-apache-http-server/
+-Chapter 1. Setting up the Apache HTTP web server: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_deploying-web-servers-and-reverse-proxies
+-Http version: https://en.wikipedia.org/wiki/HTTP
+-How does browser know which version of HTTP it should use when sending a request?: https://superuser.com/questions/1659248/how-does-browser-know-which-version-of-http-it-should-use-when-sending-a-request
+-@@-How to find out which httpd.conf apache is using at runtime: https://serverfault.com/questions/12968/how-to-find-out-which-httpd-conf-apache-is-using-at-runtime
+-@@How can I view the complete httpd configuration?: https://stackoverflow.com/questions/27152943/how-can-i-view-the-complete-httpd-configuration
+-Example Apache httpd.conf File and Important Settings: https://linuxhint.com/apache-httpd-configuration/
+-Apache Tomcat: https://tomcat.apache.org/
+	-->https://en.wikipedia.org/wiki/Apache_Tomcat
+
+
+------------------
+Apache commands
+------------------
+#apachectl configtest
+------------------
+
+------------------
+Session - 1 Selenium with Python: https://youtu.be/2DD-ynCIZ4w?si=INFxspyQXFKJZXyy
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Top Automation Testing Tools:
+-Selenium : https://www.selenium.dev/
+-Appium
+-Katalon
+-Ranorex
+-TestComplete
+-IBM Rational Functional Tester : https://www.ibm.com/products/devops-test?utm_content=SRCWW&p1=Search&p4=43700074599257225&p5=p&gclid=97954782d742126f2e78219a9575175e&gclsrc=3p.ds&msclkid=97954782d742126f2e78219a9575175e
+-Tricentis Tosca
+-Testim
+-Micro Focus UFT
+-Eggplant
+-Telerik Test Studio
+-Appvance IQ
+-ReadyAPI
+-Cucumber : https://cucumber.io/
+-Apache JMeter
+Which programming languages do automation testing tools support? 
+Although the support of programming languages depends on a specific automation tool, the commonly supported programming languages are Python, Java, Javascript, and VB.NET
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

@@ -1,6 +1,7 @@
 Security Documentation:
 ----------------------
 *Top 14 Data Security Best Practice: https://www.netwrix.com/data_security_best_practices.html
+------<Data Cllassification>
 *What is Data Classification? : https://www.packetlabs.net/posts/data-classification/
 	Public: This information is public information, and can be openly shared on your website, discussed in public and with anyone. Public information as the name implies, is public,and does not require any additional controls when used.
 	
@@ -9,7 +10,15 @@ Security Documentation:
 	Confidential: Confidential information is team-wide and its use should be contained within the business. This information may include pricing, marketing materials, or contact information. If disclosed, Confidential information could negatively affect your business and ultimately your brand.
 
 	Restricted: Restricted information is highly sensitive and its use should be limited on a need-to-know basis. Restricted information is typically protected with a Non-disclosure Agreement (NDA) to minimize legal risk. Restricted information includes trade secrets, potentially identifiable information (PII), cardholder data (credit cards), or health information. If disclosed, there would be a significant financial or legal impact to the business.
-	
+------<Data Cllassification>
+-----<Security Clearance>
+-Secret
+-Top Secret
+-Top Secret Special Access
+REF: https://en.wikipedia.org/wiki/Security_clearance
+-----<Security Clearance>
+"Cybersecurity & Privacy" IEEE standard committees: https://www.computer.org/volunteering/boards-and-committees/standards-activities/committees/cybersecurity-privacy
+-----
 *Computer Security Act of 1987: https://en.wikipedia.org/wiki/Computer_Security_Act_of_1987
 *Zero Trust
 *How SELinux improves Red Hat Enterprise Linux security: https://developers.redhat.com/articles/2023/09/21/how-selinux-improves-red-hat-enterprise-linux-security?sc_cid=7013a000003SuBuAAK
@@ -26,3 +35,40 @@ SSL:
 *Let's encrypt How it works: https://letsencrypt.org/how-it-works/
 *GoDaddy SSL: https://www.godaddy.com/web-security/ssl-certificate
 *What is Transport Layer Security (TLS)?: https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/
+---
+---PKI-------
+*Certification Practice Statement: https://en.wikipedia.org/wiki/Certification_Practice_Statement
+*Certificate class
+*Certificate revocation list: https://en.wikipedia.org/wiki/Certificate_revocation_list
+*X.509: https://en.wikipedia.org/wiki/X.509
+*Certificate signing request: https://en.wikipedia.org/wiki/Certificate_signing_request
+*Certificate: RFC 5280
+*Tools:
+	-tracert/traceroute
+	-nslookup/dig
+	-ipconfig/ifconfig
+	-nmap
+	-ping/pathping
+	-hping
+	-netstat
+	-netcat
+	-IP scanners
+	-arp
+	-route
+	-curl
+	-theHarvester
+	-sn1per
+	-scanless
+	-dnsenum
+	-Nessues
+	-Cuckoo
+	-head/tail/cat/grep/chmod
+	-dd
+	-memdump
+	-WinHex
+	-FTK Imager
+	-Autopsy
+	
+	
+REF: Public Key Infrastructure (PKI) Complete Course:  https://www.udemy.com/course/public-key-infrastructure-pki-complete-course/
+-------------

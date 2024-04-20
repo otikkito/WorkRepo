@@ -225,3 +225,11 @@ Notable Linux Commands:
 -#netstat -tuln    ---> list open ports  or #lsof -i    or  #firewall-cmd --list-ports
 -#ethtool -S {device}  : man ethtool
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+@Referencing is the practice of acknowledging the sources of information and ideas used in your work. There are several ways to reference sources, including12345:
+	*Quoting: Including the exact words of another source in your paper.
+	*Paraphrasing: Putting another person’s ideas into your own words.
+	*Summarizing: Giving an overview of the essential points of a source.
+	*Citation styles: Parenthetical, note, numerical, etc.
+	*Reference list or bibliography: A list of full details of all your sources.
+@Harvard Referencing Generator: https://www.mybib.com/tools/harvard-referencing-generator
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	

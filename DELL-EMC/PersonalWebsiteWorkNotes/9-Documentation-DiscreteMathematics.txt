@@ -1,4 +1,8 @@
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Discrete Math TI89 App with Step by Step Solutions: https://ti89.com/dmme/documentation.htm
+$$$ I am looking for a tutor in "Discrete Mathematics" who also has programming skills. Please reach me on Linkedin: https://www.linkedin.com/in/kitojoseph/  $$$
+	$Takelessons:https://takelessons.com/search?service=Discrete+Math
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 What is discrete mathmatics and how can I apply it to programming?
 **Discrete Mathematics** is a fascinating branch of mathematics that deals with **"discrete"** structures rather than continuous ones. These structures involve objects with distinct values, such as graphs, integers, and logic-based statements. Let's delve into the details:
 
